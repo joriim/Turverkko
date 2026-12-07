@@ -51,7 +51,7 @@ def main():
             h = BASE + html.unescape(h) if h.startswith("/") else html.unescape(h)
             if h not in details:
                 details.append(h)
-        nxt = re.search(r'href="([^"]+)"[^>]*>\s*(?:<[^>]+>\s*)*Eine Seite weiter', p) or re.search(r'href="([^"]+)"[^>]*title="Eine Seite weiter', p)
+        re.search(r'href="([^"]+)"[^>]*title="Eine Seite weiter', p)
         url = BASE + html.unescape(nxt.group(1)) if nxt and nxt.group(1).startswith("/") else (html.unescape(nxt.group(1)) if nxt else None)
         time.sleep(1.5)
     rows = []
