@@ -1,27 +1,36 @@
-"""Kokeilu: aja uudet koneluettavat haut (KIK, research.fi, ETIS, VN-julkaisut) ja tulosta tulosten alku lokiin.
+"""Kokeilu: EURA 2021 -hanketietopalvelun Power BI -malli (upotustunnus, mallin rakenne).
 Ajetaan työnkulussa Automaattihaku (kokeilu = true, skripti = kokeile_koneluettavat.py)."""
-import csv, json, subprocess, sys, urllib.request
-from pathlib import Path
-HERE = Path(__file__).parent
-OUT = HERE.parents[1] / "hakulahteet" / "automaattihaku"
-r = urllib.request.urlopen(urllib.request.Request("https://www.etis.ee:2346/api/project/getitems?Format=json&Take=1",
-                                                   headers={"User-Agent": "Turverkko/1.0"}), timeout=60)
-it = json.loads(r.read())[0]
-print("ETIS-kentät:", sorted(it.keys()))
-for k in ("Guid", "Title", "TitleEng", "Institutions", "FinancingInstitutions"):
-    print(" ", k, "=", json.dumps(it.get(k), ensure_ascii=False)[:300])
-es = "https://researchfi-api-production.2.rahtiapp.fi/portalapi/funding/_search"
-q = json.dumps({"size": 1, "query": {"query_string": {"query": "\"Turvekankaat ovat toista maata\""}}}).encode()
-d = json.loads(urllib.request.urlopen(urllib.request.Request(es, data=q, headers={"Content-Type": "application/json", "User-Agent": "Turverkko/1.0"}), timeout=60).read())
-src = d["hits"]["hits"][0]["_source"]
-for k in ("fundingGroupPerson", "organizationConsortium", "fundingGroupOrganization"):
-    print("research.fi", k, "=", json.dumps(src.get(k), ensure_ascii=False)[:1500])
-print("research.fi avaimet:", sorted(src.keys()))
-for s in ["researchfi.py", "kik.py", "etis.py"]:
-    print(f"\n===== {s}", flush=True)
-    subprocess.run([sys.executable, str(HERE / s)], check=False)
-    for f in sorted(OUT.glob(f"{ {'kik.py': '11', 'researchfi.py': '7', 'vn_julkaisut.py': '30', 'etis.py': '33'}[s]}-*.csv")):
-        rows = list(csv.DictReader(open(f, encoding="utf-8")))
-        print(f.name, len(rows), "riviä")
-        for row in rows:
-            print(" |", row["alku"], "|", row["rahasto"], "|", row["toteuttaja"][:40], "|", row["hanke_nimi"][:110])
+import json, urllib.request
+
+UA = "Turverkko/1.0 (+https://github.com/joriim/Turverkko; avoin tutkimusaineisto)"
+API = "https://wabi-north-europe-h-primary-api.analysis.windows.net"
+
+
+def get(url, body=None, headers=None):
+    req = urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"User-Agent": UA, "Content-Type": "application/json", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.loads(r.read())
+
+
+rep = get("https://eura2021.fi/reporting/tiepa/api/reports?language=fi&Hanketiedot")
+tok, rid = rep["token"], rep["reportGroups"][0]["id"]
+H = {"Authorization": "EmbedToken " + tok}
+m = get(f"{API}/explore/reports/{rid}/modelsAndExploration?preferReadOnlySession=true", headers=H)
+models = m.get("models", [])
+print("MALLIT:", [(x.get("id"), x.get("dbName")) for x in models])
+expl = m.get("exploration", {})
+for s in expl.get("sections", [])[:12]:
+    print("SIVU:", s.get("displayName"), "| visuaaleja", len(s.get("visualContainers", [])))
+    for v in s.get("visualContainers", [])[:40]:
+        try:
+            c = json.loads(v.get("config", "{}"))
+            sv = c.get("singleVisual", {})
+            q = json.dumps(sv.get("prototypeQuery", {}), ensure_ascii=False)
+            print("   ", sv.get("visualType"), q[:600])
+        except Exception as e:
+            print("   virhe", e)
+if models:
+    sch = get(f"{API}/explore/conceptualschema", {"modelIds": [models[0]["id"]], "userPreferredLocale": "fi-FI"}, H)
+    for ent in sch["schemas"][0]["schema"]["Entities"]:
+        print("TAULU:", ent["Name"], "|", ", ".join(p["Name"] for p in ent.get("Properties", []))[:1500])
