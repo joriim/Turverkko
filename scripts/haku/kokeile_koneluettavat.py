@@ -25,16 +25,17 @@ print("KLUSTERI:", redirect, "| raportti", rid, "| ryhmä", gid, "| datasetti", 
 H = {"Authorization": "EmbedToken " + tok, "ActivityId": "00000000-0000-0000-0000-000000000000", "RequestId": "00000000-0000-0000-0000-000000000001"}
 st, b = call(redirect + "/metadata/cluster", headers=H)
 print("metadata/cluster:", st, b[:300])
-hosts = [redirect.replace("-redirect", "-api").lower()]
+hosts = ["https://wabi-north-europe-h-primary-redirect.analysis.windows.net", redirect.replace("-redirect", "-api").lower()]
+H["X-PowerBI-HostEnv"] = "Embed for Customers"
 m = re.search(r'"FixedClusterUri"\s*:\s*"([^"]+)"', b)
 if m:
     hosts.insert(0, m.group(1).rstrip("/").replace("-redirect", "-api"))
 for host in hosts:
     for path in [f"/explore/reports/{rid}/modelsAndExploration?preferReadOnlySession=true",
                  f"/explore/reports/{rid}/modelsAndExploration?preferReadOnlySession=true&skipQueryData=true",
-                 f"/metadata/reports/{rid}", f"/powerbi/metadata/app/reports/{rid}"]:
+                 f"/explore/reports/{rid}/exploration", f"/explore/reports/{rid}/definition", f"/metadata/reports/{rid}"]:
         st, b = call(host + path, headers=H)
-        print("\n==", st, host + path, "\n", b[:1500])
+        print("\n==", st, host + path, "\n", b[:800])
         if st == 200 and "models" in b:
             d = json.loads(b)
             mid = d["models"][0]["id"]
