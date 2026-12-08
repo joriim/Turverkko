@@ -12,8 +12,10 @@ import datetime, json, re, sys, time, urllib.request
 from yhteinen import SCOPE, EXCLUDE, fold, known, write, UA
 
 API = "https://keep.eu/api"
-TERMS = ["peat", "peatland", "mire", "bog", "fen", "wetland", "rewetting", "paludiculture", "organic soil", "soil carbon",
-         "carbon farming", "turve", "suo", "torv", "myr", "turvas", "kūdra", "purvs", "moor", "Moorschutz"]
+# Lyhyet sanat (fen, suo, myr, bog) osuvat merkkijonona tuhansiin hankkeisiin, joten niitä ei käytetä
+TERMS = ["peatland", "peat ", "mire", "bogs", "wetland", "rewetting", "paludiculture", "organic soil", "soil carbon",
+         "carbon farming", "turve", "torvmark", "kūdr", "Moorschutz", "Moorböden"]
+MAX_PAGES, BUDGET_S = 25, 18 * 60
 COUNTRY = {"Finland": "FI", "Sweden": "SE", "Estonia": "EE", "Latvia": "LV", "Ireland": "IE", "Germany": "DE"}
 
 
@@ -42,10 +44,10 @@ def tr(obj, key):
 def main():
     today = datetime.date.today().isoformat()
     urls, names = known()
-    hits = {}
+    hits, t0 = {}, time.time()
     for term in TERMS:
         page, pages = 1, 1
-        while page <= pages and page <= 60:
+        while page <= pages and page <= MAX_PAGES and time.time() - t0 < BUDGET_S:
             d = req(f"{API}/search/projects/?page={page}", {"search": {"list": [term], "type": None, "rawSearchString": term}})
             if not d:
                 break

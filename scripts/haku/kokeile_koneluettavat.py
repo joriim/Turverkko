@@ -4,8 +4,8 @@ import csv, subprocess, sys
 from pathlib import Path
 HERE = Path(__file__).parent
 OUT = HERE.parents[1] / "hakulahteet" / "automaattihaku"
-for s, pre, lim in [("keep.py", "4-keep", 1500), ("maaseutuverkosto.py", "6-maaseutu", 1500), ("eura2021.py", "5-eura2021", 900),
-                    ("dvs.py", "20-dvs", 2400), ("esfondi.py", "14-esfondi", 1800)]:
+for s, pre, lim in [("keep.py", "4-keep", 1500), ("maaseutuverkosto.py", "6-maaseutu", 1500),
+                    ("dvs.py", "20-dvs", 2400), ("esfondi.py", "14-esfondi", 3000), ("rajapinnat/rakenne.py", "-", 300)]:
     print(f"\n===== {s}", flush=True)
     try:
         subprocess.run([sys.executable, str(HERE / s)], check=False, timeout=lim)

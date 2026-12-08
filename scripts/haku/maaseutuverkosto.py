@@ -11,9 +11,12 @@ from yhteinen import SCOPE, EXCLUDE, fold, known, write, UA
 
 API = "https://maaseutuverkosto.fi/wp-json/wp/v2/projects"
 TERMS = ["turve", "turvetuotanto", "turvemaa", "turvepelto", "suo", "suometsä", "suopelto", "ennallistaminen", "kosteikko",
-         "kosteikkoviljely", "rahkasammal", "ojitus", "vesitalous", "säätösalaojitus", "valuma-alue", "hiilensidonta",
+         "kosteikkoviljely", "rahkasammal", "suometsien", "säätösalaojitus", "hiilensidonta",
          "hiiliviljely", "maaperän hiili", "ilmastoviisas", "eloperäinen", "torv", "våtmark"]
 FIELDS = "id,link,title,acf"
+# Pelkkä kosteikko, vesienhoito tai ennallistaminen ei riitä (vesistökunnostukset, hyljekorvaukset): vaaditaan turve-, suo- tai maaperäsana
+PEAT = re.compile(r"turve|turpee|turvem|turvep|\bsuo|suon\b|soiden|soilla|soide|suometsä|suopel|rahkasammal|kosteikkoviljel|paludikult|"
+                  r"maaperän hiil|hiiliviljel|eloperäi|multamai|torv|myrmark|våtmarksodling", re.I)
 
 
 def get(params):
@@ -48,7 +51,7 @@ def main():
         name = html.unescape((it.get("title") or {}).get("rendered", "")).strip()
         desc = " ".join(x for x in [a.get("julkinenKuvaus"), a.get("yhteenvetohankkeesta"), a.get("tiivistelmaenglanniksi"), a.get("tulokset")] if x)
         desc = re.sub(r"<[^>]+>", " ", desc)
-        if not SCOPE.search(name + " " + desc) or EXCLUDE.search(name + " " + desc):
+        if not (SCOPE.search(name + " " + desc) and PEAT.search(name + " " + desc)) or EXCLUDE.search(name + " " + desc):
             continue
         url = (it.get("link") or "").replace("/sv/projekt/", "/hankkeet/")
         if url in urls or fold(name) in names:

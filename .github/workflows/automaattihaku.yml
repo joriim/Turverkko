@@ -33,7 +33,7 @@ concurrency:
 jobs:
   haku:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -80,6 +80,35 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         run: python scripts/haku/etis.py
+      - name: Rajapintojen rakennetesti
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        run: python scripts/haku/rajapinnat/rakenne.py
+      - name: EURA 2021 – Power BI -malli (lähde 5)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python scripts/haku/eura2021.py
+      - name: keep.eu – Interreg (lähde 4)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python scripts/haku/keep.py
+      - name: Maaseuturahaston hankerekisteri (lähde 6)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python scripts/haku/maaseutuverkosto.py
+      - name: DVS – Saksan EIP-hankkeet (lähde 20)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 45
+        run: python scripts/haku/dvs.py
+      - name: ESfondi – Latvian EU-rahastot (lähde 14)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 60
+        run: python scripts/haku/esfondi.py
       - name: ROR-tunnisteet ja yhteisjulkaisut (ROR, OpenAIRE)
         if: ${{ !inputs.kokeilu }}
         continue-on-error: true

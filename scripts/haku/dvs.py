@@ -15,16 +15,18 @@ DE_SCOPE = re.compile(r"\bmoor|moore\b|moorbod|moorschutz|moorstandort|niedermoo
                       r"vernässung|wasserstandsanhebung|organische böden|kohlenstoffreiche böden|grünland auf moor|nasswiese|"
                       r"treibhausgasemission\w* (aus|von) böden|bodenkohlenstoff|humusaufbau|carbon farming", re.I)
 STATE = {"Niedersachsen und Hamburg": "DE-NI", "Schleswig-Holstein": "DE-SH"}
+STATES = (r"Baden-Württemberg|Bayern|Brandenburg und Berlin|Hessen|Mecklenburg-Vorpommern|Niedersachsen und Hamburg|"
+          r"Nordrhein-Westfalen|Rheinland-Pfalz|Saarland|Sachsen-Anhalt|Sachsen|Schleswig-Holstein|Thüringen")
 
 
 def get(url):
     for i in range(3):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
             print(f"DVS {url[-60:]}: {type(e).__name__} {e}", file=sys.stderr)
-            time.sleep(10 * (i + 1))
+            time.sleep(5)
     return ""
 
 
@@ -47,9 +49,14 @@ def main():
     while url and pages < 80:
         p = get(url)
         pages += 1
-        for h in re.findall(r'href="([^"]*action%5D=projektDetail[^"]*language%5D=de[^"]*)"', p):
-            h = BASE + html.unescape(h) if h.startswith("/") else html.unescape(h)
-            if h not in details:
+        # Hakulistassa on jokaisen hankkeen osavaltio ja nimi; hankesivu avataan vain kohdealueilta tai jos nimi osuu
+        for m in re.finditer(r'href="([^"]*action%5D=projektDetail[^"]*language%5D=de[^"]*)"[^>]*>(.*?)</a>', p, re.S):
+            h, title = html.unescape(m.group(1)), text(m.group(2))
+            h = BASE + h if h.startswith("/") else h
+            before = text(p[max(0, m.start() - 800):m.start()])
+            states = re.findall(STATES, before)
+            state_ok = states and states[-1] in ("Niedersachsen und Hamburg", "Schleswig-Holstein")
+            if h not in details and (state_ok or DE_SCOPE.search(title) or SCOPE.search(title)):
                 details.append(h)
         nxt = re.search(r'title="Eine Seite weiter[^"]*"\s+href="([^"]+)"', p) or re.search(r'href="([^"]+)"[^>]*title="Eine Seite weiter', p)
         url = BASE + html.unescape(nxt.group(1)) if nxt and nxt.group(1).startswith("/") else (html.unescape(nxt.group(1)) if nxt else None)
