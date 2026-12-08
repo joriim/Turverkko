@@ -32,14 +32,15 @@ Työnkulku tarvitsee luvan avata pull request. Ota se käyttöön kerran: repon 
 | 1 Kohesio | estää GitHubin palvelimet (HTTP 403) | selainagentti omalla koneella |
 | 10 SweCRIS | REST-rajapinta, vaatii avaimen | odottaa avainta (repon salaisuus `SWECRIS_TOKEN`) |
 | 4 keep.eu | avoimen datan rajapinta, vaatii avaimen | odottaa avainta (keep.support@interact.eu, salaisuus `KEEP_KEY`) |
-| 3 LIFE | EEA:n LIFE-MapServer (ArcGIS REST, JSON) ja hakusivun sisäinen JSON-rajapinta | MapServer ei vastaa GitHubista (aikakatkaisu 24.11.2026); sisäinen rajapinta tarkistamatta |
+| 3 LIFE | LIFE Public Databasen hakurajapinta ja hankesivut | käytössä omalla ajokoneella ([ajokone.md](ajokone.md)): palvelin katkaisee GitHubin yhteydet; `3-life-<pvm>.csv` |
 | 2 EU CAP Network | toimintaryhmähaku estää palvelimen (403) | selvityksessä |
 | 14 ESfondi | taustarajapinta (JSON), selvitetty verkkoliikenteestä | käytössä: kaikki hankkeet kuvauksineen; `14-esfondi-<pvm>.csv`. Palvelin hylkää tiheät pyynnöt, siksi 4 s väli |
 | 5 EURA 2021 | Power BI -malli upotustunnuksella | käytössä: koko malli kerralla, tiivistelmät mukana; `5-eura2021-<pvm>.csv` |
 | 4 keep.eu | taustarajapinta (JSON) | käytössä: hakusanat ja hankkeen tiedot kumppaneineen; `4-keep-<pvm>.csv` |
 | 6 Maaseuturahasto | maaseutuverkosto.fi:n WordPress-rajapinta | käytössä: hakusanat, yritystuet pois; `6-maaseutu-<pvm>.csv` |
 | 20 DVS | HTML-sivut, sivun omat linkit | käytössä: kaikki EIP-hankkeet; `20-dvs-<pvm>.csv` |
-| 24 EURA 2014, 26 Hiilestä kiinni, 28 MAKERA | eivät vastaa GitHubista (aikakatkaisu tai 403) | selainagentti |
+| 24 EURA 2014 | ei vastaa enää lainkaan (8.12.2026) | ei haettavissa |
+| 26 Hiilestä kiinni, 28 MAKERA | mmm.fi estää GitHubin (403); sivut eivät auenneet myöskään selaimessa 8.12.2026 | selainagentti |
 | muut | ei rajapintaa | selainagentti |
 
 Lähteiden 4, 5, 6, 14 ja 20 rajapinnat selvitettiin hakusivujen verkkoliikenteestä 7.–8.12.2026: [rajapinnat/README.md](../../scripts/haku/rajapinnat/README.md).

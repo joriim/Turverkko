@@ -8,7 +8,7 @@ Rajapinta selvitettiin hakusivun omasta koodista 8.12.2026 (scripts/haku/rajapin
 Hankkeen maa luetaan viitteestä (esim. LIFE22-NAT-NL-…, LIFE19 NAT/FR/000258). Mukaan Suomi, Ruotsi, Viro, Latvia,
 Irlanti ja Saksa.
 
-LIFE-palvelin ei vastaa GitHubin palvelimille (aikakatkaisu), joten tämä ajetaan omalla ajokoneella
+LIFE-palvelin katkaisee GitHubin palvelimien yhteydet ja palauttaa niille virheen 500 (koeajo 8.12.2026), joten tämä ajetaan omalla ajokoneella
 (.github/workflows/automaattihaku-oma-kone.yml).
 Tulos: hakulahteet/automaattihaku/3-life-<pvm>.csv tarkistettavaksi. Ei muuta aineistoa.
 """
@@ -32,8 +32,14 @@ def post(term, page):
 
 
 def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90) as r:
-        return r.read().decode("utf-8", "replace")
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception:  # noqa: BLE001
+            if i == 2:
+                raise
+            time.sleep(20 * (i + 1))
 
 
 def country(ref):
@@ -72,7 +78,7 @@ def main():
                 if SCOPE_CC.get(country(p.get("reference"))):
                     hits.setdefault(p["projectId"], (p, set()))[1].add(term)
             page += 1
-            time.sleep(1.5)
+            time.sleep(3)
     rows = []
     for pid, (p, terms) in hits.items():
         url = BASE + p["projectPublicPageFriendlyUrl"]
@@ -83,7 +89,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"LIFE {url}: {type(e).__name__} {e}", file=sys.stderr)
             continue
-        time.sleep(1.5)
+        time.sleep(3)
         text = html.unescape(re.sub(r"<[^>]+>", "\n", re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S)))
         text = re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", text))
         a, b = text.find("PROJECT DESCRIPTION"), text.find("ADMINISTRATIVE DATA")

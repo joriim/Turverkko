@@ -1,0 +1,53 @@
+name: Automaattihaku omalla koneella
+
+# Lähteet, jotka eivät vastaa GitHubin palvelimille (LIFE Public Database), haetaan ylläpitäjän omalla
+# Windows-ajokoneella. Asennus: hakulahteet/automaattihaku/ajokone.md.
+# Turvallisuus: työnkulku käynnistyy vain ajastuksesta tai käsin, ei koskaan pull requestista, eikä mikään
+# muu työnkulku käytä ajokonetta (tunniste turverkko).
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # maanantaisin 06.17 UTC, yleisen automaattihaun jälkeen
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: automaattihaku-oma-kone
+  cancel-in-progress: false
+
+jobs:
+  haku:
+    if: github.repository == 'joriim/Turverkko' && github.event_name != 'pull_request'
+    runs-on: [self-hosted, Windows, turverkko]
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: cmd
+    steps:
+      - uses: actions/checkout@v5
+      - name: Python
+        run: py -3 --version
+      - name: LIFE Public Database (lähde 3)
+        continue-on-error: true
+        timeout-minutes: 60
+        env:
+          PYTHONUTF8: "1"
+        run: py -3 scripts\haku\life.py
+      - name: Pull request
+        continue-on-error: true
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automaattihaku-oma-kone
+          delete-branch: true
+          add-paths: hakulahteet/automaattihaku/
+          commit-message: "Automaattihaku omalla koneella: uudet hankeehdokkaat"
+          title: "Automaattihaku omalla koneella: uudet hankeehdokkaat tarkistettavaksi"
+          body: |
+            Lähteet, jotka eivät vastaa GitHubin palvelimille, haettuna ylläpitäjän ajokoneella.
+
+            Tarkista rajaus ja siirrä hyväksytyt rivit kansioon `hakulahteet/tulokset/`
+            ([ohje](../blob/main/hakulahteet/automaattihaku/README.md)). Tämä PR ei muuta aineistoa.
+          labels: automaattihaku

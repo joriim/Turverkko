@@ -12,6 +12,7 @@ Jos haku lakkaa toimimaan, `saavutettavuus.md` ja tämän kansion rakennetesti (
 | 14 ESfondi | `esfondi.py` | `GET esfondi.lv/api/implemented-projects/<kokoelma>/search?page=N&site=lv&max_depth=1` (Statamic) | Kokoelmat `implemented_projects_2021-2027` ja `implemented_projects`; 25 hanketta sivulla; ilman hakuehtoja kaikki hankkeet kuvauksineen. Palvelin hylkää yhteyksiä tiheillä pyynnöillä, siksi 4 s väli |
 | 4 keep.eu | `keep.py` | `POST keep.eu/api/search/projects/?page=N`, runko `{"search": {"list": [sana], "type": null, "rawSearchString": sana}}`; `GET keep.eu/api/project/<id>/` | Hakusivun tila on URL:n `#search:`-osassa zlib-pakattuna JSONina, josta rungon muoto selvisi |
 | 6 Maaseuturahasto | `maaseutuverkosto.py` | `GET maaseutuverkosto.fi/wp-json/wp/v2/projects?search=<sana>&per_page=100` (WordPress REST) | Rekisteri siirtyi maaseutu.fi:stä maaseutuverkosto.fi:hin; hankkeen kentät `acf`-objektissa |
+| 3 LIFE | `life.py` | `POST webgate.ec.europa.eu/life/publicWebsite/api/rest/dissemination/search` (lomakemuoto: basicSearchText, page); hankesivu HTML | Ajetaan omalla ajokoneella: palvelin katkaisee GitHubin yhteydet |
 | 20 DVS | `dvs.py` | HTML: projektihaku ilman hakuehtoja listaa kaikki hankkeet; sivutus- ja hankelinkeissä valmis `cHash` | Skripti seuraa sivun omia linkkejä, koska tarkistetta ei voi muodostaa itse |
 
 Aiemmin selvitetyt koneluettavat lähteet (KIK:n XML, research.fi:n hakuindeksi, ETIS, valtioneuvoston julkaisut, CORDIS, OpenAIRE) on kuvattu skriptien alussa ja tiedostossa `hakulahteet/automaattihaku/README.md`.
