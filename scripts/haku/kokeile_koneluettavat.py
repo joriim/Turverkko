@@ -1,18 +1,23 @@
-"""Kokeilu: aja selaimella selvitetyt haut (keep.eu, maaseutuverkosto, DVS, EURA 2021, ESfondi) ja tulosta tulokset lokiin.
+"""Kokeilu: LIFE-haku GitHubin palvelimelta sekä EURA 2014:n ja mmm.fi:n saavutettavuus.
 Ajetaan työnkulussa Automaattihaku (kokeilu = true, skripti = kokeile_koneluettavat.py)."""
-import csv, subprocess, sys
+import csv, subprocess, sys, urllib.request
 from pathlib import Path
 HERE = Path(__file__).parent
 OUT = HERE.parents[1] / "hakulahteet" / "automaattihaku"
-for s, pre, lim in [("keep.py", "4-keep", 1500), ("maaseutuverkosto.py", "6-maaseutu", 1500),
-                    ("dvs.py", "20-dvs", 2400), ("esfondi.py", "14-esfondi", 3000), ("rajapinnat/rakenne.py", "-", 300)]:
-    print(f"\n===== {s}", flush=True)
+for u in ["https://www.eura2014.fi/rrtiepa/", "https://eura2014.fi/", "https://mmm.fi/maankayttosektorin-ilmastosuunnitelma/hankkeet",
+          "https://webgate.ec.europa.eu/life/publicWebsite/search"]:
     try:
-        subprocess.run([sys.executable, str(HERE / s)], check=False, timeout=lim)
-    except subprocess.TimeoutExpired:
-        print("aikaraja ylittyi", flush=True)
-    for f in sorted(OUT.glob(f"{pre}-*.csv")):
-        rows = list(csv.DictReader(open(f, encoding="utf-8")))
-        print(f.name, len(rows), "riviä")
-        for row in rows:
-            print(" |", row["alku"], "|", row["maa"], "|", row["toteuttaja"][:40], "|", row["hanke_nimi"][:110], flush=True)
+        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 Turverkko/1.0"}), timeout=40) as r:
+            print("SAAVUTETTAVUUS", r.status, u, len(r.read()))
+    except Exception as e:
+        print("SAAVUTETTAVUUS virhe", u, type(e).__name__, str(e)[:100])
+print("\n===== life.py", flush=True)
+try:
+    subprocess.run([sys.executable, str(HERE / "life.py")], check=False, timeout=1800)
+except subprocess.TimeoutExpired:
+    print("aikaraja ylittyi")
+for f in sorted(OUT.glob("3-life-*.csv")):
+    rows = list(csv.DictReader(open(f, encoding="utf-8")))
+    print(f.name, len(rows), "riviä")
+    for row in rows:
+        print(" |", row["alku"], "|", row["maa"], "|", row["budjetti_eur"], "|", row["toteuttaja"][:40], "|", row["hanke_nimi"][:100], flush=True)
