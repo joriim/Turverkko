@@ -12,10 +12,13 @@ from yhteinen import SCOPE, EXCLUDE, fold, known, write, UA
 
 BASE = "https://www.esfondi.lv"
 COLLECTIONS = {"implemented_projects_2021-2027": "2021-2027", "implemented_projects": "2014-2020"}
-LV_SCOPE = re.compile(r"kūdr|purv|mitrāj|paludikult|organisk\w* augsn|meliorāc|siltumnīcefekta gāz|oglekļa (piesaist|uzkrāj|krāj)|"
-                      r"\bzizimm|zemes izmantošan\w*, zemes izmantošanas maiņ|augsnes ogle|degradēt\w* (kūdr|teritorij)|renaturaliz|rekultivāc", re.I)
+# Rajattu tiukasti: ilmastotavoitteet (siltumnīcefekta gāzes) ja degradētas teritorijas osuvat lähes jokaiseen
+# kaupunki- ja infrahankkeeseen, joten ne eivät yksin riitä
+LV_SCOPE = re.compile(r"kūdr|purv|mitrāj|paludikult|organisk\w* augsn|meliorāc|\bzizimm|augsnes ogle|renaturaliz|"
+                      r"rekultivāc\w* (kūdr|purv)|kūdras ieguves viet", re.I)
 # Väärät osumat: turpeen energiakäyttö ilman maankäyttöä, katuvalaistus, yleiset energiaremontit
-LV_EXCLUDE = re.compile(r"energoefektivit|siltumapgād(?!.*rekultiv)|apkures|katlumāj|ielu apgaismojum|daudzdzīvokļu", re.I)
+LV_EXCLUDE = re.compile(r"energoefektivit|siltumapgād(?!.*rekultiv)|apkures|katlumāj|ielu apgaismojum|daudzdzīvokļu|"
+                        r"ražošanas ēk|rūpniecisk\w* (teritorij|zon)|transportlīdzek|elektroautobus|ceļa pārbūv", re.I)
 FUND = {"TPF": "JTF", "ERAF": "EAKR", "KF": "KF", "ESF": "ESR+", "ESF+": "ESR+"}
 
 
