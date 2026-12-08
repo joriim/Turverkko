@@ -27,7 +27,7 @@ def page(coll, n):
                 return json.loads(r.read())
         except Exception as e:  # noqa: BLE001
             print(f"ESfondi {coll} sivu {n}: {type(e).__name__} {e}", file=sys.stderr)
-            time.sleep(15 * (i + 1))
+            time.sleep(60 * (i + 1))   # palvelin hylkää yhteyksiä, jos pyyntöjä tulee tiheään
     return None
 
 
@@ -66,7 +66,7 @@ def main():
                     kuvaus=(s(p.get("kopsavilkums"))[:1800] + f" SAM {s(p.get('samnumurs'))}; tila {s(p.get('projektastatuss'))}.")[:2000],
                     tuotokset="", url=url))
             n += 1
-            time.sleep(1.5)
+            time.sleep(4)
     rows.sort(key=lambda r: (r["alku"], r["hanke_nimi"]))
     print(f"ESfondi: {total} hanketta läpikäyty, {len(rows)} uutta rajaukseen osuvaa", file=sys.stderr)
     write(f"14-esfondi-{today}.csv", rows)

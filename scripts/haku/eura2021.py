@@ -16,8 +16,12 @@ COLS = ["koodi", "Hankkeen nimi", "alkamispaivamaara", "paattymispaivamaara", "T
         "Suunnitelman mukainen tiivistelmä hankkeen toteutuksesta", "suunniteltu_rahoitus_yhteensa",
         "suunniteltu_eu_ja_valtion_rahoitus", "EU-osuusprosentti", "ryhmahanketunnus", "Toteutuspaikan toimipaikka"]
 DIMS = [("r", "to_raportointi tiepa_dim_rahasto", "Rahasto"), ("v", "to_raportointi tiepa_dim_viranomainen", "Rahoittava viranomainen")]
-FI_EXTRA = re.compile(r"turvetuotanto|suonpohj|turvekentt|turvemai|ennallist|kosteikkoviljel|rahkasammal|suometsä|turpeen korva|"
-                      r"maankäyttösektor|hiilinielu|maaperän hiil|vesitaloud|valuma-alue", re.I)
+# Oikeudenmukaisen siirtymän (JTF) hankkeiden tiivistelmissä mainitaan turve lähes aina taustana ("turpeen energiakäytön
+# vähentäminen"), joten pelkkä turve-sana ei riitä: vaaditaan maankäyttöön viittaava sana nimessä tai kaksi eri sanaa tiivistelmässä.
+STRONG = re.compile(r"turvetuotantoalue|turvetuotannosta poistu|suonpohj|turvekentt|turvemai|turvepel|ennallist|kosteik|"
+                    r"rahkasammal|suometsä|ojitet|turpeen korva|kasvuturve|kuiviketurve|kosteikkoviljel|paludikult|"
+                    r"maaperän hiil|hiilinielu|hiilivarasto|vesienhallin|valuma-alue|jälkikäyt|peatland|rewetting|torvmark", re.I)
+WEAK_ONLY = re.compile(r"turpeen energiakäyt|energiaturve|turve-energia|turpeen poltto|turvealan työntekijä|turvealalta", re.I)
 FUND = {"EAKR": "EAKR", "ESR+": "ESR+", "JTF": "JTF", "OKTR": "JTF"}
 
 
@@ -92,7 +96,8 @@ def main():
             continue
         seen.add(code)
         blob = name + " " + summ
-        if not (SCOPE.search(blob) or FI_EXTRA.search(blob)) or EXCLUDE.search(blob):
+        strong = {m.group(0).lower()[:8] for m in STRONG.finditer(summ)}
+        if not (STRONG.search(name) or len(strong) >= 2 or SCOPE.search(name)) or EXCLUDE.search(blob):
             continue
         url = f"https://eura2021.fi/hanketietopalvelu?koodi={code}"
         if url in urls or fold(name) in names:
