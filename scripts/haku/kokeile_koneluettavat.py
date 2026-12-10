@@ -20,12 +20,17 @@ print("FOEKAT action", act, fu)
 st, b, fu = req("https://foerderportal.bund.de" + act + "?actionMode=searchlist" if act else F,
                 {"suche.detailSuche": "false", "suche.schnellSuche": "Moor", "submitAction": "Schnellsuche starten"}, enc="latin-1", ref=fu)
 print("FOEKAT post", st, fu, len(b)); t = txt(b); i = t.find("Suchergebnis"); print(t[max(0,i-200):i+1500] if i >= 0 else t[:2000])
-for u in ["https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=searchlist&suche.schnellSuche=Paludikultur&suche.detailSuche=false",
-          "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=searchlist&suche.themaSuche%5B0%5D=Paludikultur&suche.detailSuche=true"]:
-    st, b, fu = req(u, enc="latin-1"); n = re.search(r"Suchergebnis\s*&nbsp;\((\d+)", b); print("FOEKAT GET", u[-60:], st, n.group(1) if n else "?", re.findall(r"fkz=([^\"&]+)", b)[:8])
-for u in ["https://www.lad.gov.lv/lv/", "https://www.lad.gov.lv/lv/atbalsta-veidi", "https://www.maainfo.ee/index.php?page=3870", "https://www.maainfo.ee/index.php?page=3929",
-          "https://www.emra.ie/eu-just-transition-fund/", "https://www.capnetworkireland.ie/", "https://www.cap-network-ireland.ie/"]:
+for term in ["%Moor%", "%Torf%", "%Paludi%", "%vernäss%"]:
+    st, b, fu = req(F + "SucheAction.do?actionMode=searchmask", enc="latin-1")
+    act = re.search(r'id="searchForm"[^>]*action="([^"]+)"', b).group(1)
+    st, b, fu = req("https://foerderportal.bund.de" + act + "?actionMode=searchlist",
+                    {"suche.detailSuche": "false", "suche.schnellSuche": term, "submitAction": "Schnellsuche starten"}, enc="latin-1", ref=fu)
+    n = re.search(r"Suchergebnis\s*&nbsp;\((\d+)", b)
+    print("FOEKAT", term, st, n.group(1) if n else "?", "|", sorted(set(re.findall(r'href="([^"]*(?:listrowfrom|rowfrom|page|browse)[^"]*)"', b)))[:4])
+    t = txt(b); i = t.find("FKZ"); print("   ", t[i:i+1200])
+for u in ["https://www.emra.ie/eu-jtf/beneficiaries/", "https://www.maainfo.ee/projektid", "https://www.lad.gov.lv/lv/projekti",
+          "https://www.lad.gov.lv/lv/leadersvva-projekti", "https://hankeikkuna.fi/", "https://www.hankeikkuna.fi/fi/haku?q=turve"]:
     st, b, fu = req(u)
-    links = [(h, re.sub(r"\s+", " ", x).strip()) for h, x in re.findall(r'href="([^"#]+)"[^>]*>(.*?)</a>', b, re.S)]
-    links = [(h, re.sub(r"<[^>]+>", "", x)[:80]) for h, x in links if re.search(r"projekt|project|eip|innovat|operatiiv|rühm|grup|beneficiar|funded|list|meklē|search", h + x, re.I)]
-    print(f"\n=== {u} {st} {fu} {len(b)}"); [print("  ", h[:120], "|", x) for h, x in links[:40]]
+    print(f"\n=== {u} {st} {fu} {len(b)}")
+    print("   ", txt(b)[:1500])
+    print("   LINKIT:", [h for h in re.findall(r'href="([^"#]+)"', b) if re.search(r"xls|csv|pdf|projekt|project|api|eip|benef", h, re.I)][:40])
