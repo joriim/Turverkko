@@ -675,6 +675,82 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "B-DE-NI-cd4b",
+   "kind": "hanke",
+   "label": "Ein Bewertungstool für Kategorien der Schutzwürdigkeit und für ein fernerkundungsbasiertes Monitoring landwirtschaftlich genutzter Moore",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 1185890,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2018,
+   "end": 2022,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=281B301416",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "B-DE-NI-b409",
+   "kind": "hanke",
+   "label": "Einsatz torfreduzierter Substrate im Zierpflanzenbau – Modellregion Nord",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 349085,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2023,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2818MD001",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "B-DE-NI-b7e0",
+   "kind": "hanke",
+   "label": "Entwicklung torffreier Kultursubstrate mit ausgeglichener Nährstoffversorgung und reguliertem Wasserhaushalt auf der Basis biogener Reststoffe und regionaler, natürlicher Tone",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "2021–27",
+   "eur_total": 469579,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2024,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2818602B18",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "B-DE-NI-0c62",
+   "kind": "hanke",
+   "label": "Entwicklung von Torfersatzstoffen auf Basis von Nachwachsenden Rohstoffen",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 23694,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2017,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22016314",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "N-DE-NI-f0b5",
    "kind": "hanke",
    "label": "Erhaltung, Regeneration und Entwicklung des Moorgebietes von Moorhausen",
@@ -1264,6 +1340,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "B-DE-NI-e3a1",
+   "kind": "hanke",
+   "label": "Nutzung von Laubhölzern und Hölzern aus Kurzumtriebsplantagen als Torfersatz zur Entwicklung von Pflanzsubstraten, Grow-Bags und Grow-Blocks",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 368783,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2022,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22002118",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-0499",
    "kind": "hanke",
    "label": "OptiMOOS – Subproject vegetation development and water management",
@@ -1739,6 +1834,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "B-DE-NI-aae4",
+   "kind": "hanke",
+   "label": "Torfmoos-Biomasse (Sphagnum sp.) und Grünschnitt-Kompost aus Landschaftspflegemaßnahmen als Komponenten zur Entwicklung einer neuen Generation von nachhaltig produzierten gärtnerischen Substraten",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 67041,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2018,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2812NA125",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "N-DE-NI-f6eb",
    "kind": "hanke",
    "label": "Torfmoosansiedlung zur Schaffung von Pflanzenpools",
@@ -1774,6 +1888,25 @@
    "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis",
    "auto_themes": true,
    "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "B-DE-NI-003b",
+   "kind": "hanke",
+   "label": "WIR! – Plant3³ – WieMoDämm – Dämmstoffherstellung aus Dominanzbeständen wiedervernässter Moore",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "2021–27",
+   "eur_total": 117625,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2025,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=03WIR2231D",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -1831,6 +1964,25 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262113",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "B-DE-NI-9cb2",
+   "kind": "hanke",
+   "label": "Züchtung und Massenvermehrung von Torfmoosen zur industriellen Produktion eines nachwachsenden Substratausgangsstoffes für den Gartenbau",
+   "country": "DE-NI",
+   "fund": "Kansallinen (liittovaltio)",
+   "period": "",
+   "eur_total": 120541,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2021,
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22007416",
+   "auto_themes": true,
+   "imported_from": "21-foerderkatalog-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -10717,6 +10869,62 @@
    "ror": ""
   },
   {
+   "id": "eftas-fernerkundung-technologietransfer",
+   "kind": "organisaatio",
+   "label": "EFTAS Fernerkundung Technologietransfer",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "christian-albrechts-universitat-zu-kiel",
+   "kind": "organisaatio",
+   "label": "Christian-Albrechts-Universität zu Kiel",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "humboldt-universitat-zu-berlin",
+   "kind": "organisaatio",
+   "label": "Humboldt-Universität zu Berlin",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "detlef-hegemann-umwelttechnik",
+   "kind": "organisaatio",
+   "label": "Detlef Hegemann Umwelttechnik",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "leibniz-universitat-hannover",
+   "kind": "organisaatio",
+   "label": "Leibniz Universität Hannover",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "stephan-schmidt-kg",
+   "kind": "organisaatio",
+   "label": "Stephan Schmidt KG",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "gramoflor-gmbh-co-kg",
+   "kind": "organisaatio",
+   "label": "Gramoflor GmbH & Co. KG",
+   "country": "DE-NI",
+   "org_type": "yritys",
+   "ror": ""
+  },
+  {
    "id": "landkreis-friesland",
    "kind": "organisaatio",
    "label": "Landkreis Friesland",
@@ -11013,6 +11221,14 @@
    "ror": ""
   },
   {
+   "id": "torfwerk-moorkultur-ramsloh",
+   "kind": "organisaatio",
+   "label": "Torfwerk Moorkultur Ramsloh",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "okologische-schutzstation-steinhuder-mee",
    "kind": "organisaatio",
    "label": "Ökologische Schutzstation Steinhuder Meer",
@@ -11024,6 +11240,14 @@
    "id": "landkreis-heidekreis",
    "kind": "organisaatio",
    "label": "Landkreis Heidekreis",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "geko-maschinenbau",
+   "kind": "organisaatio",
+   "label": "GEKO Maschinenbau",
    "country": "DE-NI",
    "org_type": "viranomainen",
    "ror": ""
@@ -11042,6 +11266,14 @@
    "label": "Europäisches Fachzentrum Moor und Klima Wagenfeld",
    "country": "DE-NI",
    "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
+   "id": "niedersachsische-rasenkulturen-nira-gmbh",
+   "kind": "organisaatio",
+   "label": "Niedersächsische Rasenkulturen NIRA GmbH & Co. KG",
+   "country": "DE-NI",
+   "org_type": "yritys",
    "ror": ""
   },
   {
@@ -14450,6 +14682,78 @@
    "note": ""
   },
   {
+   "source": "B-DE-NI-cd4b",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-cd4b",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-cd4b",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-cd4b",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-b409",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-b409",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-b7e0",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-0c62",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "N-DE-NI-f0b5",
    "target": "T2",
    "kind": "teema",
@@ -14864,6 +15168,15 @@
    "note": ""
   },
   {
+   "source": "B-DE-NI-e3a1",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "K-DE-NI-0499",
    "target": "T3",
    "kind": "teema",
@@ -15206,6 +15519,15 @@
    "note": ""
   },
   {
+   "source": "B-DE-NI-aae4",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "N-DE-NI-f6eb",
    "target": "T3",
    "kind": "teema",
@@ -15216,6 +15538,24 @@
   },
   {
    "source": "N-DE-NI-0c04",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-003b",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-003b",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -15253,6 +15593,15 @@
   {
    "source": "K-DE-NI-61e6",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "B-DE-NI-9cb2",
+   "target": "T3",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -23036,6 +23385,78 @@
    "note": "partneri"
   },
   {
+   "source": "eftas-fernerkundung-technologietransfer",
+   "target": "B-DE-NI-cd4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=281B301416",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "christian-albrechts-universitat-zu-kiel",
+   "target": "B-DE-NI-cd4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=281B301416",
+   "note": "partneri"
+  },
+  {
+   "source": "johann-heinrich-von-thunen-institut",
+   "target": "B-DE-NI-cd4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=281B301416",
+   "note": "partneri"
+  },
+  {
+   "source": "humboldt-universitat-zu-berlin",
+   "target": "B-DE-NI-cd4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=281B301416",
+   "note": "partneri"
+  },
+  {
+   "source": "detlef-hegemann-umwelttechnik",
+   "target": "B-DE-NI-b7e0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2818602B18",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "leibniz-universitat-hannover",
+   "target": "B-DE-NI-b7e0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2818602B18",
+   "note": "partneri"
+  },
+  {
+   "source": "stephan-schmidt-kg",
+   "target": "B-DE-NI-b7e0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2818602B18",
+   "note": "partneri"
+  },
+  {
+   "source": "gramoflor-gmbh-co-kg",
+   "target": "B-DE-NI-0c62",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22016314",
+   "note": "edunsaaja"
+  },
+  {
    "source": "landkreis-friesland",
    "target": "N-DE-NI-f0b5",
    "kind": "osallistuu",
@@ -23324,6 +23745,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "georg-august-universitat-gottingen",
+   "target": "B-DE-NI-e3a1",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22002118",
+   "note": "edunsaaja"
+  },
+  {
    "source": "universitat-greifswald",
    "target": "K-DE-NI-0499",
    "kind": "osallistuu",
@@ -23603,6 +24033,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "torfwerk-moorkultur-ramsloh",
+   "target": "B-DE-NI-aae4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=2812NA125",
+   "note": "edunsaaja"
+  },
+  {
    "source": "okologische-schutzstation-steinhuder-mee",
    "target": "N-DE-NI-f6eb",
    "kind": "osallistuu",
@@ -23618,6 +24057,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "geko-maschinenbau",
+   "target": "B-DE-NI-003b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=03WIR2231D",
    "note": "edunsaaja"
   },
   {
@@ -23654,6 +24102,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262113",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "niedersachsische-rasenkulturen-nira-gmbh",
+   "target": "B-DE-NI-9cb2",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&fkz=22007416",
    "note": "edunsaaja"
   },
   {

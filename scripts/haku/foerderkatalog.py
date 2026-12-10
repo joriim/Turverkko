@@ -12,7 +12,7 @@ BASE = "https://foerderportal.bund.de"
 F = BASE + "/foekat/jsp/"
 TERMS = ["%Moor%", "%Torf%", "%Paludi%", "%vernäss%", "%vernaess%", "%organische Böden%", "%Torfmoos%", "%Sphagnum%", "%peatland%"]
 DE = re.compile(r"\bmoor(e|en|es|s)?\b|moor\w*(schutz|bod|böd|nutz|vernäss|renatur|entwickl|kund|standort|klima|erhalt|regener|"
-                r"manag|bewirtschaft|landwirt|forsch|wasser|ökolog|emission|biomass|pflanz)|niedermoor|hochmoor|torf|paludi|wiedervern|"
+                r"manag|bewirtschaft|landwirt|forsch|wasser|ökolog|emission|biomass|pflanz)|niedermoor|hochmoor|\btorf|paludi|wiedervern|"
                 r"organische[nr]? böden|organic soils?|peat|sphagnum|nasswiese|wasserstandsanhebung", re.I)
 NOT_DE = re.compile(r"^(KSI|NKI: (Klimaschutz|Erstellung|Energie|Sanierung|Radverkehr)|Ladeinfrastruktur|E-Mobilität)|"
                     r"straße|weg\b|radweg|beleuchtung|schule|kita|im moore \d|moorgärten|moorhus|moordorf|moormerland|moorrege|"
