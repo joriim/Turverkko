@@ -18,17 +18,12 @@ F = "https://foerderportal.bund.de/foekat/jsp/"
 st, b, fu = req(F + "SucheAction.do?actionMode=searchmask", enc="latin-1")
 act = re.search(r'id="searchForm"[^>]*action="([^"]+)"', b).group(1)
 st, b, fu = req("https://foerderportal.bund.de" + act + "?actionMode=searchlist", {"suche.detailSuche": "false", "suche.schnellSuche": "%Paludi%", "submitAction": "Schnellsuche starten"}, enc="latin-1", ref=fu)
-print("FOEKAT linkit:", sorted(set(re.sub(r";jsessionid=\w+", "", h) for h in re.findall(r'href="([^"]*SucheAction[^"]*)"', b)))[:40])
-print("FOEKAT rivejä sivulla:", len(set(re.findall(r"actionMode=view&amp;fkz=([^\"&]+)", b))))
-v = re.findall(r'href="([^"]*actionMode=view&amp;fkz=[^"]+)"', b)
-if v:
-    st, d, _ = req("https://foerderportal.bund.de/foekat/jsp/" + re.sub(r";jsessionid=\w+", "", v[0]).replace("&amp;", "&"), enc="latin-1")
-    print("FOEKAT detalji:", txt(d)[:2500])
-for u in ["https://api.hankeikkuna.fi/api", "https://api.hankeikkuna.fi/api/hankkeet?hakusana=turve", "https://api.hankeikkuna.fi/api/v1/hankkeet?q=turve"]:
-    st, b, fu = req(u, accept="application/json"); print(f"\nHANKEIKKUNA {u} {st} {fu} {len(b)}\n", b[:3000])
-for u in ["https://www.maainfo.ee/projektid?valdkond=Muld", "https://www.maainfo.ee/projektid?page=1", "https://www.maainfo.ee/rakendusuuringud"]:
-    st, b, fu = req(u)
-    print(f"\nMAAINFO {u} {st} {fu}", "filtrit:", sorted(set(re.findall(r'href="(/projektid\?[^"]+)"', b)))[:30])
-    print("   projektit:", re.findall(r'href="/projektid/([^"]+)"', b)[:30])
-st, b, fu = req("https://www.emra.ie/eu-jtf/beneficiaries/")
-i = b.find("<main") if "<main" in b else b.find("entry-content"); t = txt(b[i:]); j = t.find("Beneficiar"); print("\nEMRA", t[j:j+3000])
+print("FOEKAT kaikki hrefit:", sorted(set(re.sub(r";jsessionid=\w+", "", h) for h in re.findall(r'href="([^"]+)"', b) if "view" not in h))[:60])
+print("FOEKAT onclick:", sorted(set(re.findall(r'onclick="([^"]+)"', b)))[:20])
+for pt in ["csv", "xls", "xlsx", "excel"]:
+    st, d, _ = req(F + f"SucheAction.do?actionMode=print&presentationType={pt}", enc="latin-1")
+    print("FOEKAT print", pt, st, len(d), d[:300].replace("\n", " "))
+for u in ["https://api.hankeikkuna.fi/v3/api-docs", "https://api.hankeikkuna.fi/api/v3/api-docs", "https://api.hankeikkuna.fi/api/swagger-initializer.js"]:
+    st, b2, fu = req(u, accept="application/json"); print(f"\nHANKEIKKUNA {u} {st} {len(b2)}\n", b2[:4000])
+st, b3, fu = req("https://www.emra.ie/eu-jtf/beneficiaries/")
+print("EMRA linkit:", [h for h in re.findall(r'href="([^"]+)"', b3) if re.search(r"\.(xlsx?|csv|pdf)|operation|project|uploads", h, re.I)][:30])
