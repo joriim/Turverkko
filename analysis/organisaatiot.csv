@@ -1,99 +1,103 @@
 id,nimi,maa,tyyppi,hankkeita,keskuksia,keskukset,tavoittaa_maita,valityskeskeisyys,komponentti
-luke,Luonnonvarakeskus (Luke),FI,tutkimuslaitos,58,2,H-FI H-LV,6,0.1331,1
-tartu-ulikool,Tartu Ülikool,EE,viranomainen,41,0,,7,0.077,1
-teagasc,Teagasc,IE,tutkimuslaitos,7,0,,7,0.0568,1
-silava,LSFRI Silava,LV,tutkimuslaitos,15,1,H-LV,5,0.0555,1
-eesti-maaulikool,Eesti Maaülikool,EE,viranomainen,36,0,,6,0.0407,1
-il,Ilmatieteen laitos,FI,tutkimuslaitos,21,2,H-FI H-FI-AKA,7,0.0379,1
-metsahallitus,Metsähallitus,FI,viranomainen,7,0,,7,0.0334,1
-lu,Latvian yliopisto,LV,yliopisto,10,1,H-LV,5,0.0312,1
-uef,Itä-Suomen yliopisto,FI,yliopisto,29,1,H-FI-AKA,5,0.0304,1
-lbtu,Latvia University of Life Sciences and Technologies,LV,yliopisto,4,1,H-LV,5,0.0284,1
-hy,Helsingin yliopisto,FI,yliopisto,34,2,H-FI H-FI-AKA,5,0.028,1
-elf,Estonian Fund for Nature,EE,viranomainen,9,0,,7,0.0259,1
-galway,University of Galway,IE,yliopisto,6,2,H-IE-GAL H-IE-LIFE,5,0.0218,1
-metsakeskus,Suomen metsäkeskus,FI,viranomainen,19,1,H-FI,4,0.0187,1
-syke,Suomen ympäristökeskus (Syke),FI,tutkimuslaitos,21,0,,5,0.0184,1
-university-college-dublin,University College Dublin,IE,yliopisto,2,0,,7,0.0178,1
-latvian-fund-for-nature,Latvian Fund for Nature,LV,viranomainen,5,0,,4,0.014,1
-oy,Oulun yliopisto,FI,yliopisto,16,1,H-FI,5,0.0126,1
-seamk,Seinäjoen ammattikorkeakoulu (SEAMK),FI,amk,11,1,H-FI,4,0.0122,1
-jyvaskylan-yliopisto,Jyväskylän yliopisto,FI,yliopisto,7,1,H-FI,5,0.0101,1
-geologian-tutkimuskeskus,Geologian tutkimuskeskus,FI,tutkimuslaitos,5,0,,7,0.009,1
-daba,Dabas aizsardzības pārvalde,LV,viranomainen,5,0,,3,0.0085,1
-3n-kompetenzzentrum-niedersachsen-netzwe,3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie,DE-NI,tutkimuslaitos,4,0,,4,0.0073,1
-lathort,Institute of Horticulture (LatHort),LV,tutkimuslaitos,2,1,H-LV,3,0.0072,1
-department-of-agriculture-food-and-the-m,"Department of Agriculture, Food and the Marine",IE,viranomainen,2,0,,4,0.0061,1
-van-hall-larenstein-university-of-applie,Van Hall Larenstein University of Applied Sciences,,amk,2,0,,3,0.0036,1
-jyvaskylan-ammattikorkeakoulu,Jyväskylän Ammattikorkeakoulu,FI,amk,2,0,,1,0.0036,1
-bnm,Bord na Móna,IE,yritys,3,1,H-IE-LIFE,3,0.0034,1
-upm-kymmene,Upm-Kymmene,FI,viranomainen,3,0,,4,0.0024,1
-lvm,"Akciju sabiedrība ""Latvijas valsts meži",LV,yritys,3,0,,1,0.0024,1
-naturschutzbund-deutschland-nabu,Naturschutzbund Deutschland (NABU),,jarjesto,2,0,,5,0.0024,1
-latvijas-dabas-fonds-nodibinajums,Latvijas Dabas Fonds Nodibinajums,LV,viranomainen,2,0,,2,0.0024,1
-eigen-vermogen-van-het-instituut-voor-la,Eigen Vermogen van het Instituut voor Landbouw- en Visserijonderzoek,DE-NI,viranomainen,2,0,,5,0.0022,1
-gri,Green Restoration Ireland,IE,jarjesto,3,0,,4,0.0016,1
-aalto,Aalto-yliopisto,FI,yliopisto,6,1,H-FI-AKA,4,0.0015,1
-lapin-ammattikorkeakoulu,Lapin ammattikorkeakoulu,FI,amk,3,0,,4,0.0014,1
-savonia-ammattikorkeakoulu,Savonia-ammattikorkeakoulu,FI,amk,3,0,,4,0.0012,1
-slu,Sveriges lantbruksuniversitet (SLU),SE,yliopisto,2,0,,4,0.0012,1
-georg-august-universitat-gottingen-stift,Georg-August-Universitat Gottingen Stiftung Offentlichen Rechts,DE-NI,yliopisto,2,0,,5,0.0012,1
-department-of-agriculture,Department of Agriculture,IE,viranomainen,2,0,,4,0.0012,1
-department-of-housing,Department Of Housing,IE,viranomainen,2,0,,4,0.0012,1
-lansstyrelsen-i-norrbottens-lan,Länsstyrelsen i Norrbottens län,SE,viranomainen,2,0,,2,0.0012,1
+luke,Luonnonvarakeskus (Luke),FI,tutkimuslaitos,58,2,H-FI H-LV,6,0.1222,1
+tartu-ulikool,Tartu Ülikool,EE,viranomainen,42,0,,7,0.0728,1
+teagasc,Teagasc,IE,tutkimuslaitos,7,0,,7,0.0588,1
+silava,LSFRI Silava,LV,tutkimuslaitos,15,1,H-LV,5,0.0511,1
+eesti-maaulikool,Eesti Maaülikool,EE,viranomainen,36,0,,6,0.0376,1
+il,Ilmatieteen laitos,FI,tutkimuslaitos,21,2,H-FI H-FI-AKA,7,0.0365,1
+metsahallitus,Metsähallitus,FI,viranomainen,7,0,,7,0.0322,1
+lu,Latvian yliopisto,LV,yliopisto,10,1,H-LV,5,0.0289,1
+uef,Itä-Suomen yliopisto,FI,yliopisto,29,1,H-FI-AKA,5,0.0281,1
+lbtu,Latvia University of Life Sciences and Technologies,LV,yliopisto,4,1,H-LV,5,0.0261,1
+hy,Helsingin yliopisto,FI,yliopisto,34,2,H-FI H-FI-AKA,5,0.0259,1
+elf,Estonian Fund for Nature,EE,viranomainen,9,0,,7,0.0246,1
+galway,University of Galway,IE,yliopisto,6,2,H-IE-GAL H-IE-LIFE,5,0.0203,1
+metsakeskus,Suomen metsäkeskus,FI,viranomainen,19,1,H-FI,4,0.0173,1
+syke,Suomen ympäristökeskus (Syke),FI,tutkimuslaitos,21,0,,5,0.0169,1
+university-college-dublin,University College Dublin,IE,yliopisto,2,0,,7,0.0163,1
+3n-kompetenzzentrum-niedersachsen-netzwe,3N Kompetenzzentrum – Niedersachsen Netzwerk NachwachsendeRohstoffe und Bioökonomie,DE-NI,tutkimuslaitos,5,0,,4,0.0155,1
+latvian-fund-for-nature,Latvian Fund for Nature,LV,viranomainen,5,0,,4,0.0131,1
+oy,Oulun yliopisto,FI,yliopisto,16,1,H-FI,5,0.0117,1
+seamk,Seinäjoen ammattikorkeakoulu (SEAMK),FI,amk,11,1,H-FI,4,0.0112,1
+jyvaskylan-yliopisto,Jyväskylän yliopisto,FI,yliopisto,7,1,H-FI,5,0.0093,1
+geologian-tutkimuskeskus,Geologian tutkimuskeskus,FI,tutkimuslaitos,5,0,,7,0.0085,1
+daba,Dabas aizsardzības pārvalde,LV,viranomainen,5,0,,3,0.0078,1
+lathort,Institute of Horticulture (LatHort),LV,tutkimuslaitos,2,1,H-LV,3,0.0067,1
+department-of-agriculture-food-and-the-m,"Department of Agriculture, Food and the Marine",IE,viranomainen,2,0,,4,0.0057,1
+van-hall-larenstein-university-of-applie,Van Hall Larenstein University of Applied Sciences,,amk,2,0,,3,0.0034,1
+jyvaskylan-ammattikorkeakoulu,Jyväskylän Ammattikorkeakoulu,FI,amk,2,0,,1,0.0034,1
+eigen-vermogen-van-het-instituut-voor-la,Eigen Vermogen van het Instituut voor Landbouw- en Visserijonderzoek,DE-NI,viranomainen,2,0,,5,0.0033,1
+bnm,Bord na Móna,IE,yritys,3,1,H-IE-LIFE,3,0.0031,1
+upm-kymmene,Upm-Kymmene,FI,viranomainen,3,0,,4,0.0023,1
+lvm,"Akciju sabiedrība ""Latvijas valsts meži",LV,yritys,3,0,,1,0.0023,1
+naturschutzbund-deutschland-nabu,Naturschutzbund Deutschland (NABU),,jarjesto,2,0,,5,0.0022,1
+latvijas-dabas-fonds-nodibinajums,Latvijas Dabas Fonds Nodibinajums,LV,viranomainen,2,0,,2,0.0022,1
+gri,Green Restoration Ireland,IE,jarjesto,3,0,,4,0.0017,1
+aalto,Aalto-yliopisto,FI,yliopisto,6,1,H-FI-AKA,4,0.0014,1
+lapin-ammattikorkeakoulu,Lapin ammattikorkeakoulu,FI,amk,3,0,,4,0.0013,1
+savonia-ammattikorkeakoulu,Savonia-ammattikorkeakoulu,FI,amk,3,0,,4,0.0011,1
+slu,Sveriges lantbruksuniversitet (SLU),SE,yliopisto,2,0,,4,0.0011,1
+georg-august-universitat-gottingen-stift,Georg-August-Universitat Gottingen Stiftung Offentlichen Rechts,DE-NI,yliopisto,2,0,,5,0.0011,1
 e-buvvadiba,E Buvvadiba,LV,viranomainen,2,0,,5,0.0011,1
-turun-yliopisto,Turun yliopisto,FI,yliopisto,2,0,,7,0.001,1
+department-of-agriculture,Department of Agriculture,IE,viranomainen,2,0,,4,0.0011,1
+department-of-housing,Department Of Housing,IE,viranomainen,2,0,,4,0.0011,1
+lansstyrelsen-i-norrbottens-lan,Länsstyrelsen i Norrbottens län,SE,viranomainen,2,0,,2,0.0011,1
+turun-yliopisto,Turun yliopisto,FI,yliopisto,2,0,,7,0.0009,1
 dhlgh,"Department of Housing, Local Government and Heritage",IE,viranomainen,2,1,H-IE-LIFE,2,0.0004,1
 ltu,Luleå tekniska universitet,SE,yliopisto,2,0,,4,0.0004,1
 tallinna-ulikool,Tallinna Ülikool,EE,viranomainen,17,0,,1,0.0003,3
-foundation-elm-media,"Foundation ""ELM MEDIA",LV,viranomainen,2,0,,4,0.0003,1
-wwf-suomi-sr,Wwf Suomi Sr,FI,viranomainen,2,0,,4,0.0003,1
 lappeenrannan-lahden-teknillinen-yliopis,Lappeenrannan-Lahden Teknillinen Yliopisto Lut,FI,yliopisto,2,0,,4,0.0003,1
-tyollisyys-kehittamis-ja-hallintokeskus,Tyollisyys- Kehittamis- Ja Hallintokeskus,FI,viranomainen,2,0,,4,0.0003,1
 johann-heinrich-von-thuenen-institut,Johann Heinrich Von Thuenen-Institut,DE-NI,tutkimuslaitos,3,0,,5,0.0002,1
 arei,Institute of Agricultural Resources and Economics,LV,tutkimuslaitos,2,1,H-LV,3,0.0002,1
 lunds-universitet,Lunds Universitet,SE,yliopisto,2,0,,2,0.0002,2
-biedriba-baltijas-dabas-kapitala-institu,Biedriba Baltijas dabas kapitala instituts,LV,tutkimuslaitos,2,0,,2,0.0002,1
+foundation-elm-media,"Foundation ""ELM MEDIA",LV,viranomainen,2,0,,4,0.0002,1
+wwf-suomi-sr,Wwf Suomi Sr,FI,viranomainen,2,0,,4,0.0002,1
+tyollisyys-kehittamis-ja-hallintokeskus,Tyollisyys- Kehittamis- Ja Hallintokeskus,FI,viranomainen,2,0,,4,0.0002,1
 sia-sita-nature-park,"SIA ""Sita Nature park""",LV,viranomainen,2,0,,3,0.0002,1
 nlwkn,NLWKN,DE-NI,viranomainen,8,0,,1,0.0001,4
 rmk,Riigimetsa Majandamise Keskus (RMK),EE,viranomainen,8,0,,1,0.0001,6
 agricultural-university-of-iceland,Agricultural University of Iceland,FI,yliopisto,2,0,,4,0.0001,1
+biedriba-baltijas-dabas-kapitala-institu,Biedriba Baltijas dabas kapitala instituts,LV,tutkimuslaitos,2,0,,2,0.0001,1
 naturschutzstiftung-des-landkreises-cuxh,Naturschutzstiftung des Landkreises Cuxhaven,DE-NI,jarjesto,6,0,,1,0.0,8
 tallinna-ulikooli-okoloogia-instituut,Tallinna Ülikooli Ökoloogia Instituut,EE,viranomainen,5,0,,1,0.0,10
-tallinna-tehnikaulikool,Tallinna Tehnikaülikool,EE,viranomainen,4,0,,1,0.0,14
+tallinna-tehnikaulikool,Tallinna Tehnikaülikool,EE,viranomainen,4,0,,1,0.0,16
 kehittamis-ja-hallintokeskus,kehittämis- ja hallintokeskus,FI,viranomainen,4,0,,1,0.0,7
 keha,ELY-keskusten kehittämis- ja hallintokeskus (KEHA),FI,viranomainen,3,0,,1,0.0,7
-nabu-kreisverband-gifhorn,NABU Kreisverband Gifhorn,DE-NI,jarjesto,3,0,,1,0.0,17
-kaakkois-suomen-ammattikorkeakoulu,Kaakkois-Suomen Ammattikorkeakoulu,FI,amk,3,0,,1,0.0,20
-suomen-riistanhoito-saatio-sr,Suomen Riistanhoito-Säätiö sr,FI,jarjesto,3,0,,1,0.0,21
+landkreis-stade,Landkreis Stade,DE-NI,viranomainen,3,0,,1,0.0,13
+landkreis-friesland,Landkreis Friesland,DE-NI,viranomainen,3,0,,1,0.0,18
+landkreis-emsland,Landkreis Emsland,DE-NI,viranomainen,3,0,,1,0.0,19
+landkreis-cuxhaven,Landkreis Cuxhaven,DE-NI,viranomainen,3,0,,1,0.0,21
+nabu-kreisverband-gifhorn,NABU Kreisverband Gifhorn,DE-NI,jarjesto,3,0,,1,0.0,22
+kaakkois-suomen-ammattikorkeakoulu,Kaakkois-Suomen Ammattikorkeakoulu,FI,amk,3,0,,1,0.0,25
+suomen-riistanhoito-saatio-sr,Suomen Riistanhoito-Säätiö sr,FI,jarjesto,3,0,,1,0.0,26
 nmu,Niedersächsisches Umweltministerium,DE-NI,viranomainen,2,0,,1,0.0,4
-landkreis-stade,Landkreis Stade,DE-NI,viranomainen,2,0,,1,0.0,24
-bund-fur-umwelt-und-naturschutz,Bund für Umwelt und Naturschutz,DE-NI,jarjesto,2,0,,1,0.0,25
-hochschule-hannover,Hochschule Hannover IfBB - Institut für Biokunststoffe und Bioverbundwerkstoffe,DE-NI,amk,2,0,,1,0.0,13
-universitat-greifswald,Universität Greifswald,DE,yliopisto,2,0,,2,0.0,26
-landkreis-cuxhaven,Landkreis Cuxhaven,DE-NI,viranomainen,2,0,,1,0.0,27
-landkreis-emsland,Landkreis Emsland,DE-NI,viranomainen,2,0,,1,0.0,28
-landkreis-osterholz,Landkreis Osterholz,DE-NI,viranomainen,2,0,,1,0.0,29
-landkreis-friesland,Landkreis Friesland,DE-NI,viranomainen,2,0,,1,0.0,30
-keila-linnavalitsus,Keila Linnavalitsus,EE,viranomainen,2,0,,1,0.0,32
-mittetulundusuhing-eesti-turbaliit,Mittetulundusühing Eesti Turbaliit,EE,viranomainen,2,0,,1,0.0,33
-stockholms-universitet,Stockholms Universitet,SE,yliopisto,2,0,,2,0.0,36
+bund-fur-umwelt-und-naturschutz,Bund für Umwelt und Naturschutz,DE-NI,jarjesto,2,0,,1,0.0,29
+hochschule-hannover,Hochschule Hannover IfBB - Institut für Biokunststoffe und Bioverbundwerkstoffe,DE-NI,amk,2,0,,1,0.0,15
+universitat-rostock,Universität Rostock,DE,yliopisto,2,0,,2,0.0,31
+universitat-greifswald,Universität Greifswald,DE,yliopisto,2,0,,2,0.0,32
+ostfalia-hochschule-fur-angewandte-wisse,Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel,DE-NI,amk,2,0,,1,0.0,20
+landkreis-osterholz,Landkreis Osterholz,DE-NI,viranomainen,2,0,,1,0.0,33
+ou-eesti-turbauuringute-keskus,OÜ Eesti Turbauuringute Keskus,EE,viranomainen,2,0,,1,0.0,35
+keila-linnavalitsus,Keila Linnavalitsus,EE,viranomainen,2,0,,1,0.0,36
+mittetulundusuhing-eesti-turbaliit,Mittetulundusühing Eesti Turbaliit,EE,viranomainen,2,0,,1,0.0,37
+stockholms-universitet,Stockholms Universitet,SE,yliopisto,2,0,,2,0.0,40
 vtt,Vtt,FI,viranomainen,2,0,,5,0.0,1
-gate-21,Gate 21,,viranomainen,2,0,,2,0.0,37
-novarbo,Novarbo,FI,viranomainen,2,0,,2,0.0,18
-biolan,Biolan,FI,viranomainen,2,0,,2,0.0,18
-john-nurmisen-saatio-sr,John Nurmisen Säätiö sr,FI,jarjesto,2,0,,1,0.0,19
-luonnonperintosaatio-sr,Luonnonperintösäätiö sr,FI,jarjesto,2,0,,1,0.0,19
+gate-21,Gate 21,,viranomainen,2,0,,2,0.0,41
+novarbo,Novarbo,FI,viranomainen,2,0,,2,0.0,23
+biolan,Biolan,FI,viranomainen,2,0,,2,0.0,23
+john-nurmisen-saatio-sr,John Nurmisen Säätiö sr,FI,jarjesto,2,0,,1,0.0,24
+luonnonperintosaatio-sr,Luonnonperintösäätiö sr,FI,jarjesto,2,0,,1,0.0,24
 teknologian-tutkimuskeskus-vtt,Teknologian tutkimuskeskus VTT,FI,tutkimuslaitos,2,0,,5,0.0,1
-oulun-ammattikorkeakoulu,Oulun Ammattikorkeakoulu,FI,amk,2,0,,1,0.0,38
-suomen-humanistinen-ammattikorkeakoulu,Suomen Humanistinen Ammattikorkeakoulu,FI,amk,2,0,,1,0.0,39
-pohjois-savon-luonnonsuojelupiiri,Pohjois-Savon luonnonsuojelupiiri,FI,jarjesto,2,0,,1,0.0,40
-kokemaenjoen-vesiston-vesiensuojeluyhdis,Kokemäenjoen vesistön vesiensuojeluyhdistys,FI,jarjesto,2,0,,1,0.0,41
-lestijarven-kunta,Lestijärven kunta,FI,viranomainen,2,0,,1,0.0,42
+oulun-ammattikorkeakoulu,Oulun Ammattikorkeakoulu,FI,amk,2,0,,1,0.0,42
+suomen-humanistinen-ammattikorkeakoulu,Suomen Humanistinen Ammattikorkeakoulu,FI,amk,2,0,,1,0.0,43
+pohjois-savon-luonnonsuojelupiiri,Pohjois-Savon luonnonsuojelupiiri,FI,jarjesto,2,0,,1,0.0,44
+kokemaenjoen-vesiston-vesiensuojeluyhdis,Kokemäenjoen vesistön vesiensuojeluyhdistys,FI,jarjesto,2,0,,1,0.0,45
+lestijarven-kunta,Lestijärven kunta,FI,viranomainen,2,0,,1,0.0,46
 tapio,Tapio,FI,tutkimuslaitos,2,0,,4,0.0,1
-iin-micropolis,Iin Micropolis,FI,viranomainen,2,0,,1,0.0,43
-oulun-kaupunki,Oulun kaupunki,FI,viranomainen,2,0,,1,0.0,45
-skogsstyrelsen,Skogsstyrelsen,SE,viranomainen,2,0,,1,0.0,47
+iin-micropolis,Iin Micropolis,FI,viranomainen,2,0,,1,0.0,47
+oulun-kaupunki,Oulun kaupunki,FI,viranomainen,2,0,,1,0.0,49
+skogsstyrelsen,Skogsstyrelsen,SE,viranomainen,2,0,,1,0.0,51
+3-n-kompetenzzentrum,3 N Kompetenzzentrum,EU,tutkimuslaitos,2,0,,2,0.0,1
 chydenius,Kokkolan yliopistokeskus Chydenius,FI,yliopisto,1,1,H-FI,3,0.0,1
 ep-ely,Etelä-Pohjanmaan ELY-keskus,FI,viranomainen,1,0,,1,0.0,7
 pp-ely,Pohjois-Pohjanmaan ELY-keskus,FI,viranomainen,1,0,,1,0.0,7
@@ -103,73 +107,84 @@ sykli,SYKLI Environmental School of Finland,FI,jarjesto,1,1,H-LV,4,0.0,1
 hiiliporssi,Hiilipörssi Oy,FI,yritys,1,1,H-FI-AKA,2,0.0,1
 rtu,Riga Technical University,LV,yliopisto,1,1,H-LV,3,0.0,1
 ies,Institute for Environmental Solutions,LV,tutkimuslaitos,1,1,H-LV,3,0.0,1
-cfla,Central Finance and Contracting Agency,LV,viranomainen,1,0,,1,0.0,23
-lv-regions,Latvian suunnittelualueet,LV,viranomainen,1,0,,1,0.0,23
-nbas,Nature Based Agri Solutions (FarmPEAT),IE,yritys,1,0,,1,0.0,11
-wsi,Wetland Surveys Ireland,IE,yritys,1,0,,1,0.0,11
-irl,Irish Rural Link,IE,jarjesto,1,0,,1,0.0,11
-umeras,Umeras Community Development Group,IE,jarjesto,1,0,,1,0.0,11
+cfla,Central Finance and Contracting Agency,LV,viranomainen,1,0,,1,0.0,28
+lv-regions,Latvian suunnittelualueet,LV,viranomainen,1,0,,1,0.0,28
+nbas,Nature Based Agri Solutions (FarmPEAT),IE,yritys,1,0,,1,0.0,12
+wsi,Wetland Surveys Ireland,IE,yritys,1,0,,1,0.0,12
+irl,Irish Rural Link,IE,jarjesto,1,0,,1,0.0,12
+umeras,Umeras Community Development Group,IE,jarjesto,1,0,,1,0.0,12
 tcd,Trinity College Dublin,IE,yliopisto,1,1,H-IE-GAL,2,0.0,1
 epa-ie,Environmental Protection Agency (IE),IE,viranomainen,1,1,H-IE-LIFE,2,0.0,1
 intrigo,Intrigo Ltd,IE,yritys,1,1,H-IE-LIFE,2,0.0,1
-emra,Eastern and Midland Regional Assembly,IE,viranomainen,1,2,H-FI H-IE-JTF,1,0.0,109
+emra,Eastern and Midland Regional Assembly,IE,viranomainen,1,2,H-FI H-IE-JTF,1,0.0,120
 ml-ni,Niedersächsisches Landwirtschaftsministerium,DE-NI,viranomainen,1,0,,1,0.0,4
+landkreis-rotenburg,Landkreis Rotenburg,DE-NI,viranomainen,1,0,,1,0.0,52
 leibniz-institut-fur-angewandte-geophysi,Leibniz-Institut für Angewandte Geophysik,DE-NI,tutkimuslaitos,1,0,,2,0.0,2
 sydvatten,Sydvatten,SE,viranomainen,1,0,,2,0.0,2
 oldenburgisch-ostfriesischer-wasserverba,Oldenburgisch-Ostfriesischer Wasserverband,DE-NI,viranomainen,1,0,,2,0.0,2
 dachverband-feldberegnung-uelzen,Dachverband Feldberegnung Uelzen,DE-NI,viranomainen,1,0,,2,0.0,2
-landkreis-luneburg,Landkreis Lüneburg,DE-NI,viranomainen,1,0,,1,0.0,48
-offis,OFFIS Institut für Informatik,DE-NI,tutkimuslaitos,1,0,,1,0.0,12
-thorkas-ug-i-g,Thorkas UG i.G.,DE-NI,viranomainen,1,0,,1,0.0,12
-bonk-baumschulen-handels,Bonk Baumschulen Handels,DE-NI,viranomainen,1,0,,1,0.0,12
-baumschul-beratungsring-weser-ems,Baumschul-Beratungsring Weser-Ems,DE-NI,viranomainen,1,0,,1,0.0,12
-dammtechnik-neuhaus,Dämmtechnik Neuhaus,DE-NI,viranomainen,1,0,,1,0.0,13
-wester-gbr,Wester GbR,DE-NI,viranomainen,1,0,,1,0.0,13
-universitat-rostock,Universität Rostock,DE,yliopisto,1,0,,2,0.0,49
-torfwerk-moorkultur-ramsloh-werner-koch-,Torfwerk Moorkultur Ramsloh Werner Koch GmbH & Co. KG,DE-NI,yritys,1,0,,1,0.0,50
-schmedt,Schmedt,DE-NI,yritys,1,0,,1,0.0,51
-archehof-rolfes,Archehof Rolfes,DE-NI,yritys,1,0,,1,0.0,52
-naturschutzstiftung-grafschaft-bentheim,Naturschutzstiftung Grafschaft Bentheim,DE-NI,jarjesto,1,0,,1,0.0,53
+johann-heinrich-von-thunen-institut,Johann Heinrich von Thünen-Institut,DE-NI,tutkimuslaitos,1,0,,2,0.0,1
+landkreis-luneburg,Landkreis Lüneburg,DE-NI,viranomainen,1,0,,1,0.0,53
+georg-august-universitat-gottingen,Georg-August-Universität Göttingen,DE-NI,yliopisto,1,0,,1,0.0,30
+technische-universitat-clausthal,Technische Universität Clausthal,DE-NI,yliopisto,1,0,,1,0.0,30
+int-naturpark-bourtanger-moor-veenland,Int. Naturpark Bourtanger Moor-Veenland,DE-NI,viranomainen,1,0,,1,0.0,54
+offis,OFFIS Institut für Informatik,DE-NI,tutkimuslaitos,1,0,,1,0.0,14
+thorkas-ug-i-g,Thorkas UG i.G.,DE-NI,viranomainen,1,0,,1,0.0,14
+bonk-baumschulen-handels,Bonk Baumschulen Handels,DE-NI,viranomainen,1,0,,1,0.0,14
+baumschul-beratungsring-weser-ems,Baumschul-Beratungsring Weser-Ems,DE-NI,viranomainen,1,0,,1,0.0,14
+internationaler-naturpark-bourtanger-moo,Internationaler Naturpark Bourtanger Moor-Bargerveen,DE-NI,viranomainen,1,0,,1,0.0,55
+dammtechnik-neuhaus,Dämmtechnik Neuhaus,DE-NI,viranomainen,1,0,,1,0.0,15
+wester-gbr,Wester GbR,DE-NI,viranomainen,1,0,,1,0.0,15
+torfwerk-moorkultur-ramsloh-werner-koch-,Torfwerk Moorkultur Ramsloh Werner Koch GmbH & Co. KG,DE-NI,yritys,1,0,,1,0.0,56
+schmedt,Schmedt,DE-NI,yritys,1,0,,1,0.0,57
+archehof-rolfes,Archehof Rolfes,DE-NI,yritys,1,0,,1,0.0,58
+naturschutzstiftung-grafschaft-bentheim,Naturschutzstiftung Grafschaft Bentheim,DE-NI,jarjesto,1,0,,1,0.0,59
+nlwkn-betriebsstelle-luneburg,NLWKN Betriebsstelle Lüneburg,DE-NI,viranomainen,1,0,,1,0.0,60
 hochschule-osnabruck,Hochschule Osnabrück,DE-NI,amk,1,0,,2,0.0,1
-landkreis-vechta,Landkreis Vechta,DE-NI,viranomainen,1,0,,1,0.0,54
-staatliche-moorverwaltung,Staatliche Moorverwaltung,DE-NI,viranomainen,1,0,,1,0.0,55
-niedersachsisches-ministerium-fur-umwelt,Niedersachsisches Ministerium Fur Umwelt Energie Und Klimaschutz,DE-NI,viranomainen,1,0,,1,0.0,31
-kusten-und-naturschutz,Kusten- Und Naturschutz,DE-NI,viranomainen,1,0,,1,0.0,31
-landkreis-verden,Landkreis Verden,DE-NI,viranomainen,1,0,,1,0.0,56
-niedersachsische-landesforsten-aor,Niedersächsische Landesforsten AöR,DE-NI,viranomainen,1,0,,1,0.0,57
-niedersachsische-landesforsten-aor-forst,Niedersächsische Landesforsten AöR Forstamt Neuhaus,DE-NI,viranomainen,1,0,,1,0.0,58
-niedersachsische-landesforsten-a-o-r-for,Niedersächsische Landesforsten A.ö.R. Forstamt Dassel,DE-NI,viranomainen,1,0,,1,0.0,59
+landkreis-vechta,Landkreis Vechta,DE-NI,viranomainen,1,0,,1,0.0,61
+staatliche-moorverwaltung,Staatliche Moorverwaltung,DE-NI,viranomainen,1,0,,1,0.0,62
+niedersachsisches-ministerium-fur-umwelt,Niedersachsisches Ministerium Fur Umwelt Energie Und Klimaschutz,DE-NI,viranomainen,1,0,,1,0.0,34
+kusten-und-naturschutz,Kusten- Und Naturschutz,DE-NI,viranomainen,1,0,,1,0.0,34
+landkreis-verden,Landkreis Verden,DE-NI,viranomainen,1,0,,1,0.0,63
+niedersachsische-landesforsten-aor,Niedersächsische Landesforsten AöR,DE-NI,viranomainen,1,0,,1,0.0,64
+niedersachsische-landesforsten-aor-forst,Niedersächsische Landesforsten AöR Forstamt Neuhaus,DE-NI,viranomainen,1,0,,1,0.0,65
+niedersachsische-landesforsten-a-o-r-for,Niedersächsische Landesforsten A.ö.R. Forstamt Dassel,DE-NI,viranomainen,1,0,,1,0.0,66
 boerenbond-projecten-vzw,Boerenbond Projecten vzw,DE-NI,viranomainen,1,0,,4,0.0,1
 constellr,constellr,DE-NI,viranomainen,1,0,,4,0.0,1
-carl-von-ossietzky-universitat-oldenburg,Carl von Ossietzky Universität Oldenburg,DE-NI,yliopisto,1,0,,1,0.0,60
-ministerium-fur-klimaschutz,Ministerium für Klimaschutz,DE-NI,viranomainen,1,0,,1,0.0,61
-europaisches-fachzentrum-moor-und-klima-,Europäisches Fachzentrum Moor und Klima Wagenfeld,DE-NI,tutkimuslaitos,1,0,,1,0.0,62
+carl-von-ossietzky-universitat-oldenburg,Carl von Ossietzky Universität Oldenburg,DE-NI,yliopisto,1,0,,1,0.0,67
+ministerium-fur-klimaschutz,Ministerium für Klimaschutz,DE-NI,viranomainen,1,0,,1,0.0,68
+okologische-schutzstation-steinhuder-mee,Ökologische Schutzstation Steinhuder Meer,DE-NI,viranomainen,1,0,,1,0.0,69
+landkreis-heidekreis,Landkreis Heidekreis,DE-NI,viranomainen,1,0,,1,0.0,70
+technische-universitat-braunschweig,Technische Universität Braunschweig,DE-NI,yliopisto,1,0,,1,0.0,20
+europaisches-fachzentrum-moor-und-klima-,Europäisches Fachzentrum Moor und Klima Wagenfeld,DE-NI,tutkimuslaitos,1,0,,1,0.0,71
 fachhochschule-kiel,Fachhochschule Kiel,DE-SH,amk,1,0,,1,0.0,9
 bearbeitungsgebietsverband-wagrien-fehma,Bearbeitungsgebietsverband Wagrien-Fehmarn,DE-SH,viranomainen,1,0,,1,0.0,9
 wasser-und-bodenverband-oldenburg,Wasser- und Bodenverband Oldenburg,DE-SH,viranomainen,1,0,,1,0.0,9
 kreisbauernverband-ostholstein-lubeck,Kreisbauernverband Ostholstein-Lübeck,DE-SH,viranomainen,1,0,,1,0.0,9
 naturschutzbegleitung,Naturschutzbegleitung,DE-SH,viranomainen,1,0,,1,0.0,9
-mittteulundusuhing-keskkonna-ja-metsandu,Mittteulundusühing Keskkonna ja Metsanduse Arenduskeskus,EE,viranomainen,1,0,,1,0.0,63
+mittteulundusuhing-keskkonna-ja-metsandu,Mittteulundusühing Keskkonna ja Metsanduse Arenduskeskus,EE,viranomainen,1,0,,1,0.0,72
 arheovisioon-mtu,Arheovisioon MTü,EE,viranomainen,1,0,,4,0.0,1
-pollumajandusuuringute-keskus,Põllumajandusuuringute Keskus,EE,viranomainen,1,0,,1,0.0,64
-mittetulundusuhing-peatland-congress-202,Mittetulundusühing Peatland Congress 2020,EE,viranomainen,1,0,,1,0.0,65
-keskkonnateabe-keskus,Keskkonnateabe Keskus,EE,viranomainen,1,0,,1,0.0,66
+pollumajandusuuringute-keskus,Põllumajandusuuringute Keskus,EE,viranomainen,1,0,,1,0.0,73
+milrem,Milrem,EE,viranomainen,1,0,,1,0.0,74
+mittetulundusuhing-peatland-congress-202,Mittetulundusühing Peatland Congress 2020,EE,viranomainen,1,0,,1,0.0,75
+keskkonnateabe-keskus,Keskkonnateabe Keskus,EE,viranomainen,1,0,,1,0.0,76
 maaelu-teadmuskeskus,Maaelu Teadmuskeskus,EE,viranomainen,1,0,,2,0.0,1
-regionaal-ja-pollumajandusministeerium,Regionaal- ja Põllumajandusministeerium,EE,viranomainen,1,0,,1,0.0,67
+regionaal-ja-pollumajandusministeerium,Regionaal- ja Põllumajandusministeerium,EE,viranomainen,1,0,,1,0.0,77
+mikskaar-miksgrow,Mikskaar Miksgrow,EE,viranomainen,1,0,,1,0.0,78
 estonian-wetland-society,Estonian Wetland Society,EE,viranomainen,1,0,,3,0.0,1
-kliimaministeerium,Kliimaministeerium,EE,viranomainen,1,0,,1,0.0,68
-riikliku-looduskaitsekeskus,Riikliku Looduskaitsekeskus,EE,viranomainen,1,0,,1,0.0,69
-akcelerator-drustvenih-promjena-zid,Akcelerator Društvenih Promjena-Zid,,viranomainen,1,0,,2,0.0,34
-association-des-chambres-d-agriculture-d,Association des Chambres d'Agriculture de l'Arc Atlantique,,jarjesto,1,0,,2,0.0,15
+kliimaministeerium,Kliimaministeerium,EE,viranomainen,1,0,,1,0.0,79
+riikliku-looduskaitsekeskus,Riikliku Looduskaitsekeskus,EE,viranomainen,1,0,,1,0.0,80
+akcelerator-drustvenih-promjena-zid,Akcelerator Društvenih Promjena-Zid,,viranomainen,1,0,,2,0.0,38
+association-des-chambres-d-agriculture-d,Association des Chambres d'Agriculture de l'Arc Atlantique,,jarjesto,1,0,,2,0.0,11
 elava-itameri-saatio-sr,Elava Itameri Saatio Sr,FI,jarjesto,1,0,,2,0.0,1
-broads-authority,Broads Authority,,viranomainen,1,0,,2,0.0,35
+broads-authority,Broads Authority,,viranomainen,1,0,,2,0.0,39
 finsilva,Finsilva,FI,viranomainen,1,0,,4,0.0,1
 national-university-of-ireland-galway,"National University of Ireland, Galway",IE,yliopisto,1,0,,3,0.0,1
 jade-hochschule-oldenburg,Jade Hochschule Oldenburg,DE-NI,amk,1,0,,2,0.0,1
 energiewert-cloppenburg,Energiewert Cloppenburg,DE-NI,viranomainen,1,0,,2,0.0,1
 tallinn-university,Tallinn University,EE,yliopisto,1,0,,4,0.0,1
 lake-engure-nature-park-fund,Lake Engure Nature Park Fund,LV,viranomainen,1,0,,4,0.0,1
-naturschutzbund-deutschland-nabu-ev,Naturschutzbund Deutschland (Nabu)Ev,,jarjesto,1,0,,2,0.0,70
+naturschutzbund-deutschland-nabu-ev,Naturschutzbund Deutschland (Nabu)Ev,,jarjesto,1,0,,2,0.0,81
 tiina-ja-antti-herlinin-saatio-sr,Tiina Ja Antti Herlinin Saatio Sr,FI,jarjesto,1,0,,4,0.0,1
 scania-suomi,Scania Suomi,FI,viranomainen,1,0,,4,0.0,1
 kiteen-mato-ja-multa,Kiteen Mato Ja Multa,FI,viranomainen,1,0,,4,0.0,1
@@ -215,46 +230,46 @@ humak-university-of-applied-sciences,Humak University of Applied Sciences,FI,amk
 norwegian-university-of-science-and-tech,Norwegian University of Science and Technology,FI,yliopisto,1,0,,2,0.0,1
 hameen-ammattikorkeakoulu,Hämeen ammattikorkeakoulu,FI,amk,1,0,,1,0.0,1
 biokasvuvoima,Biokasvuvoima,FI,viranomainen,1,0,,1,0.0,1
-jussi-syrjamaki,Jussi Syrjämäki,FI,viranomainen,1,0,,1,0.0,71
+jussi-syrjamaki,Jussi Syrjämäki,FI,viranomainen,1,0,,1,0.0,82
 tyotehoseura,Työtehoseura,FI,viranomainen,1,0,,1,0.0,1
 metsanhoitoyhdistys-paijanne,Metsänhoitoyhdistys Päijänne,FI,jarjesto,1,0,,1,0.0,1
-lansirannikon-koulutus,Länsirannikon Koulutus,FI,viranomainen,1,0,,1,0.0,72
+lansirannikon-koulutus,Länsirannikon Koulutus,FI,viranomainen,1,0,,1,0.0,83
 oulu-university-of-applied-sciences,Oulu university of applied sciences,FI,amk,1,0,,4,0.0,1
-koumet,KouMet,FI,viranomainen,1,0,,1,0.0,73
-tuusulan-kunta,Tuusulan kunta,FI,viranomainen,1,0,,1,0.0,74
-hetejarven-kalastuskunta,Hetejärven Kalastuskunta,FI,viranomainen,1,0,,1,0.0,75
+koumet,KouMet,FI,viranomainen,1,0,,1,0.0,84
+tuusulan-kunta,Tuusulan kunta,FI,viranomainen,1,0,,1,0.0,85
+hetejarven-kalastuskunta,Hetejärven Kalastuskunta,FI,viranomainen,1,0,,1,0.0,86
 avoin,Avoin,FI,viranomainen,1,0,,4,0.0,1
 koulutuskeskus-sedu,Koulutuskeskus Sedu,FI,viranomainen,1,0,,1,0.0,1
-keuruun-kaupunki,Keuruun kaupunki,FI,viranomainen,1,0,,1,0.0,76
-forest-holding-finland,Forest Holding Finland,FI,viranomainen,1,0,,1,0.0,77
+keuruun-kaupunki,Keuruun kaupunki,FI,viranomainen,1,0,,1,0.0,87
+forest-holding-finland,Forest Holding Finland,FI,viranomainen,1,0,,1,0.0,88
 turun-kaupunki,Turun kaupunki,FI,viranomainen,1,0,,4,0.0,1
 joensuun-kaupunki,Joensuun kaupunki,FI,viranomainen,1,0,,4,0.0,1
 lahden-kaupunki,Lahden kaupunki,FI,viranomainen,1,0,,4,0.0,1
 espoon-kaupunki,Espoon kaupunki,FI,viranomainen,1,0,,4,0.0,1
 mittuniversitetet,Mittuniversitetet,FI,yliopisto,1,0,,3,0.0,1
-oy-alholmens-kraft,Oy Alholmens Kraft,FI,yritys,1,0,,1,0.0,78
-tampereen-yliopisto,Tampereen yliopisto,FI,yliopisto,1,0,,1,0.0,79
+oy-alholmens-kraft,Oy Alholmens Kraft,FI,yritys,1,0,,1,0.0,89
+tampereen-yliopisto,Tampereen yliopisto,FI,yliopisto,1,0,,1,0.0,90
 ezeru-un-purvu-izpetes-centrs,Ezeru Un Purvu Izpetes Centrs,LV,viranomainen,1,0,,4,0.0,1
-petajaveden-kunta,Petäjäveden kunta,FI,viranomainen,1,0,,1,0.0,80
+petajaveden-kunta,Petäjäveden kunta,FI,viranomainen,1,0,,1,0.0,91
 suomen-luonnonsuojeluliitto,Suomen Luonnonsuojeluliitto,FI,viranomainen,1,0,,4,0.0,1
-kokkolan-energia,Kokkolan Energia,FI,viranomainen,1,0,,1,0.0,81
-linttipower,LinttiPower,FI,yritys,1,0,,1,0.0,82
-luontokollektiivi,Luontokollektiivi,FI,jarjesto,1,0,,1,0.0,83
+kokkolan-energia,Kokkolan Energia,FI,viranomainen,1,0,,1,0.0,92
+linttipower,LinttiPower,FI,yritys,1,0,,1,0.0,93
+luontokollektiivi,Luontokollektiivi,FI,jarjesto,1,0,,1,0.0,94
 university-of-turku,University of Turku,FI,yliopisto,1,0,,4,0.0,1
-kampsajoen-vesienhoitoyhdistys,Kampsajoen vesienhoitoyhdistys,FI,jarjesto,1,0,,1,0.0,84
+kampsajoen-vesienhoitoyhdistys,Kampsajoen vesienhoitoyhdistys,FI,jarjesto,1,0,,1,0.0,95
 rise-research-institutes-of-sweden,Rise Research Institutes Of Sweden,SE,tutkimuslaitos,1,0,,7,0.0,1
 foundation-scholars-the-other-members-of,Foundation Scholars & The Other Members Of Board,IE,viranomainen,1,0,,7,0.0,1
 csc-tieteen-tietotekniikan-keskus,Csc-Tieteen Tietotekniikan Keskus,FI,viranomainen,1,0,,7,0.0,1
 tapio-palvelut,Tapio Palvelut,FI,tutkimuslaitos,1,0,,7,0.0,1
-kymijoen-vesi-ja-ymparisto,Kymijoen vesi ja ympäristö,FI,viranomainen,1,0,,1,0.0,85
+kymijoen-vesi-ja-ymparisto,Kymijoen vesi ja ympäristö,FI,viranomainen,1,0,,1,0.0,96
 ruotsin-maataloustieteellinen-yliopisto-,Ruotsin maataloustieteellinen yliopisto SLU,SE,yliopisto,1,0,,3,0.0,1
 tarton-yliopisto,Tarton yliopisto,EE,yliopisto,1,0,,3,0.0,1
 kouvola-innovation,Kouvola Innovation,FI,viranomainen,1,0,,4,0.0,1
 suomen-ymparistoopisto-sykli,Suomen ympäristöopisto SYKLI,FI,viranomainen,1,0,,4,0.0,1
-kajaani-university-of-applied-sciences,Kajaani University of Applied Sciences,FI,amk,1,0,,1,0.0,44
-kajaanin-kaupunki,Kajaanin kaupunki,FI,viranomainen,1,0,,1,0.0,44
+kajaani-university-of-applied-sciences,Kajaani University of Applied Sciences,FI,amk,1,0,,1,0.0,48
+kajaanin-kaupunki,Kajaanin kaupunki,FI,viranomainen,1,0,,1,0.0,48
 maaseudun-sivistysliiton-vaara-karjalan-,Maaseudun Sivistysliiton Vaara-Karjalan kulttuuriyhdistys,FI,jarjesto,1,0,,2,0.0,1
-mikkelin-kaupunki,Mikkelin kaupunki,FI,viranomainen,1,0,,1,0.0,86
+mikkelin-kaupunki,Mikkelin kaupunki,FI,viranomainen,1,0,,1,0.0,97
 tampere-university-foundation-finland,Tampere University Foundation. Finland,FI,yliopisto,1,0,,4,0.0,1
 oulu-university-of-applied-sciences-finl,Oulu University of Applied Sciences. Finland,FI,amk,1,0,,4,0.0,1
 rauman-meriteollisuuskiinteistot-oy-finl,Rauman Meriteollisuuskiinteistöt Oy. Finland,FI,yritys,1,0,,4,0.0,1
@@ -264,30 +279,30 @@ council-of-tampere-region-finland,Council of Tampere Region. Finland,FI,viranoma
 helsinki-uusimaa-regional-council-finlan,Helsinki-Uusimaa Regional Council. Finland,FI,viranomainen,1,0,,4,0.0,1
 lauttasaari-seura-drumso-sallskapet,Lauttasaari Seura Drumsö Sällskapet,FI,viranomainen,1,0,,4,0.0,1
 ukipolis,Ukipolis,FI,viranomainen,1,0,,4,0.0,1
-harjun-oppimiskeskus,Harjun Oppimiskeskus,FI,viranomainen,1,0,,1,0.0,87
-lappeenrannan-kaupunki,Lappeenrannan kaupunki,FI,viranomainen,1,0,,1,0.0,88
-kehittamisyhtio-karstulanseutu,Kehittämisyhtiö Karstulanseutu,FI,viranomainen,1,0,,1,0.0,89
-oy-vaasan-ammattikorkeakoulu-vasa-yrkesh,Oy Vaasan ammattikorkeakoulu - Vasa yrkeshögskola,FI,amk,1,0,,1,0.0,90
-kuopion-energia,Kuopion Energia,FI,viranomainen,1,0,,1,0.0,91
-pyhajarvi-instituuttisaatio-sr,Pyhäjärvi-instituuttisäätiö sr,FI,jarjesto,1,0,,1,0.0,92
+harjun-oppimiskeskus,Harjun Oppimiskeskus,FI,viranomainen,1,0,,1,0.0,98
+lappeenrannan-kaupunki,Lappeenrannan kaupunki,FI,viranomainen,1,0,,1,0.0,99
+kehittamisyhtio-karstulanseutu,Kehittämisyhtiö Karstulanseutu,FI,viranomainen,1,0,,1,0.0,100
+oy-vaasan-ammattikorkeakoulu-vasa-yrkesh,Oy Vaasan ammattikorkeakoulu - Vasa yrkeshögskola,FI,amk,1,0,,1,0.0,101
+kuopion-energia,Kuopion Energia,FI,viranomainen,1,0,,1,0.0,102
+pyhajarvi-instituuttisaatio-sr,Pyhäjärvi-instituuttisäätiö sr,FI,jarjesto,1,0,,1,0.0,103
 tyrsky-konsultointi,Tyrsky-Konsultointi,FI,viranomainen,1,0,,4,0.0,1
-centria-ammattikorkeakoulu,Centria-ammattikorkeakoulu,FI,amk,1,0,,1,0.0,46
-ylivieskan-kaupunki,Ylivieskan kaupunki,FI,viranomainen,1,0,,1,0.0,46
-metsanhoitoyhdistys-lansi-suomi,Metsänhoitoyhdistys Länsi-Suomi,FI,jarjesto,1,0,,1,0.0,93
+centria-ammattikorkeakoulu,Centria-ammattikorkeakoulu,FI,amk,1,0,,1,0.0,50
+ylivieskan-kaupunki,Ylivieskan kaupunki,FI,viranomainen,1,0,,1,0.0,50
+metsanhoitoyhdistys-lansi-suomi,Metsänhoitoyhdistys Länsi-Suomi,FI,jarjesto,1,0,,1,0.0,104
 maanmittauslaitos,Maanmittauslaitos,FI,viranomainen,1,0,,4,0.0,1
 blackstairs-farming-group,Blackstairs Farming Group,IE,viranomainen,1,0,,4,0.0,1
 galway-mayo-institute-of-technology,Galway Mayo Institute of Technology,IE,tutkimuslaitos,1,0,,4,0.0,1
 manchester-metropolitan-university,Manchester Metropolitan University,IE,yliopisto,1,0,,3,0.0,1
 university-of-orleans,University of Orléans,IE,yliopisto,1,0,,3,0.0,1
 university-rennes,University Rennes,IE,yliopisto,1,0,,3,0.0,1
-rspb-ni,Rspb Ni,IE,jarjesto,1,0,,1,0.0,94
-mourne-and-down-district-council,Mourne and Down District Council,IE,viranomainen,1,0,,1,0.0,22
-ecochip-energy,Ecochip Energy,IE,viranomainen,1,0,,1,0.0,95
+rspb-ni,Rspb Ni,IE,jarjesto,1,0,,1,0.0,105
+mourne-and-down-district-council,Mourne and Down District Council,IE,viranomainen,1,0,,1,0.0,27
+ecochip-energy,Ecochip Energy,IE,viranomainen,1,0,,1,0.0,106
 mayo-county-council,Mayo County Council,IE,viranomainen,1,0,,1,0.0,1
 lough-carra-catchment-association,Lough Carra Catchment Association,IE,jarjesto,1,0,,1,0.0,1
 coillte-coillte-cga,Coillte(Coillte CGA),IE,viranomainen,1,0,,1,0.0,1
 department-of-the-environment-climate-co,"Department of the Environment, Climate & Communications",IE,viranomainen,1,0,,1,0.0,1
-kelly-s-nursery,Kelly's Nursery,IE,yritys,1,0,,1,0.0,96
+kelly-s-nursery,Kelly's Nursery,IE,yritys,1,0,,1,0.0,107
 fh-media-consulting,Fh Media Consulting,IE,viranomainen,1,0,,3,0.0,1
 abhainn-beo-company-limited-by-guarantee,Abhainn Beo Company Limited by Guarantee,IE,viranomainen,1,0,,3,0.0,1
 growing-media-ireland-company-limited-by,Growing Media Ireland Company Limited By Guarantee,IE,viranomainen,1,0,,3,0.0,1
@@ -300,10 +315,10 @@ galway-rural-development-company-clg,Galway Rural Development Company CLG,IE,vir
 integrated-resource-development-duhallow,Integrated Resource Development Duhallow CLG,IE,viranomainen,1,0,,4,0.0,1
 environmental-protection-agency,Environmental Protection Agency,IE,viranomainen,1,0,,4,0.0,1
 clare-local-development-company-clg,Clare Local Development Company CLG,IE,viranomainen,1,0,,4,0.0,1
-department-of-arts,Department of Arts,IE,viranomainen,1,0,,1,0.0,97
-derrymore-peat,Derrymore Peat,IE,viranomainen,1,0,,1,0.0,98
+department-of-arts,Department of Arts,IE,viranomainen,1,0,,1,0.0,108
+derrymore-peat,Derrymore Peat,IE,viranomainen,1,0,,1,0.0,109
 coillte-teoranta,Coillte Teoranta,IE,viranomainen,1,0,,1,0.0,1
-strawchip,Strawchip,IE,viranomainen,1,0,,1,0.0,99
+strawchip,Strawchip,IE,viranomainen,1,0,,1,0.0,110
 coillte-ireland,Coillte-Ireland,IE,viranomainen,1,0,,4,0.0,1
 the-heritage-council-ireland,The Heritage Council-Ireland,IE,viranomainen,1,0,,4,0.0,1
 biedriba-latvijas-biologiskas-lauksaimni,biedrība “Latvijas Bioloģiskās lauksaimniecības asociācija”,LV,viranomainen,1,0,,1,0.0,1
@@ -322,8 +337,8 @@ association-baltic-coasts,Association Baltic Coasts,LV,jarjesto,1,0,,5,0.0,1
 ministry-of-agriculture-of-the-republic-,Ministry of Agriculture of the Republic of Latvia,LV,viranomainen,1,0,,5,0.0,1
 zemnieku-saimnieciba-kaigi,zemnieku saimniecība “Kaigi”,LV,viranomainen,1,0,,2,0.0,1
 sia-komercsabiedriba-arosa-r,SIA komercsabiedrība “Arosa R”,LV,viranomainen,1,0,,2,0.0,1
-valmieras-novada-pasvaldiba,Valmieras novada pašvaldība,LV,viranomainen,1,0,,1,0.0,100
-priesgaisrines-apsaugos-ir-gelbejimo-dep,Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos,LV,viranomainen,1,0,,1,0.0,101
+valmieras-novada-pasvaldiba,Valmieras novada pašvaldība,LV,viranomainen,1,0,,1,0.0,111
+priesgaisrines-apsaugos-ir-gelbejimo-dep,Priešgaisrinės apsaugos ir gelbėjimo departamentas prie Vidaus reikalų ministerijos,LV,viranomainen,1,0,,1,0.0,112
 biedriba-baltijas-krasti,Biedrība “Baltijas krasti”,LV,viranomainen,1,0,,2,0.0,1
 z-s-kaleji,Z/S Kalēji,LV,viranomainen,1,0,,2,0.0,1
 biedriba-latvijas-kudras-asociacija,"Biedrība ""Latvijas kūdras asociācija",LV,viranomainen,1,0,,2,0.0,1
@@ -362,11 +377,11 @@ z-s-andrupeni,Z/S Andrupēni,LV,viranomainen,1,0,,2,0.0,1
 biolat,Biolat,LV,viranomainen,1,0,,2,0.0,1
 gourmet-industries,Gourmet Industries,LV,viranomainen,1,0,,2,0.0,1
 stadu-un-kudras-inovaciju-fonds,Stādu Un Kūdras Inovāciju Fonds,LV,viranomainen,1,0,,2,0.0,1
-green-landscaping-group,Green Landscaping Group,SE,viranomainen,1,0,,1,0.0,16
-stockholm-exergi,Stockholm Exergi,SE,viranomainen,1,0,,1,0.0,16
-locallife-sweden,LocalLife Sweden,SE,viranomainen,1,0,,1,0.0,16
-kth-royal-institute-of-technology,KTH Royal Institute of Technology,SE,tutkimuslaitos,1,0,,1,0.0,16
-allogro,Allogro,SE,viranomainen,1,0,,1,0.0,102
+green-landscaping-group,Green Landscaping Group,SE,viranomainen,1,0,,1,0.0,17
+stockholm-exergi,Stockholm Exergi,SE,viranomainen,1,0,,1,0.0,17
+locallife-sweden,LocalLife Sweden,SE,viranomainen,1,0,,1,0.0,17
+kth-royal-institute-of-technology,KTH Royal Institute of Technology,SE,tutkimuslaitos,1,0,,1,0.0,17
+allogro,Allogro,SE,viranomainen,1,0,,1,0.0,113
 lansstyrelsen-skane,Lansstyrelsen Skane,SE,viranomainen,1,0,,2,0.0,2
 helsingborgs-kommun,Helsingborgs Kommun,SE,viranomainen,1,0,,2,0.0,2
 goeteborgs-universitet,Goeteborgs Universitet,SE,yliopisto,1,0,,2,0.0,2
@@ -381,9 +396,9 @@ lansstyrelsen-i-varmlands-lan,LäNSSTYRELSEN I VäRMLANDS LäN,SE,viranomainen,1
 lansstyrelsen-i-kronobergs-lan,Lansstyrelsen I Kronobergs Lan,SE,viranomainen,1,0,,2,0.0,2
 karlstads-universitet,Karlstads Universitet,SE,yliopisto,1,0,,2,0.0,2
 lansstyrelsen-kalmar-lan,Lansstyrelsen Kalmar Lan,SE,viranomainen,1,0,,2,0.0,2
-hushallningssallskapet-i-norrbotten-vast,Hushållningssällskapet i Norrbotten-Västerbotten,SE,viranomainen,1,0,,1,0.0,103
-agroost-ideell-forening,Agroöst Ideell Förening,SE,viranomainen,1,0,,1,0.0,104
-hushallningssallskapet-sjuharad,Hushållningssällskapet Sjuhärad,SE,viranomainen,1,0,,1,0.0,105
+hushallningssallskapet-i-norrbotten-vast,Hushållningssällskapet i Norrbotten-Västerbotten,SE,viranomainen,1,0,,1,0.0,114
+agroost-ideell-forening,Agroöst Ideell Förening,SE,viranomainen,1,0,,1,0.0,115
+hushallningssallskapet-sjuharad,Hushållningssällskapet Sjuhärad,SE,viranomainen,1,0,,1,0.0,116
 county-administrative-board-of-stergtlan,County Administrative Board of stergtland,SE,viranomainen,1,0,,1,0.0,5
 county-administrative-board-of-blekinge-,County Administrative Board of Blekinge/ Länsstyrelsen i Blekinge län,SE,viranomainen,1,0,,1,0.0,5
 cab-ab-county-administrative-board-of-st,CAB AB(County Administrative Board of Stockholm/ Länsstyrelsen i Stockholms län),SE,viranomainen,1,0,,1,0.0,5
@@ -394,14 +409,24 @@ county-administrative-board-of-kalmar-la,County Administrative Board of Kalmar/ 
 county-administrative-board-of-sodermanl,County Administrative Board of Sodermanland/ Länsstyrelsen i Södermanlands län,SE,viranomainen,1,0,,1,0.0,5
 county-administrative-board-of-jamtland-,County Administrative Board of Jämtland/ Länsstyrelsen i Jämtlands län,SE,viranomainen,1,0,,1,0.0,5
 swedish-environmental-protection-agency-,Swedish Environmental Protection Agency/Naturvårdsverket,SE,viranomainen,1,0,,1,0.0,5
-county-administrative-board-of-skane,County Administrative Board of Skåne,SE,viranomainen,1,0,,1,0.0,106
-miljomatematik-malmo,Miljömatematik Malmö,SE,viranomainen,1,0,,1,0.0,107
+county-administrative-board-of-skane,County Administrative Board of Skåne,SE,viranomainen,1,0,,1,0.0,117
+miljomatematik-malmo,Miljömatematik Malmö,SE,viranomainen,1,0,,1,0.0,118
 sveaskog-forvaltnings,Sveaskog Forvaltnings,SE,viranomainen,1,0,,2,0.0,1
-archaea,Archaea,SE,viranomainen,1,0,,1,0.0,108
+archaea,Archaea,SE,viranomainen,1,0,,1,0.0,119
 mittetulundusuhing-arheovisioon,Mittetulundusühing Arheovisioon,EE,viranomainen,1,0,,4,0.0,1
 rigas-tehniska-universitate,Rīgas Tehniskā universitāte,LV,yliopisto,1,1,H-LV,3,0.0,1
 latvijas-biozinatnu-un-tehnologiju-unive,Latvijas Biozinātņu un tehnoloģiju universitāte,LV,yliopisto,1,1,H-LV,3,0.0,1
 vides-risinajumu-instituts,Vides risinājumu institūts,LV,tutkimuslaitos,1,1,H-LV,3,0.0,1
+landkreis-stade-amt-fur-naturschutz,Landkreis Stade Amt für Naturschutz,DE-NI,viranomainen,1,0,,1,0.0,13
+boske-substrat-und-torfwerk,Böske Substrat- und Torfwerk,EU,viranomainen,1,0,,2,0.0,1
+corntec,CornTec,DE-NI,viranomainen,1,0,,2,0.0,1
+jade-hochschule-oldenbrug,Jade Hochschule Oldenbrug,EU,amk,1,0,,2,0.0,1
+terhalle-holding-gmbh-co-kg,Terhalle Holding GmbH & Co. KG,EU,yritys,1,0,,2,0.0,1
+3n-kompetenzzentrum,3N-Kompetenzzentrum,EU,tutkimuslaitos,1,0,,2,0.0,1
+hochschule-emden-leer,Hochschule Emden/Leer,EU,amk,1,0,,2,0.0,11
+stiftung-okowerk-emden,Stiftung Ökowerk Emden,EU,jarjesto,1,0,,2,0.0,11
+universitat-vechta,Universität Vechta,EU,yliopisto,1,0,,2,0.0,11
+south-kerry-development-partnership-clg,South Kerry Development Partnership CLG,EU,viranomainen,1,0,,2,0.0,11
 uppsala-universitet,Uppsala Universitet,EU,yliopisto,1,0,,5,0.0,1
 nibio-norsk-institutt-for-biookonomi,Nibio - Norsk Institutt For Biookonomi,EU,tutkimuslaitos,1,0,,5,0.0,1
 treemetrics,Treemetrics,EU,viranomainen,1,0,,5,0.0,1
@@ -413,14 +438,11 @@ pohjois-pohjanmaan-ely-keskus,Pohjois-Pohjanmaan ELY-keskus,FI,viranomainen,1,0,
 intrigo-ltd-ireland,Intrigo Ltd.-Ireland,IE,yritys,1,1,H-IE-LIFE,2,0.0,1
 environment-protection-agency,Environment Protection Agency,IE,viranomainen,1,1,H-IE-LIFE,2,0.0,1
 department-of-housing-local-government-a,Department of Housing Local Government and Heritage-Ireland,IE,viranomainen,1,1,H-IE-LIFE,2,0.0,1
-landkreis-diepholz,Landkreis Diepholz,EU,viranomainen,1,0,,2,0.0,35
-stiftung-okowerk-emden,Stiftung Ökowerk Emden,EU,jarjesto,1,0,,2,0.0,15
-universitat-vechta,Universität Vechta,EU,yliopisto,1,0,,2,0.0,15
-south-kerry-development-partnership-clg,South Kerry Development Partnership CLG,EU,viranomainen,1,0,,2,0.0,15
+landkreis-diepholz,Landkreis Diepholz,EU,viranomainen,1,0,,2,0.0,39
 van-hall-larenstein,Van Hall Larenstein,EU,viranomainen,1,0,,3,0.0,1
 technological-university-of-the-shannon-,Technological University of the Shannon: Midlands Midwest,EU,yliopisto,1,0,,3,0.0,1
 niedersachsen-netzwerk-nachwachsende-roh,Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie,DE-NI,viranomainen,1,0,,4,0.0,1
-santarem-polytechnic-university,Santarém Polytechnic University,EU,yliopisto,1,0,,2,0.0,34
-monaghan-county-council,Monaghan County Council,IE,viranomainen,1,0,,1,0.0,22
-institute-of-technology-sligo,Institute of Technology Sligo,IE,tutkimuslaitos,1,0,,1,0.0,22
+santarem-polytechnic-university,Santarém Polytechnic University,EU,yliopisto,1,0,,2,0.0,38
+monaghan-county-council,Monaghan County Council,IE,viranomainen,1,0,,1,0.0,27
+institute-of-technology-sligo,Institute of Technology Sligo,IE,tutkimuslaitos,1,0,,1,0.0,27
 jarviseudun-koulutuskuntayhtyma,Järviseudun Koulutuskuntayhtymä,FI,viranomainen,1,1,H-FI,4,0.0,1

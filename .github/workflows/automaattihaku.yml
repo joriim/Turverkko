@@ -104,6 +104,16 @@ jobs:
         continue-on-error: true
         timeout-minutes: 45
         run: python scripts/haku/dvs.py
+      - name: RTK – Viron EU-rahastojen tuetut hankkeet, Excel (lähde 12)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python scripts/haku/rtk.py
+      - name: Projektatlas Niedersachsen (lähde 19)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python scripts/haku/projektatlas.py
       - name: ESfondi – Latvian EU-rahastot (lähde 14)
         if: ${{ !inputs.kokeilu }}
         continue-on-error: true

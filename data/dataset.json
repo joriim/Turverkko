@@ -670,8 +670,8 @@
    "lead": "NLWKN-verbundprojekt",
    "start": 2019,
    "end": 2023,
-   "eur_total": 1822604,
-   "eur_eu": null,
+   "eur_total": 3454853,
+   "eur_eu": 816124,
    "themes": [
     "T3"
    ],
@@ -679,10 +679,11 @@
    "evidence": 1,
    "url": "https://www.nlwkn.niedersachsen.de/startseite/naturschutz/fach_und_forderprogramme/klimaschutz_durch_moorentwicklung/produktketten_aus_niedermoorbiomasse/efre-verbundprojekt-produktketten-aus-niedermoorbiomasse-206903.html",
    "rajaus": "turvemaa",
-   "description_extra": "Development of sustainable product chains from paludiculture biomass from wetlands and their ecological and economic evaluation.",
+   "description_extra": "Development of sustainable product chains from paludiculture biomass from wetlands and their ecological and economic evaluation. Entwicklung nachhaltiger Produktketten aus Paludikultur-Biomasse von vernässten Niedermoorflächen sowie deren ökologische und ökonomische Bewertung",
    "urls": [
     "https://www.nlwkn.niedersachsen.de/startseite/naturschutz/fach_und_forderprogramme/klimaschutz_durch_moorentwicklung/produktketten_aus_niedermoorbiomasse/efre-verbundprojekt-produktketten-aus-niedermoorbiomasse-206903.html",
-    "https://kohesio.ec.europa.eu/en/projects/Q7262189"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262189",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/produktketten-aus-niedermoorbiomasse"
    ],
    "evidence_basis": [
     "kuvaus toimenpiteistä"
@@ -927,6 +928,50 @@
    ]
   },
   {
+   "id": "N-DE-NI-3a4e",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Rotenburg (Wümme), Stadt",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "name": "Basisanalyse Treibhausgasemissionen auf Moorflächen (THG-Moor)",
+   "lead": "Landkreis Rotenburg",
+   "start": 2026,
+   "end": 2027,
+   "eur_total": 174191,
+   "eur_eu": 104515,
+   "themes": [
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Das Projekt lässt Aussagen zum Einsparpotential von Treibhausgasen auf Moorflächen zu",
+   "description": "Das Projekt lässt Aussagen zum Einsparpotential von Treibhausgasen auf Moorflächen zu",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "THG-Moor",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Rotenburg (Wümme)",
+    "Stadt"
+   ]
+  },
+  {
    "id": "I-DE-NI-1d0c",
    "country": "DE-NI",
    "region": "",
@@ -966,6 +1011,51 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": []
+  },
+  {
+   "id": "N-DE-NI-7c4b",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Braunschweig, Stadt",
+   "fund": "Interreg",
+   "period": "",
+   "name": "Carbon Farming",
+   "lead": "Johann Heinrich von Thünen-Institut",
+   "start": 2018,
+   "end": 2022,
+   "eur_total": 3094837,
+   "eur_eu": 1341546,
+   "themes": [
+    "T2",
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Die Nordseeregion ist mit Bodendegradation und Biodiversitätsverlust infolge der heutigen landwirtschaftlichen Produktionsprozesse konfrontiert. Die Anwendung von Kohlenstoffsequestrierungstechniken im Landmanagement kann dazu beitragen, diese Prozesse umzukehren und eine entscheidende Rolle für die Ernährungssicherheit und den Klimaschutz zu spielen. Durch die Ökologisierung der Lebensmittelversorgungskette mittels Kohlenstoffanbau wird die organische Komponente des Bodens wiederhergestellt: aktiv atmosphärisches CO2 entfernt, Biodiversität im Boden erhöht und bessere Nährstoff- und Wasserhaltekapazität für Nutzpflanzen geboten. Dazu will das Projekt wirtschaftlich tragfähige Konzepte entwickeln.",
+   "description": "Die Nordseeregion ist mit Bodendegradation und Biodiversitätsverlust infolge der heutigen landwirtschaftlichen Produktionsprozesse konfrontiert. Die Anwendung von Kohlenstoffsequestrierungstechniken im Landmanagement kann dazu beitragen, diese Prozesse umzukehren und eine entscheidende Rolle für die Ernährungssicherheit und den Klimaschutz zu spielen. Durch die Ökologisierung der Lebensmittelversorgungskette mittels Kohlenstoffanbau wird die organische Komponente des Bodens wiederhergestellt: aktiv atmosphärisches CO2 entfernt, Biodiversität im Boden erhöht und bessere Nährstoff- und Wasserhaltekapazität für Nutzpflanzen geboten. Dazu will das Projekt wirtschaftlich tragfähige Konzepte entwickeln.",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0"
+   ],
+   "programme": "",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Braunschweig",
+    "Stadt"
+   ]
   },
   {
    "id": "K-DE-NI-1746",
@@ -1021,7 +1111,7 @@
    "start": 2016,
    "end": 2021,
    "eur_total": 1853955,
-   "eur_eu": null,
+   "eur_eu": 908719,
    "themes": [
     "T5",
     "T6"
@@ -1032,7 +1122,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260718",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260718"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260718",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/klimatools-klimaschutz-und-biodiversitaet-der-diepholzer-moorniederung"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1041,6 +1132,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Reduktion von Treibhausgasen in Mooren, Wiederherstellung der natürlichen Funktion als Kohlenstoffsenke, Einbringung von Spundwänden, Monitoring",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1109,7 +1201,7 @@
    "start": 2021,
    "end": 2022,
    "eur_total": 58625,
-   "eur_eu": null,
+   "eur_eu": 35173,
    "themes": [
     "T6"
    ],
@@ -1119,7 +1211,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261887",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261887"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261887",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/klimaschutz-durch-das-dahlenburger-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1128,6 +1221,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Erstellung eines hydrogeologischen Gutachtens",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1152,7 +1246,7 @@
    "start": 2015,
    "end": 2021,
    "eur_total": 1848184,
-   "eur_eu": null,
+   "eur_eu": 735920,
    "themes": [
     "T2",
     "T6"
@@ -1163,7 +1257,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261820",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261820"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261820",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/klimaschutzorientierte-landwirtschaft-im-gnarrenburger-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1172,6 +1267,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Modellprojekt zur Umsetzung einer klimaschutzorientierten Landwirtschaft im Gnarrenburger Moor",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1282,7 +1378,7 @@
    "start": 2019,
    "end": 2022,
    "eur_total": 266917,
-   "eur_eu": null,
+   "eur_eu": 126434,
    "themes": [
     "T5",
     "T6",
@@ -1294,10 +1390,99 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261897",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261897"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261897",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erarbeitung-von-prioritaeten-im-moor-und-klimaschutz-im-landkreis-stade"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "description_extra": "Konzepterstellung für Prioritäten im Klima- und Moorschutz zur Optimierung der CO2-Einsparung bei Renaturierungsprojekten",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Stade"
+   ]
+  },
+  {
+   "id": "N-DE-NI-bdcf",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Göttingen, Stadt",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "name": "Effiziente Moorbewirtschaftung für erneuerbare Ressourcen (EMBER)",
+   "lead": "Georg-August-Universität Göttingen",
+   "start": 2026,
+   "end": 2028,
+   "eur_total": 691783,
+   "eur_eu": 276713,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Das Projekt EMBER entwickelt und erprobt nachhaltige Produktions- und Verwertungsverfahren für Moorpflanzen aus moorschonender Bewirtschaftung",
+   "description": "Das Projekt EMBER entwickelt und erprobt nachhaltige Produktions- und Verwertungsverfahren für Moorpflanzen aus moorschonender Bewirtschaftung",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "EMBER",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Göttingen",
+    "Stadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-f0b5",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Jever, Stadt",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "name": "Erhaltung, Regeneration und Entwicklung des Moorgebietes von Moorhausen",
+   "lead": "Landkreis Friesland",
+   "start": 2016,
+   "end": 2018,
+   "eur_total": 182717,
+   "eur_eu": 91358,
+   "themes": [
+    "T2"
+   ],
+   "auto_themes": true,
+   "outputs": "Vorbereitung einer Wasserstandsanhebung, unter Einbeziehung d. Interessen von Landwirtschaft, Siedlung, Wasserwirtschaft und priv.Grundwasserentnahme",
+   "description": "Vorbereitung einer Wasserstandsanhebung, unter Einbeziehung d. Interessen von Landwirtschaft, Siedlung, Wasserwirtschaft und priv.Grundwasserentnahme",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "currency_note": "",
    "acronym": "",
    "rajaus": "turvemaa",
@@ -1313,7 +1498,53 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": [
-    "Stade"
+    "Jever",
+    "Stadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-7c6e",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Meppen, Stadt",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "name": "Erstellung eines Konzeptes zur Optimierung eines Landschaftswasserhaushaltes im Nahbereich zu renaturierender Moore",
+   "lead": "Int. Naturpark Bourtanger Moor-Veenland",
+   "start": 2020,
+   "end": 2025,
+   "eur_total": null,
+   "eur_eu": 95706,
+   "themes": [
+    "T2",
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Erstellung eines Konzeptes zur Optimierung des Landschaftswasserhaushaltes im Nahbereich zu renaturierender Moore am Beispiel des Dalum-Wietmarscher Moores mit dem Ziel der Interessenharmonisierung von Landwirtschaft und Natur",
+   "description": "Erstellung eines Konzeptes zur Optimierung des Landschaftswasserhaushaltes im Nahbereich zu renaturierender Moore am Beispiel des Dalum-Wietmarscher Moores mit dem Ziel der Interessenharmonisierung von Landwirtschaft und Natur",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Meppen",
+    "Stadt"
    ]
   },
   {
@@ -1327,7 +1558,7 @@
    "start": 2017,
    "end": 2022,
    "eur_total": 516520,
-   "eur_eu": null,
+   "eur_eu": 192244,
    "themes": [
     "T3",
     "T7"
@@ -1338,7 +1569,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262186",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262186"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262186",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/einrichtung-einer-kompetenzstelle-paludikultur"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1347,6 +1579,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Entwicklung neuer Nutzungskonzepte für die klimaschonende Bewirtschaftung und Initiierung praktischer Projekte",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1414,7 +1647,7 @@
    "start": 2020,
    "end": 2023,
    "eur_total": 976679,
-   "eur_eu": null,
+   "eur_eu": 460188,
    "themes": [
     "T6",
     "T8"
@@ -1425,10 +1658,99 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261822",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261822"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261822",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/gnarrenburger-moor-gebietskonzept-und-wassermanagement"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "description_extra": "Erarbeitung eines Gebietskonzepts mit Wassermanagement zur Anhebung der Moorwasserstände genutzter Hochmoorflächen für Moor- und Klimaschutz",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Rotenburg (Wümme)"
+   ]
+  },
+  {
+   "id": "N-DE-NI-a855",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Meppen, Stadt",
+   "fund": "Interreg",
+   "period": "2014–20",
+   "name": "Grenzenlos Moor – Grenzenlose Entwicklung des Natur-, Wirtschafts- und Erlebnisraums Internationaler Naturpark Bourtanger Moor – Veenland",
+   "lead": "Internationaler Naturpark Bourtanger Moor-Bargerveen",
+   "start": 2015,
+   "end": null,
+   "eur_total": 6599161,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Interreg Deutschland–Nederland -hanke: Internationaler Naturpark Bourtanger Moor – Veenland -luonnonpuiston luonto-, talous- ja elämysalueen rajat ylittävä kehittäminen.",
+   "description": "Interreg Deutschland–Nederland -hanke: Internationaler Naturpark Bourtanger Moor – Veenland -luonnonpuiston luonto-, talous- ja elämysalueen rajat ylittävä kehittäminen.",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "Grenzenlos Moor",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Meppen",
+    "Stadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-3cfd",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Stade, Hansestadt",
+   "fund": "ELER – Vorhaben für den Erhalt und Entwicklung von Arten und Lebensräumen ländlicher Landschaften (EELA-V)",
+   "period": "2014–20",
+   "name": "Hochmoore",
+   "lead": "Landkreis Stade",
+   "start": 2017,
+   "end": 2020,
+   "eur_total": null,
+   "eur_eu": 370842,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Hochmoore im Landkreis Stade",
+   "description": "Hochmoore im Landkreis Stade",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "currency_note": "",
    "acronym": "",
    "rajaus": "turvemaa",
@@ -1444,7 +1766,8 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": [
-    "Rotenburg (Wümme)"
+    "Stade",
+    "Hansestadt"
    ]
   },
   {
@@ -1503,7 +1826,7 @@
    "start": 2020,
    "end": 2023,
    "eur_total": 1081485,
-   "eur_eu": null,
+   "eur_eu": 440700,
    "themes": [
     "T5"
    ],
@@ -1513,7 +1836,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262187",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262187"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262187",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/umsetzung-und-erprobung-hydrologischer-optimierungsmassnahmen-hochmoor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1522,6 +1846,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Maßnahmenumsetzung in Hochmoorkernbereichen, Erprobung der Vernässbarkeit stark gestörter Hochmoorstandorte, Planungen zur Optimierung der Vorflut",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1577,6 +1902,50 @@
    "ha_other": null,
    "regions": [
     "Emsland"
+   ]
+  },
+  {
+   "id": "N-DE-NI-87e7",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Meppen, Stadt",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "name": "Kartierung einer Flora und Fauna in den moortypischen Naturschutzgebieten",
+   "lead": "Landkreis Emsland",
+   "start": 2018,
+   "end": 2022,
+   "eur_total": null,
+   "eur_eu": 195284,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Die Kartierung der Flora und Fauna in den moortypischen Naturschutzgebieten in der Naturparkregion \"\"Moor ohne Grenzen\"\" einschließlich der Präsentation und Publikation der Ereignisse",
+   "description": "Die Kartierung der Flora und Fauna in den moortypischen Naturschutzgebieten in der Naturparkregion \"\"Moor ohne Grenzen\"\" einschließlich der Präsentation und Publikation der Ereignisse",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Meppen",
+    "Stadt"
    ]
   },
   {
@@ -1663,6 +2032,49 @@
    "ha_other": null,
    "regions": [
     "Cuxhaven"
+   ]
+  },
+  {
+   "id": "N-DE-NI-db2d",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Alfstedt",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "name": "Landwirtschaftliche Moorschutzberatung Elbe-Weser",
+   "lead": "Landwirtschaftskammer Niedersachsen",
+   "start": 2025,
+   "end": 2028,
+   "eur_total": 300187,
+   "eur_eu": 180112,
+   "themes": [
+    "T2"
+   ],
+   "auto_themes": true,
+   "outputs": "Landwirtschaftliche Moorschutzberatung im Raum Elbe-Weser",
+   "description": "Landwirtschaftliche Moorschutzberatung im Raum Elbe-Weser",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/landwirtschaftliche-moorschutzberatung-elbe-weser",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/landwirtschaftliche-moorschutzberatung-elbe-weser"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Alfstedt"
    ]
   },
   {
@@ -1893,7 +2305,7 @@
    "start": 2016,
    "end": 2022,
    "eur_total": 614286,
-   "eur_eu": null,
+   "eur_eu": 228480,
    "themes": [
     "T5"
    ],
@@ -1903,7 +2315,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262151",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262151"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262151",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/management-von-hochmoorflaechen"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1912,6 +2325,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Umsetzung von Maßnahmen zur Wiedervernässung in 4 Hochmooren im Landkreis Cuxhaven",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1936,7 +2350,7 @@
    "start": 2018,
    "end": 2023,
    "eur_total": 609085,
-   "eur_eu": null,
+   "eur_eu": 239789,
    "themes": [
     "T2",
     "T6"
@@ -1947,7 +2361,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261819",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261819"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261819",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/modellprojekt-gnarrenburger-moor-unterflurbewaesserung-im-praxisversuch"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -1956,6 +2371,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Anlage Demonstrationsversuch mit Unterflurbewässerung, Überprüfung der Praxistauglichkeit und des Treibhausgasreduktionspotenzials der Maßnahme",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -1970,6 +2386,51 @@
    ]
   },
   {
+   "id": "N-DE-NI-8050",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Suderburg",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "name": "Monitoring in Moorflächen – MoniMoor",
+   "lead": "Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel",
+   "start": 2026,
+   "end": 2028,
+   "eur_total": 622489,
+   "eur_eu": 373493,
+   "themes": [
+    "T3",
+    "T5",
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Das Projekt entwickelt ein Monitoringkonzept zur Erfassung hydrologischer Daten für den nachhaltigen Betrieb von Paludikulturen auf Hochmoorflächen",
+   "description": "Das Projekt entwickelt ein Monitoringkonzept zur Erfassung hydrologischer Daten für den nachhaltigen Betrieb von Paludikulturen auf Hochmoorflächen",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "MoniMoor",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Suderburg"
+   ]
+  },
+  {
    "id": "K-DE-NI-1c15",
    "country": "DE-NI",
    "region": "Cuxhaven district",
@@ -1980,7 +2441,7 @@
    "start": 2019,
    "end": 2023,
    "eur_total": 752500,
-   "eur_eu": null,
+   "eur_eu": 389370,
    "themes": [
     "T6",
     "T7"
@@ -1991,7 +2452,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262154",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262154"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262154",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-von-moorwasserstaenden"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2000,6 +2462,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Aufbau eines Messstellennetzes zur Planung und Kontrolle von Maßnahmen zur Reduzierung von Treibhausgasemissionen",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2024,7 +2487,7 @@
    "start": 2016,
    "end": 2021,
    "eur_total": 58179,
-   "eur_eu": null,
+   "eur_eu": 28596,
    "themes": [
     "T3",
     "T6"
@@ -2035,7 +2498,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261839",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261839"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261839",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-des-torfmoosfeldes-im-ahlenmoor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2044,6 +2508,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Durchführung eines Monitoring hinsichtlich der Kultivierung und Ausbringung von Torfmoosen im Ahlenmoor",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2068,7 +2533,7 @@
    "start": 2017,
    "end": 2023,
    "eur_total": 1356034,
-   "eur_eu": null,
+   "eur_eu": 665058,
    "themes": [
     "T7"
    ],
@@ -2078,7 +2543,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261856",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261856"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261856",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/moor-informationssystem-fuer-den-landkreis-emsland-el-mis"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2087,6 +2553,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Erstellung eines Moor-Informationssystems als umfassende Basis für die Abschätzung des Revitalisierungspotenzials",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2111,7 +2578,7 @@
    "start": 2015,
    "end": 2016,
    "eur_total": 27486,
-   "eur_eu": null,
+   "eur_eu": 13743,
    "themes": [
     "T5"
    ],
@@ -2121,7 +2588,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261894",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261894"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261894",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/moorvernaessung-ahrensfelder-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2130,6 +2598,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Wiedervernässung des teilabgetorften Hochmoores",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2154,7 +2623,7 @@
    "start": 2018,
    "end": 2020,
    "eur_total": 167527,
-   "eur_eu": null,
+   "eur_eu": 83764,
    "themes": [
     "T6"
    ],
@@ -2164,7 +2633,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261858",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261858"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261858",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/moorgebiet-moorhausen-versuch-und-demonstrationsflaechen"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2173,6 +2643,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Folgeprojekt: Errichtung von Versuch- und Demonstrationsflächen zur langfristigen Optimierung des Wassermanagements zur THG-Minderung",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2197,7 +2668,7 @@
    "start": 2018,
    "end": 2020,
    "eur_total": 43790,
-   "eur_eu": null,
+   "eur_eu": 17516,
    "themes": [
     "T2",
     "T5"
@@ -2208,7 +2679,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260564",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260564"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260564",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/moorbeweidung-duemmerniederung-steinfelder-und-suedlohner-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2217,6 +2689,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Beweidung von wiedervernässtem Niedermoorgrünland in der Dümmerniederung sowie von Hochmoorflächen im Steinfelder und Südlohner Moor",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2241,7 +2714,7 @@
    "start": 2018,
    "end": 2023,
    "eur_total": 706289,
-   "eur_eu": null,
+   "eur_eu": 344527,
    "themes": [
     "T5",
     "T6"
@@ -2252,7 +2725,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260719",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260719"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260719",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/moorlandr-klimaspende-niedersachsen"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2261,6 +2735,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Aufbau und nachhaltige Etablierung der Moorland® KlimaSpenden Niedersachsen in Verbindung mit der Wiedervernässung des Klimamoores \"\"Goldgrube",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2285,7 +2760,7 @@
    "start": 2020,
    "end": 2022,
    "eur_total": 1076125,
-   "eur_eu": null,
+   "eur_eu": 538063,
    "themes": [
     "T2"
    ],
@@ -2295,7 +2770,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262159",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262159"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262159",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/maeh4moor-nachhaltige-moorentwicklung-durch-schafhaltung"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2304,6 +2780,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Umbau des ehemaligen Torfwerkes Ehrenborg-Fortmann zu einer Moorschäferei zur nachhaltigen Pflege des NSG Dalum Wietmarscher Moor",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2338,7 +2815,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7716339",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7716339"
+    "https://kohesio.ec.europa.eu/en/projects/Q7716339",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/netzwerk-moorpflege-und-moorbewirtschaftung-elbe-weser-netzwerk-moor"
    ],
    "programme": "2021-2027 (Niedersachsen - DE - ERDF/ESF+)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2347,6 +2825,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Aufbau eines landkreisübergreifenden Netzwerkes zur Moorpflege und Moorbewirtschaftung in der Moorregion Elbe-Weser",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2405,6 +2884,93 @@
    ]
   },
   {
+   "id": "N-DE-NI-c83f",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Lüneburg, Hansestadt",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "name": "Optimierung des Wasserhaushalts in Hochmooren im Bezirk Lüneburg",
+   "lead": "NLWKN Betriebsstelle Lüneburg",
+   "start": 2017,
+   "end": 2023,
+   "eur_total": 4067975,
+   "eur_eu": 2033988,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Es soll eine koordinierende, integrative Vorhabenplanung sowie konkrete Umsetzung von Vernässungsprojekten in den Hochmooren durchgeführt werden",
+   "description": "Es soll eine koordinierende, integrative Vorhabenplanung sowie konkrete Umsetzung von Vernässungsprojekten in den Hochmooren durchgeführt werden",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Lüneburg",
+    "Hansestadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-a693",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Rastede",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "name": "Optimierung von Hochmoorsanierung Rastede",
+   "lead": "Universität Rostock",
+   "start": 2016,
+   "end": 2021,
+   "eur_total": 666665,
+   "eur_eu": 180588,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Wissenschaftliches Begleitvorhaben zur Erprobung und Entwicklung der Optimierung von Hochmoorsanierungen",
+   "description": "Wissenschaftliches Begleitvorhaben zur Erprobung und Entwicklung der Optimierung von Hochmoorsanierungen",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Rastede"
+   ]
+  },
+  {
    "id": "K-DE-NI-3eb1",
    "country": "DE-NI",
    "region": "Emsland",
@@ -2415,7 +2981,7 @@
    "start": 2019,
    "end": 2023,
    "eur_total": 812463,
-   "eur_eu": null,
+   "eur_eu": 346423,
    "themes": [
     "T5"
    ],
@@ -2425,7 +2991,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261855",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261855"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261855",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-der-vernaessung-des-naturschutzgebietes-bockholter-dose"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2434,6 +3001,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Erweiterung und Optimierung der Vernässung der Hochmoorflächen im NSG \"\"Bockholter Dose",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2458,7 +3026,7 @@
    "start": 2016,
    "end": 2020,
    "eur_total": 462010,
-   "eur_eu": null,
+   "eur_eu": 231005,
    "themes": [
     "T5"
    ],
@@ -2468,7 +3036,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262188",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262188"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262188",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-der-dieph-moorniederung"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2477,6 +3046,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Planung zur Optimierung des Klima- und Naturschutzes im Diepholzer-, Siedener- und Dievenmoor",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2501,7 +3071,7 @@
    "start": 2020,
    "end": 2023,
    "eur_total": 3726486,
-   "eur_eu": null,
+   "eur_eu": 1304339,
    "themes": [
     "T5"
    ],
@@ -2511,7 +3081,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262197",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262197"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262197",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushaltes-ausgewaehlten-mooren-der-suedheide"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2520,6 +3091,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Wiedervernässungsmaßnahmen in den Schutzgebieten Großes Moor und Obere Lachte, Kainbach, Jafelbach im LK Gifhorn",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2544,7 +3116,7 @@
    "start": 2020,
    "end": 2023,
    "eur_total": 130122,
-   "eur_eu": null,
+   "eur_eu": 30709,
    "themes": [
     "T5"
    ],
@@ -2554,7 +3126,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261857",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261857"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261857",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wassermanagements-im-moorgebiet-von-moorhausen-varel"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2563,6 +3136,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Die in den vorherigen Projektphasen ermittelten Potentiale zur Optimierung des Wassermanagements werden großflächiger und langfristiger umgesetzt",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2584,9 +3158,9 @@
    "period": "2021–27",
    "name": "Peat-free substrates – Development of peat-free substrates utilising Silphie fermentation residues",
    "lead": "3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie",
-   "start": null,
-   "end": null,
-   "eur_total": null,
+   "start": 2024,
+   "end": 2027,
+   "eur_total": 1516175,
    "eur_eu": null,
    "themes": [
     "T2",
@@ -2599,7 +3173,8 @@
    "evidence": 1,
    "url": "https://keep.eu/projects/34965/",
    "urls": [
-    "https://keep.eu/projects/34965/"
+    "https://keep.eu/projects/34965/",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/peat-free-substraines-0"
    ],
    "programme": "Interreg VI-A Germany-The Netherlands 2021-2027",
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -2608,6 +3183,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Das Projekt Peat Free hat im Sinne einer nachhaltigen Kreislaufwirtschaft die Produktentwicklung eines torffreien, hochwertigen Torfersatzstoffes aus besonders faserreichem Digestat zum Ziel, welches durch Mono-Fermentation und weitere Aufbereitungsverfahren aus Silphium perfolium L. gewonnen wird. Die einzelnen Verfahrensschritte sollen erprobt und die entstehenden Zwischenprodukte (Digestat, Fasermaterial, Dünnphase) optimiert werden. Verschiedene Substratvarianten werden hieraus entwickelt und auf ihre Eignung und Qualität in Topf- und Kulturversuchen geprüft. Die Kaskadennutzung bietet neben der Fasermaterialgewinnung auch die Erzeugung grüner Energie. Durch die grenzübergreifende Zusammenarbeit und den Clusteraufbau soll der Kenntnistransfer gestärkt und die Implementierung der grünen Prozesskette und der torffreien Substrate für den Gartenbau forciert werden. Durch den Anbau von Silphie wird zudem ein hoher Beitrag zur Biodiversität, zu Klima- und Bodenschutz in der Landwirtschaft geleistet. Neben dem Torfersatz werden weitere technische Anwendungen des Fasermaterials geprüft.",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2630,7 +3206,7 @@
    "start": 2016,
    "end": 2021,
    "eur_total": 395468,
-   "eur_eu": null,
+   "eur_eu": 197734,
    "themes": [
     "T3"
    ],
@@ -2640,7 +3216,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262114",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262114"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262114",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/pilotstudie-zu-torfmoosen-im-grossen-moor-bei-gifhorn"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2649,6 +3226,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Praktische Pilotstudie zur Förderung der Vermehrung und Verbreitung von Torfmoosen im Großen Moor bei Gifhorn",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2760,7 +3338,7 @@
    "start": 2016,
    "end": 2018,
    "eur_total": 12886,
-   "eur_eu": null,
+   "eur_eu": 6443,
    "themes": [
     "T5",
     "T6"
@@ -2771,7 +3349,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261902",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261902"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261902",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vorstudie-zum-klimaschutzprojekt-steinfelder-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2780,6 +3359,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Vernässungsmaßnahmen im Naturschutzgebiet u.a. als Beitrag zum Klimaschutz; durch Vorstudie Schaffung von Grundlagen für angedachte konkrete Maßnahme",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2804,7 +3384,7 @@
    "start": 2015,
    "end": 2018,
    "eur_total": 83297,
-   "eur_eu": null,
+   "eur_eu": 41648,
    "themes": [
     "T1",
     "T4",
@@ -2816,10 +3396,55 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261892",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7261892"
+    "https://kohesio.ec.europa.eu/en/projects/Q7261892",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regeneration-einer-hochmoorflaeche-im-guennemoor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "description_extra": "Regeneration einer durch Entwässerung, Torfabbau und forstlicher Nutzung degenerierten Hochmoorfläche im Günnemoor",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Osterholz"
+   ]
+  },
+  {
+   "id": "N-DE-NI-bfc3",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Cuxhaven, Stadt",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "name": "Regionalmanagement für die Zukunftsregion „Moorregion Elbe-Weser“",
+   "lead": "Landkreis Cuxhaven",
+   "start": 2023,
+   "end": 2028,
+   "eur_total": 1800000,
+   "eur_eu": 1080000,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Das Regionalmanagement initiiert und entwickelt Projekte zur Umsetzung des Zukunftskonzeptes für die \"Moorregion Elbe-Weser\"",
+   "description": "Das Regionalmanagement initiiert und entwickelt Projekte zur Umsetzung des Zukunftskonzeptes für die \"Moorregion Elbe-Weser\"",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "currency_note": "",
    "acronym": "",
    "rajaus": "turvemaa",
@@ -2835,7 +3460,8 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": [
-    "Osterholz"
+    "Cuxhaven",
+    "Stadt"
    ]
   },
   {
@@ -2849,7 +3475,7 @@
    "start": 2018,
    "end": 2022,
    "eur_total": 845000,
-   "eur_eu": null,
+   "eur_eu": 339549,
    "themes": [
     "T5"
    ],
@@ -2859,7 +3485,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260567",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260567"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260567",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/renaturierung-landeseigener-moore"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2868,6 +3495,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Wiedervernässungsarbeiten mit Hydraulikbagger, Optimierungsplanung für suboptimal bearbeitete Moore und Grunderwerb zur Arrondierung",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -2936,7 +3564,7 @@
    "start": 2017,
    "end": 2021,
    "eur_total": 103403,
-   "eur_eu": null,
+   "eur_eu": 51702,
    "themes": [
     "T1",
     "T5"
@@ -2947,7 +3575,8 @@
    "evidence": 2,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262112",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262112"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262112",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wiedervernaessung-sauerbach"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -2956,6 +3585,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Wiedervernässungsmaßnahme eines ehem. Torfabbaubereiches im \"\"Großen Moor\"\" bei Gifhorn auf einer Fläche von 150ha südlich des Sauerbaches",
    "evidence_basis": [
     "kuvaus toimenpiteistä",
     "määrällinen tavoite tai tuotos: “fhorn on an area of 150 ha south of the Sauerbach Rewett”"
@@ -3037,7 +3667,7 @@
    "start": 2019,
    "end": 2021,
    "eur_total": 589940,
-   "eur_eu": null,
+   "eur_eu": 236351,
    "themes": [
     "T5"
    ],
@@ -3047,7 +3677,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262179",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262179"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262179",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wiedervernaessung-des-hangmoores-am-forstort-wurmbergboeser-hund"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3056,6 +3687,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Wiedervernässung eines Hangmoores durch Entnahme der aufstockenden Fichten sowie Verschluss der Entwässerungsgräben",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -3080,7 +3712,7 @@
    "start": 2017,
    "end": 2022,
    "eur_total": 1263983,
-   "eur_eu": null,
+   "eur_eu": 559793,
    "themes": [
     "T5"
    ],
@@ -3090,7 +3722,8 @@
    "evidence": 2,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262182",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262182"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262182",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wiedervernaessung-des-hangmoores-am-forstort-wildenkiel"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3099,6 +3732,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Renaturierung eines Komplexes von 72 ha aus Hochmoor-, Quellmoor- und Hangmoorbereichen mit organischen und mineralischen Nassböden",
    "evidence_basis": [
     "kuvaus toimenpiteistä",
     "määrällinen tavoite tai tuotos: “ion of a complex of 72 ha from high moor, spring moor a”"
@@ -3136,7 +3770,7 @@
    "start": 2019,
    "end": 2023,
    "eur_total": 1166300,
-   "eur_eu": null,
+   "eur_eu": 441477,
    "themes": [
     "T5"
    ],
@@ -3146,7 +3780,8 @@
    "evidence": 2,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262178",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262178"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262178",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wiedervernaessung-des-hangmoores-friedrichshaeuser-bruch"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3155,6 +3790,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Renaturierung eines 30 ha Komplexes aus Quell- und Hangmoorbereichen durch Entnahme der aufstockenden Fichten und Verschluss der Entwässerungsgräben",
    "evidence_basis": [
     "kuvaus toimenpiteistä",
     "määrällinen tavoite tai tuotos: “Restoration of a 30 ha complex from spring and hill”"
@@ -3192,7 +3828,7 @@
    "start": 2017,
    "end": 2021,
    "eur_total": 1485714,
-   "eur_eu": null,
+   "eur_eu": 635425,
    "themes": [
     "T5"
    ],
@@ -3202,7 +3838,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262400",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262400"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262400",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wiedervernaessung-totes-moor"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3211,6 +3848,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Ziel des Projektes ist die großflächige Wiedervernässung gestörter Bereiche durch Gewässeranhebung, Sohlanhebung und den Bau von Verwallungen",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -3280,7 +3918,7 @@
    "start": 2016,
    "end": 2019,
    "eur_total": 31770,
-   "eur_eu": null,
+   "eur_eu": 15885,
    "themes": [
     "T3"
    ],
@@ -3290,7 +3928,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260730",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260730"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260730",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/sukzession-der-libellenfauna-einer-torfmooskultur"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3299,6 +3938,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Insbesondere soll der Einfluss der Torfmooseernte auf die Artenzusammensetzung untersucht werden",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -3356,6 +3996,137 @@
    "regions": []
   },
   {
+   "id": "N-DE-NI-f6eb",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Wunstorf, Stadt",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "name": "Torfmoosansiedlung zur Schaffung von Pflanzenpools",
+   "lead": "Ökologische Schutzstation Steinhuder Meer",
+   "start": 2019,
+   "end": 2023,
+   "eur_total": null,
+   "eur_eu": 111836,
+   "themes": [
+    "T3"
+   ],
+   "auto_themes": true,
+   "outputs": "Torfmoosansiedlung zur Schaffung von Pflanzenpools als Projekt im Rahmen des Handlungsfeldes 3 (Klima-, Umwelt- & Naturschutz) aus dem REK Meer & Moor",
+   "description": "Torfmoosansiedlung zur Schaffung von Pflanzenpools als Projekt im Rahmen des Handlungsfeldes 3 (Klima-, Umwelt- & Naturschutz) aus dem REK Meer & Moor",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Wunstorf",
+    "Stadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-0c04",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Soltau, Stadt",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "name": "Vernässung von Mooren im Heidekreis",
+   "lead": "Landkreis Heidekreis",
+   "start": 2017,
+   "end": 2023,
+   "eur_total": 601918,
+   "eur_eu": 300959,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Durch Flächenankäufe sollen tech. und rechtlich die Voraussetzungen für die Anhebung der Wasserstände durch Grabeneinstaumaßnahmen geschaffen werden",
+   "description": "Durch Flächenankäufe sollen tech. und rechtlich die Voraussetzungen für die Anhebung der Wasserstände durch Grabeneinstaumaßnahmen geschaffen werden",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Soltau",
+    "Stadt"
+   ]
+  },
+  {
+   "id": "N-DE-NI-4d66",
+   "country": "DE-NI",
+   "region": "Niedersachsen, Suderburg",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "name": "Wasser für die Moorvernässung von Hochmooren im Klimawandel (NassMoor)",
+   "lead": "Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel",
+   "start": 2026,
+   "end": 2028,
+   "eur_total": 868921,
+   "eur_eu": 521353,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Das Projekt \"NassMoor\" untersucht nachhaltige Lösungen zur langfristigen Vernässung und dem Schutz von Hochmooren unter Klimawandelbedingungen",
+   "description": "Das Projekt \"NassMoor\" untersucht nachhaltige Lösungen zur langfristigen Vernässung und dem Schutz von Hochmooren unter Klimawandelbedingungen",
+   "evidence": 1,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor",
+   "urls": [
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "NassMoor",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Suderburg"
+   ]
+  },
+  {
    "id": "K-DE-NI-f3b0",
    "country": "DE-NI",
    "region": "Diepholz",
@@ -3366,7 +4137,7 @@
    "start": 2019,
    "end": 2022,
    "eur_total": 472512,
-   "eur_eu": null,
+   "eur_eu": 236256,
    "themes": [
     "T7"
    ],
@@ -3376,7 +4147,8 @@
    "evidence": 1,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7260949",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7260949"
+    "https://kohesio.ec.europa.eu/en/projects/Q7260949",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wetweb-organic-soils-vernetzte-forschung-fuer-moor-und-klima"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3385,6 +4157,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Vorbereitung von Maßnahmen zur klimaschonenden Bewirtschaftung organischer Böden durch die Verstärkung von Forschungsnetzwerken",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -3409,7 +4182,7 @@
    "start": 2020,
    "end": 2022,
    "eur_total": 130895,
-   "eur_eu": null,
+   "eur_eu": 65448,
    "themes": [
     "T1",
     "T5"
@@ -3417,10 +4190,11 @@
    "auto_themes": true,
    "outputs": "On former peat extraction areas of the Large Moor natural area, approximately 3 hectares of area with pump-controlled water regimes are to be re-wetted.",
    "description": "On former peat extraction areas of the Large Moor natural area, approximately 3 hectares of area with pump-controlled water regimes are to be re-wetted.",
-   "evidence": 2,
+   "evidence": 3,
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262113",
    "urls": [
-    "https://kohesio.ec.europa.eu/en/projects/Q7262113"
+    "https://kohesio.ec.europa.eu/en/projects/Q7262113",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/flaechenvernaessung-bei-westerbeck"
    ],
    "programme": "2014-2020 (Niedersachsen - ERDF/ESF)",
    "imported_from": "1-kohesio-2026-11-02.csv",
@@ -3429,9 +4203,11 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Auf ehemaligen Torfabbauflächen des Naturraumes Großes Moor sollen ca. 3 ha Fläche mit pumpengesteuerten Wasserregime wiedervernässt werden",
    "evidence_basis": [
     "kuvaus toimenpiteistä",
-    "määrällinen tavoite tai tuotos: “area, approximately 3 hectares of area with pump-controlled”"
+    "määrällinen tavoite tai tuotos: “area, approximately 3 hectares of area with pump-controlled”",
+    "raportoitu toteuma: “uerten Wasserregime wiedervernässt werden”"
    ],
    "pubs_n": 0,
    "hectares": [
@@ -3803,6 +4579,49 @@
    "regions": []
   },
   {
+   "id": "G-EE-439f",
+   "country": "EE",
+   "region": "Üleriiklikud/maakondade vahelised projektid",
+   "fund": "Norja/ETA – Baltic Research Programme",
+   "period": "2014–20",
+   "name": "EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal",
+   "lead": "Tartu Ülikool",
+   "start": 2020,
+   "end": 2024,
+   "eur_total": 907863,
+   "eur_eu": null,
+   "themes": [
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2014-2021.1.03.19-0014. Projekti eesmärk on välja töötada kiired ja efektiivsed meetodid mullamikroobide määramiseks ja neid rakendada, et tuvastada maakasutuse ja kliimamuutuste mõju mulla mikrobioomile, mulla süsinikule ja kasvuhoonegaaside emissioonile. Projekt annab hea ülevaate kasvuhoonegaaside emissioonidest kliimamuutuste ajal ning pakub välja keskkonnasõbralikke lahendusi maakasutuse muutumisel, mis on vältimatu seoses linnastumise ja tundra-alade metsastumisega.",
+   "description": "Projektinumero 2014-2021.1.03.19-0014. Projekti eesmärk on välja töötada kiired ja efektiivsed meetodid mullamikroobide määramiseks ja neid rakendada, et tuvastada maakasutuse ja kliimamuutuste mõju mulla mikrobioomile, mulla süsinikule ja kasvuhoonegaaside emissioonile. Projekt annab hea ülevaate kasvuhoonegaaside emissioonidest kliimamuutuste ajal ning pakub välja keskkonnasõbralikke lahendusi maakasutuse muutumisel, mis on vältimatu seoses linnastumise ja tundra-alade metsastumisega.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "EMP442",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "maaperän mikrobit, hiili ja kasvihuonekaasut maankäytön muutoksissa",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Üleriiklikud/maakondade vahelised projektid"
+   ]
+  },
+  {
    "id": "V-EE-efdf",
    "country": "EE",
    "region": "koko maa",
@@ -3843,6 +4662,49 @@
    "ha_other": null,
    "regions": [
     "koko maa"
+   ]
+  },
+  {
+   "id": "G-EE-d519",
+   "country": "EE",
+   "region": "Harju maakond",
+   "fund": "ERDF – Innovatsiooniosakute toetusmeede",
+   "period": "2007–13",
+   "name": "Eesti erinevate turvaste ja anorgaaniliste kõvastite (puidu- ja põlevkivituhk, kustutatud ja kustutamata lubi) reaktsioonide ja moodustuvate komposiitide struktuuri prognoosimine",
+   "lead": "OÜ Eesti Turbauuringute Keskus",
+   "start": 2014,
+   "end": 2015,
+   "eur_total": 5000,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 3.1.1701.14-1873. tootevõi teenuse arenduse alased konsultatsioonid",
+   "description": "Projektinumero 3.1.1701.14-1873. tootevõi teenuse arenduse alased konsultatsioonid",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2007-2013",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Harju maakond"
    ]
   },
   {
@@ -4315,6 +5177,49 @@
    "regions": []
   },
   {
+   "id": "G-EE-32a3",
+   "country": "EE",
+   "region": "Harju maakond",
+   "fund": "Norja/ETA – Green ICT Programme",
+   "period": "2014–20",
+   "name": "Green ICT turbatootmise kontseptsioon",
+   "lead": "Milrem",
+   "start": 2019,
+   "end": 2019,
+   "eur_total": 26200,
+   "eur_eu": null,
+   "themes": [
+    "T1"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2014-2021.1.02.19-0002. Projekti eesmärk on pakkuda lahendusi turbatööstuse efektiivsuse tõstmiseks ning keskkonnamõjude vähendamiseks. AS Milrem on arendanud väga hea maastikuläbivusega mehitamata sõiduki, mis võib teatud operatsioonidel asendada traktorit. Turbatootmise operatsioonid on monotoonsed ja ühte tegevust kordavad, seetõttu on võimalik nende automatiseerimine. Turbatootmise osaliseks automatiseerimiseks Milremi mehitamata sõidukite abil, on täiendavalt vaja arendada välja keskjuhtimissüsteem ja tööriistade",
+   "description": "Projektinumero 2014-2021.1.02.19-0002. Projekti eesmärk on pakkuda lahendusi turbatööstuse efektiivsuse tõstmiseks ning keskkonnamõjude vähendamiseks. AS Milrem on arendanud väga hea maastikuläbivusega mehitamata sõiduki, mis võib teatud operatsioonidel asendada traktorit. Turbatootmise operatsioonid on monotoonsed ja ühte tegevust kordavad, seetõttu on võimalik nende automatiseerimine. Turbatootmise osaliseks automatiseerimiseks Milremi mehitamata sõidukite abil, on täiendavalt vaja arendada välja keskjuhtimissüsteem ja tööriistade",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Harju maakond"
+   ]
+  },
+  {
    "id": "V-EE-b287",
    "country": "EE",
    "region": "Tartu maakond",
@@ -4400,6 +5305,47 @@
    "regions": [
     "Harju maakond"
    ]
+  },
+  {
+   "id": "G-EE-412f",
+   "country": "EE",
+   "region": "",
+   "fund": "ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "name": "Hästilagunenud turba väärindamine",
+   "lead": "HansaPeat OÜ",
+   "start": 2025,
+   "end": 2026,
+   "eur_total": 9000,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2021-2027.1.01.25-1484. Projekti raames proovitakse leida lahendusi hästilagunenud turba väärindamiseks, ekspordipotentsiaaliga toote väljatöötamiseks.",
+   "description": "Projektinumero 2021-2027.1.01.25-1484. Projekti raames proovitakse leida lahendusi hästilagunenud turba väärindamiseks, ekspordipotentsiaaliga toote väljatöötamiseks.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
   },
   {
    "id": "V-EE-13e8",
@@ -5669,6 +6615,47 @@
    "regions": []
   },
   {
+   "id": "G-EE-d33f",
+   "country": "EE",
+   "region": "",
+   "fund": "ERDF – Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "name": "Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas",
+   "lead": "OÜ Anu Ait",
+   "start": 2026,
+   "end": 2029,
+   "eur_total": 158962,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2021-2027.1.01.26-2010. Projekti eesmärk on arendada lahendusi kohaliku rohusööda kvaliteedi parandamiseks. Selleks uuritakse muld–taim–rohumass–silo ahelat ning mulla, taimiku ja koristuseelsete näitajate seoseid rohumassi ja silo kvaliteediga. Tulemuseks on nõustamistegevuses rakendatavad praktilised otsustusnäitajad, hindamismetoodikad ja nõustamisjuhendid. Projekt aitab vähendada söödakvaliteedi ja söödakadudega seotud riske ning muuta tootmisotsused teadus- ja andmepõhisemaks.",
+   "description": "Projektinumero 2021-2027.1.01.26-2010. Projekti eesmärk on arendada lahendusi kohaliku rohusööda kvaliteedi parandamiseks. Selleks uuritakse muld–taim–rohumass–silo ahelat ning mulla, taimiku ja koristuseelsete näitajate seoseid rohumassi ja silo kvaliteediga. Tulemuseks on nõustamistegevuses rakendatavad praktilised otsustusnäitajad, hindamismetoodikad ja nõustamisjuhendid. Projekt aitab vähendada söödakvaliteedi ja söödakadudega seotud riske ning muuta tootmisotsused teadus- ja andmepõhisemaks.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "maaperä–kasvi–rehu-ketju",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
    "id": "V-EE-4177",
    "country": "EE",
    "region": "koko maa",
@@ -5709,6 +6696,49 @@
    "ha_other": null,
    "regions": [
     "koko maa"
+   ]
+  },
+  {
+   "id": "G-EE-abd0",
+   "country": "EE",
+   "region": "Harju maakond",
+   "fund": "ERDF – Ettevõtja arenguplaani toetusmeede ettevõtete arendus- ja eksporditegevustele kaasaaitamiseks ning juhtimisvõimekuse tõstmiseks",
+   "period": "2014–20",
+   "name": "Limeron",
+   "lead": "OÜ Eesti Turbauuringute Keskus",
+   "start": 2016,
+   "end": 2016,
+   "eur_total": 28192,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2014-2020.4.04.15-0027. Eesti Turbauuringute Keskus on loodud Tartu Ülikooli spin-off’ina aastal 2014 ja tema põhiliseks eesmärgiks on turba ja teiste kohalike toorainete baasil suure lisandväärtusega toodete loomine. Loodud on unikaalne ehitusmaterjal Limeron (esialgne nimetus), mis baseerub kohalikul toorainel (turvas jms) ja jäätmetel (põlevkivituhk, taaskasutatavad polümeerid). Materjali on võimalik kasutada soojustusmaterjalina, ehituskonstruktsioonide valmistamiseks ja tervete hoonete 3D printimiseks.",
+   "description": "Projektinumero 2014-2020.4.04.15-0027. Eesti Turbauuringute Keskus on loodud Tartu Ülikooli spin-off’ina aastal 2014 ja tema põhiliseks eesmärgiks on turba ja teiste kohalike toorainete baasil suure lisandväärtusega toodete loomine. Loodud on unikaalne ehitusmaterjal Limeron (esialgne nimetus), mis baseerub kohalikul toorainel (turvas jms) ja jäätmetel (põlevkivituhk, taaskasutatavad polümeerid). Materjali on võimalik kasutada soojustusmaterjalina, ehituskonstruktsioonide valmistamiseks ja tervete hoonete 3D printimiseks.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2014-2020",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "Limeron",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Harju maakond"
    ]
   },
   {
@@ -6181,6 +7211,49 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": []
+  },
+  {
+   "id": "G-EE-4308",
+   "country": "EE",
+   "region": "Viljandi maakond",
+   "fund": "RRF – Rohepöörde kiirendamine",
+   "period": "2020–26",
+   "name": "Mikskaar Rohetoode",
+   "lead": "Mikskaar Miksgrow",
+   "start": 2024,
+   "end": 2025,
+   "eur_total": 643666,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 20.2.01.24-0079. Käesoleva projekti raames luuakse uus turbavaba rohetoode. Selleks investeeritakse tehnoloogiasse, leitakse võimalikud tarnijad toorainele, arendatakse välja toode ja kujundatakse täiendavad teenused ja tooted füüsilisele tootele lisaks.",
+   "description": "Projektinumero 20.2.01.24-0079. Käesoleva projekti raames luuakse uus turbavaba rohetoode. Selleks investeeritakse tehnoloogiasse, leitakse võimalikud tarnijad toorainele, arendatakse välja toode ja kujundatakse täiendavad teenused ja tooted füüsilisele tootele lisaks.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2020-2026",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "Viljandi maakond"
+   ]
   },
   {
    "id": "I-EE-14ca",
@@ -7791,6 +8864,47 @@
    ]
   },
   {
+   "id": "G-EE-5263",
+   "country": "EE",
+   "region": "",
+   "fund": "ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "name": "Soomaa biostimulant",
+   "lead": "Insectfood OÜ",
+   "start": 2026,
+   "end": 2027,
+   "eur_total": 41125,
+   "eur_eu": null,
+   "themes": [
+    "T2"
+   ],
+   "auto_themes": true,
+   "outputs": "Projektinumero 2021-2027.1.01.26-1597. Insectfood OÜ arendab turbapõhist biostimulanti Soomaa, mis toetab taimede kasvu ja parandab mulla elustikku looduslikul viisil. Projekti käigus viiakse läbi teaduslikud katsed, et hinnata toote mõju ja luua alus selle kasutuselevõtuks põllumajanduses.",
+   "description": "Projektinumero 2021-2027.1.01.26-1597. Insectfood OÜ arendab turbapõhist biostimulanti Soomaa, mis toetab taimede kasvu ja parandab mulla elustikku looduslikul viisil. Projekti käigus viiakse läbi teaduslikud katsed, et hinnata toote mõju ja luua alus selle kasutuselevõtuks põllumajanduses.",
+   "evidence": 1,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "urls": [
+    "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid"
+   ],
+   "programme": "2021-2027",
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
    "id": "S-EE-66aa",
    "country": "EE",
    "region": "",
@@ -8915,6 +10029,7 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7735237",
    "urls": [
     "https://kohesio.ec.europa.eu/en/projects/Q7735237",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/buffer-buffer-carbon-water-peatlands-landscapebased-solutions-climate-adaptation-0",
     "https://keep.eu/projects/28492/"
    ],
    "programme": "2021-2027 (Interreg VI-B - North West Europe)",
@@ -8924,7 +10039,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "BeeOdiversity; Bioclear earth B.V.; Chambres Régionales d’agriculture de Bretagne; Gemeente Midden-Groningen; Gemeente Westerkwartier; HAEDES BV; Hanzehogeschool Groningen; Hoch Schule Emden Leer; HTCL-Innovationsgesellschaft mbH; La Chambre d’agriculture de Normandie; La Chambre d’agriculture des Pays de la Loire; Natuurpunt Beheer vzw; Patchview Designated Activity Company; Philipps-Universität Marburg; Provincie Groningen; Provincie West-Vlaanderen; South Kerry Development Partnership CLG; Stiftung Ökowerk Emden; Universität Vechta; Vlaamse Landmaatschappij",
-   "description_extra": "Interreg VI-B North West Europe 2021-2027. Ydinhanke. Epävarmuudet: Ohjelman nimi (North West Europe) keep.eu:n mukaan; Suomea/Ruotsia ei partnerina. Muut kumppanit: HTCL-Innovationsgesellschaft mbH (Germany); Provincie West-Vlaanderen (Belgium); BeeOdiversity (Belgium); HAEDES BV (Belgium); Flemish Land Agency (Belgium); Natuurpunt (Belgium); La Chambre d'agriculture des Pays de la Loire (France); La Chambre d'agriculture de Bretagne (France); La Chambre d'agriculture de Normandie (France); Association des Chambres d'Agriculture de l'Arc Atlantique (France); Philipps-Universität Marburg (Germany); Hanze University of Applied Sciences Groningen (Netherlands); Gemeente Midden-Groningen (Netherlands); Gemeente Westerkwartier (Netherlands); Bioclear earth B.V. (Netherlands).",
+   "description_extra": "Feuchte und gesunde Torfgebiete sind natürliche CO2-Speicher und spielen als Wasserpuffer eine wichtige Rolle bei übermäßigem Regen und Dürreperioden. In vielen Gebieten Nordwesteuropas werden jedoch große Torfflächen für den Torfabbau, die Land- oder Forstwirtschaft entwässert. Mit der Wiederherstellung der natürlichen Pufferqualitäten wollen die Partner in BUFFER+ einen Beitrag zur Anpassung an den Klimawandel und zum Klimaschutz in Nordwesteuropa leisten, während sie gleichzeitig die biologische Vielfalt der Torfgebiete wiederherstellen und Einnahmequellen schaffen wollen. Um dies zu verwirklichen, beschäftigen sich die Partner mit neuen Ansätzen, z.B. Water Farming, Bezahlung von Ökosystemdienstleistungen, naturbasierte Lösungen zur Wiedervernässung, Torfneubildungen und die Entwicklung torffreier Substrate für den Gartenbau. Dazu kommen Biomolekularanalysen, Monitoring der Biodiversität sowie die Erprobung von digital Twinning, und nicht zuletzt auch neues Fachwissen über kooperative Bottom-up-Konzepte. Interreg VI-B North West Europe 2021-2027. Ydinhanke. Epävarmuudet: Ohjelman nimi (North West Europe) keep.eu:n mukaan; Suomea/Ruotsia ei partnerina. Muut kumppanit: HTCL-Innovationsgesellschaft mbH (Germany); Provincie West-Vlaanderen (Belgium); BeeOdiversity (Belgium); HAEDES BV (Belgium); Flemish Land Agency (Belgium); Natuurpunt (Belgium); La Chambre d'agriculture des Pays de la Loire (France); La Chambre d'agriculture de Bretagne (France); La Chambre d'agriculture de Normandie (France); Association des Chambres d'Agriculture de l'Arc Atlantique (France); Philipps-Universität Marburg (Germany); Hanze University of Applied Sciences Groningen (Netherlands); Gemeente Midden-Groningen (Netherlands); Gemeente Westerkwartier (Netherlands); Bioclear earth B.V. (Netherlands).",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -9619,9 +10734,9 @@
    "period": "2021–27",
    "name": "Paludi & Building",
    "lead": "Stichting TechnologieCentrum Noord-Nederland",
-   "start": null,
-   "end": null,
-   "eur_total": null,
+   "start": 2024,
+   "end": 2027,
+   "eur_total": 2291916,
    "eur_eu": null,
    "themes": [
     "T3"
@@ -9632,7 +10747,8 @@
    "evidence": 1,
    "url": "https://keep.eu/projects/34966/",
    "urls": [
-    "https://keep.eu/projects/34966/"
+    "https://keep.eu/projects/34966/",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0"
    ],
    "programme": "Interreg VI-A Germany-The Netherlands 2021-2027",
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -9641,6 +10757,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "Jade Hochschule Oldenburg (DE-NI); 3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie e.V. (DE-NI)",
+   "description_extra": "Bei niedrigem Wasserstand beginnt der Torf in Mooren zu oxidieren, was zu erheblichen CO2-Emissionen führt. Der Anbau der Paludikultur verhindert oder verringert die Oxidation. Darüber hinaus bietet der Paludikulturanbau biologische Vielfalt und neue Bioressourcen. Es gibt inzwischen Erfahrungen im experimentellen Maßstab mit Pflanzen aus Nassanbau für die Produktion von Baumaterialien. Paludi & Bau entwickelt biobasierte Baumaterialien, wie Plattenmaterial und loses Dämmmaterial, die u.a. aus der Nasskultur Rohrkolben hergestellt und mit Myzel ergänzt werden. Palu-di & Bau möchte einen Beitrag zum Schutz der Moore leisten, indem es eine schnelle Skalierung der in diesem Projekt entwickelten Baumaterialien auf den Markt unter Einbeziehung der Projektpartner in der Region ermöglicht. Dies wird durch die Definition des Anforderungspakets für die Produkte, die Realisierung von Prototypen, die Bewertung zu den Themen Konstruktion, Ökobilanz und Wirtschaftlichkeit sowie durch die Verbreitung und den Wissensaustausch mit den Partnern erreicht.",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -9660,9 +10777,9 @@
    "period": "2021–27",
    "name": "Paludi & Market",
    "lead": "Stichting Bargerveen",
-   "start": null,
-   "end": null,
-   "eur_total": null,
+   "start": 2023,
+   "end": 2026,
+   "eur_total": 1064086,
    "eur_eu": null,
    "themes": [
     "T3"
@@ -9673,7 +10790,8 @@
    "evidence": 1,
    "url": "https://keep.eu/projects/34962/",
    "urls": [
-    "https://keep.eu/projects/34962/"
+    "https://keep.eu/projects/34962/",
+    "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-markt-0"
    ],
    "programme": "Interreg VI-A Germany-The Netherlands 2021-2027",
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -9682,6 +10800,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "Energiewert Cloppenburg GmbH (DE-NI); 3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie e.V. (DE-NI)",
+   "description_extra": "In Deutschland und den Niederlanden werden in den kommenden Jahren Tausende von Hektar Moorflächen vernässt, um der Oxidation dieser Böden entgegenzuwirken. Vernässung verändert die landwirtschaftliche Nutzung. Eine Frage ist: Was ist auf den vernässten Parzellen möglich? Bei diesem Projekt liegt der Schwerpunkt auf dem Anbau von Rohrkol-ben zur Substratherstellung. Das Projekt Paludi & Markt konzentriert sich auf den Zusammenhang zweier Aspekte: die Ausweitung des Rohrkolbenanbaus als landwirtschaftliche Tätigkeit und die Verwendung von Rohrkolben als Torfersatz in der Substratproduktion. Dabei geht es um konkrete Entwicklungsschritte wie: die Optimierung der Produktion; die Auswahl der Sorte; die Optimierung der Bewässerung; die Überwachung der Wasserqualität, Biodiversität und der CO2-Bindung; die Optimierung der Substratproduktion für die kommerzielle Nutzung; die Optimierung der Lagerung und Verarbeitung des Rohrkol-benmaterials; die Abstimmung auf die Kundenwünsche und viel Augenmerk für Wissensaustausch und Kommunikation.",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -23039,6 +24158,12 @@
    "type": "viranomainen"
   },
   {
+   "id": "landkreis-rotenburg",
+   "name": "Landkreis Rotenburg",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
    "id": "leibniz-institut-fur-angewandte-geophysi",
    "name": "Leibniz-Institut für Angewandte Geophysik",
    "country": "DE-NI",
@@ -23069,6 +24194,18 @@
    "type": "viranomainen"
   },
   {
+   "id": "johann-heinrich-von-thunen-institut",
+   "name": "Johann Heinrich von Thünen-Institut",
+   "country": "DE-NI",
+   "type": "tutkimuslaitos"
+  },
+  {
+   "id": "3n-kompetenzzentrum-niedersachsen-netzwe",
+   "name": "3N Kompetenzzentrum – Niedersachsen Netzwerk NachwachsendeRohstoffe und Bioökonomie",
+   "country": "DE-NI",
+   "type": "tutkimuslaitos"
+  },
+  {
    "id": "landkreis-stade",
    "name": "Landkreis Stade",
    "country": "DE-NI",
@@ -23089,6 +24226,30 @@
   {
    "id": "landkreis-luneburg",
    "name": "Landkreis Lüneburg",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "georg-august-universitat-gottingen",
+   "name": "Georg-August-Universität Göttingen",
+   "country": "DE-NI",
+   "type": "yliopisto"
+  },
+  {
+   "id": "technische-universitat-clausthal",
+   "name": "Technische Universität Clausthal",
+   "country": "DE-NI",
+   "type": "yliopisto"
+  },
+  {
+   "id": "landkreis-friesland",
+   "name": "Landkreis Friesland",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "int-naturpark-bourtanger-moor-veenland",
+   "name": "Int. Naturpark Bourtanger Moor-Veenland",
    "country": "DE-NI",
    "type": "viranomainen"
   },
@@ -23117,6 +24278,12 @@
    "type": "viranomainen"
   },
   {
+   "id": "internationaler-naturpark-bourtanger-moo",
+   "name": "Internationaler Naturpark Bourtanger Moor-Bargerveen",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
    "id": "hochschule-hannover",
    "name": "Hochschule Hannover IfBB - Institut für Biokunststoffe und Bioverbundwerkstoffe",
    "country": "DE-NI",
@@ -23132,6 +24299,12 @@
   {
    "id": "wester-gbr",
    "name": "Wester GbR",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "landkreis-emsland",
+   "name": "Landkreis Emsland",
    "country": "DE-NI",
    "type": "viranomainen"
   },
@@ -23162,26 +24335,20 @@
    "type": "yritys"
   },
   {
+   "id": "ostfalia-hochschule-fur-angewandte-wisse",
+   "name": "Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel",
+   "country": "DE-NI",
+   "type": "amk"
+  },
+  {
    "id": "landkreis-cuxhaven",
    "name": "Landkreis Cuxhaven",
    "country": "DE-NI",
    "type": "viranomainen"
   },
   {
-   "id": "landkreis-emsland",
-   "name": "Landkreis Emsland",
-   "country": "DE-NI",
-   "type": "viranomainen"
-  },
-  {
    "id": "landkreis-osterholz",
    "name": "Landkreis Osterholz",
-   "country": "DE-NI",
-   "type": "viranomainen"
-  },
-  {
-   "id": "landkreis-friesland",
-   "name": "Landkreis Friesland",
    "country": "DE-NI",
    "type": "viranomainen"
   },
@@ -23198,10 +24365,10 @@
    "type": "jarjesto"
   },
   {
-   "id": "3n-kompetenzzentrum-niedersachsen-netzwe",
-   "name": "3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie",
+   "id": "nlwkn-betriebsstelle-luneburg",
+   "name": "NLWKN Betriebsstelle Lüneburg",
    "country": "DE-NI",
-   "type": "tutkimuslaitos"
+   "type": "viranomainen"
   },
   {
    "id": "hochschule-osnabruck",
@@ -23301,6 +24468,24 @@
    "type": "viranomainen"
   },
   {
+   "id": "okologische-schutzstation-steinhuder-mee",
+   "name": "Ökologische Schutzstation Steinhuder Meer",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "landkreis-heidekreis",
+   "name": "Landkreis Heidekreis",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "technische-universitat-braunschweig",
+   "name": "Technische Universität Braunschweig",
+   "country": "DE-NI",
+   "type": "yliopisto"
+  },
+  {
    "id": "europaisches-fachzentrum-moor-und-klima-",
    "name": "Europäisches Fachzentrum Moor und Klima Wagenfeld",
    "country": "DE-NI",
@@ -23373,6 +24558,12 @@
    "type": "viranomainen"
   },
   {
+   "id": "ou-eesti-turbauuringute-keskus",
+   "name": "OÜ Eesti Turbauuringute Keskus",
+   "country": "EE",
+   "type": "viranomainen"
+  },
+  {
    "id": "pollumajandusuuringute-keskus",
    "name": "Põllumajandusuuringute Keskus",
    "country": "EE",
@@ -23381,6 +24572,12 @@
   {
    "id": "eesti-maaulikool",
    "name": "Eesti Maaülikool",
+   "country": "EE",
+   "type": "viranomainen"
+  },
+  {
+   "id": "milrem",
+   "name": "Milrem",
    "country": "EE",
    "type": "viranomainen"
   },
@@ -23417,6 +24614,12 @@
   {
    "id": "regionaal-ja-pollumajandusministeerium",
    "name": "Regionaal- ja Põllumajandusministeerium",
+   "country": "EE",
+   "type": "viranomainen"
+  },
+  {
+   "id": "mikskaar-miksgrow",
+   "name": "Mikskaar Miksgrow",
    "country": "EE",
    "type": "viranomainen"
   },
@@ -25194,6 +26397,72 @@
    "type": "tutkimuslaitos"
   },
   {
+   "id": "landkreis-stade-amt-fur-naturschutz",
+   "name": "Landkreis Stade Amt für Naturschutz",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "3-n-kompetenzzentrum",
+   "name": "3 N Kompetenzzentrum",
+   "country": "EU",
+   "type": "tutkimuslaitos"
+  },
+  {
+   "id": "boske-substrat-und-torfwerk",
+   "name": "Böske Substrat- und Torfwerk",
+   "country": "EU",
+   "type": "viranomainen"
+  },
+  {
+   "id": "corntec",
+   "name": "CornTec",
+   "country": "DE-NI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "jade-hochschule-oldenbrug",
+   "name": "Jade Hochschule Oldenbrug",
+   "country": "EU",
+   "type": "amk"
+  },
+  {
+   "id": "terhalle-holding-gmbh-co-kg",
+   "name": "Terhalle Holding GmbH & Co. KG",
+   "country": "EU",
+   "type": "yritys"
+  },
+  {
+   "id": "3n-kompetenzzentrum",
+   "name": "3N-Kompetenzzentrum",
+   "country": "EU",
+   "type": "tutkimuslaitos"
+  },
+  {
+   "id": "hochschule-emden-leer",
+   "name": "Hochschule Emden/Leer",
+   "country": "EU",
+   "type": "amk"
+  },
+  {
+   "id": "stiftung-okowerk-emden",
+   "name": "Stiftung Ökowerk Emden",
+   "country": "EU",
+   "type": "jarjesto"
+  },
+  {
+   "id": "universitat-vechta",
+   "name": "Universität Vechta",
+   "country": "EU",
+   "type": "yliopisto"
+  },
+  {
+   "id": "south-kerry-development-partnership-clg",
+   "name": "South Kerry Development Partnership CLG",
+   "country": "EU",
+   "type": "viranomainen"
+  },
+  {
    "id": "uppsala-universitet",
    "name": "Uppsala Universitet",
    "country": "EU",
@@ -25262,24 +26531,6 @@
   {
    "id": "landkreis-diepholz",
    "name": "Landkreis Diepholz",
-   "country": "EU",
-   "type": "viranomainen"
-  },
-  {
-   "id": "stiftung-okowerk-emden",
-   "name": "Stiftung Ökowerk Emden",
-   "country": "EU",
-   "type": "jarjesto"
-  },
-  {
-   "id": "universitat-vechta",
-   "name": "Universität Vechta",
-   "country": "EU",
-   "type": "yliopisto"
-  },
-  {
-   "id": "south-kerry-development-partnership-clg",
-   "name": "South Kerry Development Partnership CLG",
    "country": "EU",
    "type": "viranomainen"
   },

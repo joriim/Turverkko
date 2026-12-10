@@ -320,8 +320,8 @@
    "country": "DE-NI",
    "fund": "EAKR",
    "period": "2014–20",
-   "eur_total": 1822604,
-   "eur_eu": "",
+   "eur_total": 3454853,
+   "eur_eu": 816124,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -447,6 +447,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-3a4e",
+   "kind": "hanke",
+   "label": "Basisanalyse Treibhausgasemissionen auf Moorflächen (THG-Moor)",
+   "country": "DE-NI",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "eur_total": 174191,
+   "eur_eu": 104515,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2027,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "I-DE-NI-1d0c",
    "kind": "hanke",
    "label": "Blue Transition – How to make my region climate resilient",
@@ -463,6 +482,25 @@
    "url": "https://keep.eu/projects/27572/",
    "auto_themes": true,
    "imported_from": "4-keep-eu-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-7c4b",
+   "kind": "hanke",
+   "label": "Carbon Farming",
+   "country": "DE-NI",
+   "fund": "Interreg",
+   "period": "",
+   "eur_total": 3094837,
+   "eur_eu": 1341546,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2018,
+   "end": 2022,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -492,7 +530,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1853955,
-   "eur_eu": "",
+   "eur_eu": 908719,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -530,7 +568,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 58625,
-   "eur_eu": "",
+   "eur_eu": 35173,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -549,7 +587,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1848184,
-   "eur_eu": "",
+   "eur_eu": 735920,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -606,7 +644,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 266917,
-   "eur_eu": "",
+   "eur_eu": 126434,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -618,6 +656,63 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-bdcf",
+   "kind": "hanke",
+   "label": "Effiziente Moorbewirtschaftung für erneuerbare Ressourcen (EMBER)",
+   "country": "DE-NI",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "eur_total": 691783,
+   "eur_eu": 276713,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-f0b5",
+   "kind": "hanke",
+   "label": "Erhaltung, Regeneration und Entwicklung des Moorgebietes von Moorhausen",
+   "country": "DE-NI",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "eur_total": 182717,
+   "eur_eu": 91358,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2018,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-7c6e",
+   "kind": "hanke",
+   "label": "Erstellung eines Konzeptes zur Optimierung eines Landschaftswasserhaushaltes im Nahbereich zu renaturierender Moore",
+   "country": "DE-NI",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "eur_total": "",
+   "eur_eu": 95706,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2025,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-f68e",
    "kind": "hanke",
    "label": "Establishment of a “Paludiculture Competence Centre”",
@@ -625,7 +720,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 516520,
-   "eur_eu": "",
+   "eur_eu": 192244,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -663,7 +758,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 976679,
-   "eur_eu": "",
+   "eur_eu": 460188,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -672,6 +767,44 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261822",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-a855",
+   "kind": "hanke",
+   "label": "Grenzenlos Moor – Grenzenlose Entwicklung des Natur-, Wirtschafts- und Erlebnisraums Internationaler Naturpark Bourtanger Moor – Veenland",
+   "country": "DE-NI",
+   "fund": "Interreg",
+   "period": "2014–20",
+   "eur_total": 6599161,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": "",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-3cfd",
+   "kind": "hanke",
+   "label": "Hochmoore",
+   "country": "DE-NI",
+   "fund": "ELER – Vorhaben für den Erhalt und Entwicklung von Arten und Lebensräumen ländlicher Landschaften (EELA-V)",
+   "period": "2014–20",
+   "eur_total": "",
+   "eur_eu": 370842,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2020,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -701,7 +834,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1081485,
-   "eur_eu": "",
+   "eur_eu": 440700,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -729,6 +862,25 @@
    "url": "https://eu-cap-network.ec.europa.eu/projects/industrial-raw-material-using-bog-sites-i-robi_en",
    "auto_themes": false,
    "imported_from": "2-eu-cap-network-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-87e7",
+   "kind": "hanke",
+   "label": "Kartierung einer Flora und Fauna in den moortypischen Naturschutzgebieten",
+   "country": "DE-NI",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "eur_total": "",
+   "eur_eu": 195284,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2018,
+   "end": 2022,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -767,6 +919,25 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262152",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-db2d",
+   "kind": "hanke",
+   "label": "Landwirtschaftliche Moorschutzberatung Elbe-Weser",
+   "country": "DE-NI",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "eur_total": 300187,
+   "eur_eu": 180112,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2028,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/landwirtschaftliche-moorschutzberatung-elbe-weser",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -872,7 +1043,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 614286,
-   "eur_eu": "",
+   "eur_eu": 228480,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -891,7 +1062,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 609085,
-   "eur_eu": "",
+   "eur_eu": 239789,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -903,6 +1074,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-8050",
+   "kind": "hanke",
+   "label": "Monitoring in Moorflächen – MoniMoor",
+   "country": "DE-NI",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "eur_total": 622489,
+   "eur_eu": 373493,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-1c15",
    "kind": "hanke",
    "label": "Monitoring of moor water levels",
@@ -910,7 +1100,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 752500,
-   "eur_eu": "",
+   "eur_eu": 389370,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -929,7 +1119,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 58179,
-   "eur_eu": "",
+   "eur_eu": 28596,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -948,7 +1138,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1356034,
-   "eur_eu": "",
+   "eur_eu": 665058,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -967,7 +1157,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 27486,
-   "eur_eu": "",
+   "eur_eu": 13743,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -986,7 +1176,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 167527,
-   "eur_eu": "",
+   "eur_eu": 83764,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1005,7 +1195,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 43790,
-   "eur_eu": "",
+   "eur_eu": 17516,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1024,7 +1214,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 706289,
-   "eur_eu": "",
+   "eur_eu": 344527,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1043,7 +1233,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1076125,
-   "eur_eu": "",
+   "eur_eu": 538063,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1093,6 +1283,44 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-c83f",
+   "kind": "hanke",
+   "label": "Optimierung des Wasserhaushalts in Hochmooren im Bezirk Lüneburg",
+   "country": "DE-NI",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "eur_total": 4067975,
+   "eur_eu": 2033988,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2023,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-a693",
+   "kind": "hanke",
+   "label": "Optimierung von Hochmoorsanierung Rastede",
+   "country": "DE-NI",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "eur_total": 666665,
+   "eur_eu": 180588,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2021,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-3eb1",
    "kind": "hanke",
    "label": "Optimisation of the wetting of the nature reserve “Bockholter Dose”",
@@ -1100,7 +1328,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 812463,
-   "eur_eu": "",
+   "eur_eu": 346423,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1119,7 +1347,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 462010,
-   "eur_eu": "",
+   "eur_eu": 231005,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1138,7 +1366,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 3726486,
-   "eur_eu": "",
+   "eur_eu": 1304339,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1157,7 +1385,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 130122,
-   "eur_eu": "",
+   "eur_eu": 30709,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1175,13 +1403,13 @@
    "country": "DE-NI",
    "fund": "Interreg",
    "period": "2021–27",
-   "eur_total": "",
+   "eur_total": 1516175,
    "eur_eu": "",
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
-   "start": "",
-   "end": "",
+   "start": 2024,
+   "end": 2027,
    "url": "https://keep.eu/projects/34965/",
    "auto_themes": true,
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -1195,7 +1423,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 395468,
-   "eur_eu": "",
+   "eur_eu": 197734,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1252,7 +1480,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 12886,
-   "eur_eu": "",
+   "eur_eu": 6443,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1271,7 +1499,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 83297,
-   "eur_eu": "",
+   "eur_eu": 41648,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1283,6 +1511,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-bfc3",
+   "kind": "hanke",
+   "label": "Regionalmanagement für die Zukunftsregion „Moorregion Elbe-Weser“",
+   "country": "DE-NI",
+   "fund": "EFRE – Zukunftsregionen",
+   "period": "2021–27",
+   "eur_total": 1800000,
+   "eur_eu": 1080000,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2028,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-8755",
    "kind": "hanke",
    "label": "Restoration of land-owned moors",
@@ -1290,7 +1537,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 845000,
-   "eur_eu": "",
+   "eur_eu": 339549,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1328,7 +1575,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 103403,
-   "eur_eu": "",
+   "eur_eu": 51702,
    "evidence_level": 2,
    "ha_target": 150.0,
    "ha_realised": "",
@@ -1366,7 +1613,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 589940,
-   "eur_eu": "",
+   "eur_eu": 236351,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1385,7 +1632,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1263983,
-   "eur_eu": "",
+   "eur_eu": 559793,
    "evidence_level": 2,
    "ha_target": 72.0,
    "ha_realised": "",
@@ -1404,7 +1651,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1166300,
-   "eur_eu": "",
+   "eur_eu": 441477,
    "evidence_level": 2,
    "ha_target": 30.0,
    "ha_realised": "",
@@ -1423,7 +1670,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 1485714,
-   "eur_eu": "",
+   "eur_eu": 635425,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1461,7 +1708,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 31770,
-   "eur_eu": "",
+   "eur_eu": 15885,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1492,6 +1739,63 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "N-DE-NI-f6eb",
+   "kind": "hanke",
+   "label": "Torfmoosansiedlung zur Schaffung von Pflanzenpools",
+   "country": "DE-NI",
+   "fund": "ELER – LEADER",
+   "period": "2014–20",
+   "eur_total": "",
+   "eur_eu": 111836,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2023,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-0c04",
+   "kind": "hanke",
+   "label": "Vernässung von Mooren im Heidekreis",
+   "country": "DE-NI",
+   "fund": "EFRE – Regeneration von Mooren",
+   "period": "2014–20",
+   "eur_total": 601918,
+   "eur_eu": 300959,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2023,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "N-DE-NI-4d66",
+   "kind": "hanke",
+   "label": "Wasser für die Moorvernässung von Hochmooren im Klimawandel (NassMoor)",
+   "country": "DE-NI",
+   "fund": "EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)",
+   "period": "2021–27",
+   "eur_total": 868921,
+   "eur_eu": 521353,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor",
+   "auto_themes": true,
+   "imported_from": "19-projektatlas-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "K-DE-NI-f3b0",
    "kind": "hanke",
    "label": "WetWeb Organic Soils – Networked Research for Moor and Climate",
@@ -1499,7 +1803,7 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 472512,
-   "eur_eu": "",
+   "eur_eu": 236256,
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
@@ -1518,8 +1822,8 @@
    "fund": "EAKR",
    "period": "2014–20",
    "eur_total": 130895,
-   "eur_eu": "",
-   "evidence_level": 2,
+   "eur_eu": 65448,
+   "evidence_level": 3,
    "ha_target": 3.0,
    "ha_realised": "",
    "start": 2020,
@@ -1682,6 +1986,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "G-EE-439f",
+   "kind": "hanke",
+   "label": "EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal",
+   "country": "EE",
+   "fund": "Norja/ETA – Baltic Research Programme",
+   "period": "2014–20",
+   "eur_total": 907863,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2024,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "rajaus": "maaperä"
+  },
+  {
    "id": "V-EE-efdf",
    "kind": "hanke",
    "label": "Eesti allikasood - seisund ja kaitseväärtused",
@@ -1698,6 +2021,25 @@
    "url": "https://kik.ee/et/projektid/eesti-allikasood-seisund-ja-kaitsevaartused",
    "auto_themes": true,
    "imported_from": "11-kik-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "G-EE-d519",
+   "kind": "hanke",
+   "label": "Eesti erinevate turvaste ja anorgaaniliste kõvastite (puidu- ja põlevkivituhk, kustutatud ja kustutamata lubi) reaktsioonide ja moodustuvate komposiitide struktuuri prognoosimine",
+   "country": "EE",
+   "fund": "ERDF – Innovatsiooniosakute toetusmeede",
+   "period": "2007–13",
+   "eur_total": 5000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2014,
+   "end": 2015,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -1910,6 +2252,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "G-EE-32a3",
+   "kind": "hanke",
+   "label": "Green ICT turbatootmise kontseptsioon",
+   "country": "EE",
+   "fund": "Norja/ETA – Green ICT Programme",
+   "period": "2014–20",
+   "eur_total": 26200,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2019,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "V-EE-b287",
    "kind": "hanke",
    "label": "Hall-lepikud Eesti metsade süsinikubilansis",
@@ -1945,6 +2306,25 @@
    "url": "https://kik.ee/et/projektid/hara-soo-loodusliku-veereziimi-taastamine-lahemaa-rahvuspargis",
    "auto_themes": true,
    "imported_from": "11-kik-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "G-EE-412f",
+   "kind": "hanke",
+   "label": "Hästilagunenud turba väärindamine",
+   "country": "EE",
+   "fund": "ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "eur_total": 9000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2026,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -2518,6 +2898,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "G-EE-d33f",
+   "kind": "hanke",
+   "label": "Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas",
+   "country": "EE",
+   "fund": "ERDF – Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "eur_total": 158962,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2029,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "rajaus": "maaperä"
+  },
+  {
    "id": "V-EE-4177",
    "kind": "hanke",
    "label": "Liikide ja elupaikade soodsa seisundi ning maastike mitmekesisuse tagamine",
@@ -2534,6 +2933,25 @@
    "url": "https://kik.ee/et/projektid/liikide-ja-elupaikade-soodsa-seisundi-ning-maastike-mitmekesisuse-tagamine",
    "auto_themes": true,
    "imported_from": "11-kik-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "G-EE-abd0",
+   "kind": "hanke",
+   "label": "Limeron",
+   "country": "EE",
+   "fund": "ERDF – Ettevõtja arenguplaani toetusmeede ettevõtete arendus- ja eksporditegevustele kaasaaitamiseks ning juhtimisvõimekuse tõstmiseks",
+   "period": "2014–20",
+   "eur_total": 28192,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2016,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -2744,6 +3162,25 @@
    "auto_themes": true,
    "imported_from": "33-etis-2026-12-08-seulottu.csv",
    "rajaus": "maaperä"
+  },
+  {
+   "id": "G-EE-4308",
+   "kind": "hanke",
+   "label": "Mikskaar Rohetoode",
+   "country": "EE",
+   "fund": "RRF – Rohepöörde kiirendamine",
+   "period": "2020–26",
+   "eur_total": 643666,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2025,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
+   "rajaus": "turvemaa"
   },
   {
    "id": "I-EE-14ca",
@@ -3465,6 +3902,25 @@
    "url": "https://kik.ee/et/projektid/soomaa-rahvuspargis-kuresoo-raba-kaguosas-asuva-rikutud-raba-taastamine",
    "auto_themes": true,
    "imported_from": "11-kik-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "G-EE-5263",
+   "kind": "hanke",
+   "label": "Soomaa biostimulant",
+   "country": "EE",
+   "fund": "ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad",
+   "period": "2021–27",
+   "eur_total": 41125,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2027,
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "auto_themes": true,
+   "imported_from": "12-rtk-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -4272,13 +4728,13 @@
    "country": "EU",
    "fund": "Interreg",
    "period": "2021–27",
-   "eur_total": "",
+   "eur_total": 2291916,
    "eur_eu": "",
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
-   "start": "",
-   "end": "",
+   "start": 2024,
+   "end": 2027,
    "url": "https://keep.eu/projects/34966/",
    "auto_themes": true,
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -4291,13 +4747,13 @@
    "country": "EU",
    "fund": "Interreg",
    "period": "2021–27",
-   "eur_total": "",
+   "eur_total": 1064086,
    "eur_eu": "",
    "evidence_level": 1,
    "ha_target": "",
    "ha_realised": "",
-   "start": "",
-   "end": "",
+   "start": 2023,
+   "end": 2026,
    "url": "https://keep.eu/projects/34962/",
    "auto_themes": true,
    "imported_from": "4-keep-eu-2026-11-24.csv",
@@ -10149,6 +10605,14 @@
    "ror": ""
   },
   {
+   "id": "landkreis-rotenburg",
+   "kind": "organisaatio",
+   "label": "Landkreis Rotenburg",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "leibniz-institut-fur-angewandte-geophysi",
    "kind": "organisaatio",
    "label": "Leibniz-Institut für Angewandte Geophysik",
@@ -10189,6 +10653,22 @@
    "ror": ""
   },
   {
+   "id": "johann-heinrich-von-thunen-institut",
+   "kind": "organisaatio",
+   "label": "Johann Heinrich von Thünen-Institut",
+   "country": "DE-NI",
+   "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
+   "id": "3n-kompetenzzentrum-niedersachsen-netzwe",
+   "kind": "organisaatio",
+   "label": "3N Kompetenzzentrum – Niedersachsen Netzwerk NachwachsendeRohstoffe und Bioökonomie",
+   "country": "DE-NI",
+   "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
    "id": "landkreis-stade",
    "kind": "organisaatio",
    "label": "Landkreis Stade",
@@ -10216,6 +10696,38 @@
    "id": "landkreis-luneburg",
    "kind": "organisaatio",
    "label": "Landkreis Lüneburg",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "georg-august-universitat-gottingen",
+   "kind": "organisaatio",
+   "label": "Georg-August-Universität Göttingen",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "technische-universitat-clausthal",
+   "kind": "organisaatio",
+   "label": "Technische Universität Clausthal",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "landkreis-friesland",
+   "kind": "organisaatio",
+   "label": "Landkreis Friesland",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "int-naturpark-bourtanger-moor-veenland",
+   "kind": "organisaatio",
+   "label": "Int. Naturpark Bourtanger Moor-Veenland",
    "country": "DE-NI",
    "org_type": "viranomainen",
    "ror": ""
@@ -10253,6 +10765,14 @@
    "ror": ""
   },
   {
+   "id": "internationaler-naturpark-bourtanger-moo",
+   "kind": "organisaatio",
+   "label": "Internationaler Naturpark Bourtanger Moor-Bargerveen",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "hochschule-hannover",
    "kind": "organisaatio",
    "label": "Hochschule Hannover IfBB - Institut für Biokunststoffe und Bioverbundwerkstoffe",
@@ -10272,6 +10792,14 @@
    "id": "wester-gbr",
    "kind": "organisaatio",
    "label": "Wester GbR",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "landkreis-emsland",
+   "kind": "organisaatio",
+   "label": "Landkreis Emsland",
    "country": "DE-NI",
    "org_type": "viranomainen",
    "ror": ""
@@ -10309,6 +10837,14 @@
    "ror": ""
   },
   {
+   "id": "ostfalia-hochschule-fur-angewandte-wisse",
+   "kind": "organisaatio",
+   "label": "Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel",
+   "country": "DE-NI",
+   "org_type": "amk",
+   "ror": ""
+  },
+  {
    "id": "landkreis-cuxhaven",
    "kind": "organisaatio",
    "label": "Landkreis Cuxhaven",
@@ -10317,25 +10853,9 @@
    "ror": ""
   },
   {
-   "id": "landkreis-emsland",
-   "kind": "organisaatio",
-   "label": "Landkreis Emsland",
-   "country": "DE-NI",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
    "id": "landkreis-osterholz",
    "kind": "organisaatio",
    "label": "Landkreis Osterholz",
-   "country": "DE-NI",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "landkreis-friesland",
-   "kind": "organisaatio",
-   "label": "Landkreis Friesland",
    "country": "DE-NI",
    "org_type": "viranomainen",
    "ror": ""
@@ -10357,11 +10877,11 @@
    "ror": ""
   },
   {
-   "id": "3n-kompetenzzentrum-niedersachsen-netzwe",
+   "id": "nlwkn-betriebsstelle-luneburg",
    "kind": "organisaatio",
-   "label": "3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie",
+   "label": "NLWKN Betriebsstelle Lüneburg",
    "country": "DE-NI",
-   "org_type": "tutkimuslaitos",
+   "org_type": "viranomainen",
    "ror": ""
   },
   {
@@ -10493,6 +11013,30 @@
    "ror": ""
   },
   {
+   "id": "okologische-schutzstation-steinhuder-mee",
+   "kind": "organisaatio",
+   "label": "Ökologische Schutzstation Steinhuder Meer",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "landkreis-heidekreis",
+   "kind": "organisaatio",
+   "label": "Landkreis Heidekreis",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "technische-universitat-braunschweig",
+   "kind": "organisaatio",
+   "label": "Technische Universität Braunschweig",
+   "country": "DE-NI",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
    "id": "europaisches-fachzentrum-moor-und-klima-",
    "kind": "organisaatio",
    "label": "Europäisches Fachzentrum Moor und Klima Wagenfeld",
@@ -10589,6 +11133,14 @@
    "ror": ""
   },
   {
+   "id": "ou-eesti-turbauuringute-keskus",
+   "kind": "organisaatio",
+   "label": "OÜ Eesti Turbauuringute Keskus",
+   "country": "EE",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "pollumajandusuuringute-keskus",
    "kind": "organisaatio",
    "label": "Põllumajandusuuringute Keskus",
@@ -10600,6 +11152,14 @@
    "id": "eesti-maaulikool",
    "kind": "organisaatio",
    "label": "Eesti Maaülikool",
+   "country": "EE",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "milrem",
+   "kind": "organisaatio",
+   "label": "Milrem",
    "country": "EE",
    "org_type": "viranomainen",
    "ror": ""
@@ -10648,6 +11208,14 @@
    "id": "regionaal-ja-pollumajandusministeerium",
    "kind": "organisaatio",
    "label": "Regionaal- ja Põllumajandusministeerium",
+   "country": "EE",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "mikskaar-miksgrow",
+   "kind": "organisaatio",
+   "label": "Mikskaar Miksgrow",
    "country": "EE",
    "org_type": "viranomainen",
    "ror": ""
@@ -13005,6 +13573,94 @@
    "ror": ""
   },
   {
+   "id": "landkreis-stade-amt-fur-naturschutz",
+   "kind": "organisaatio",
+   "label": "Landkreis Stade Amt für Naturschutz",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "3-n-kompetenzzentrum",
+   "kind": "organisaatio",
+   "label": "3 N Kompetenzzentrum",
+   "country": "EU",
+   "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
+   "id": "boske-substrat-und-torfwerk",
+   "kind": "organisaatio",
+   "label": "Böske Substrat- und Torfwerk",
+   "country": "EU",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "corntec",
+   "kind": "organisaatio",
+   "label": "CornTec",
+   "country": "DE-NI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "jade-hochschule-oldenbrug",
+   "kind": "organisaatio",
+   "label": "Jade Hochschule Oldenbrug",
+   "country": "EU",
+   "org_type": "amk",
+   "ror": ""
+  },
+  {
+   "id": "terhalle-holding-gmbh-co-kg",
+   "kind": "organisaatio",
+   "label": "Terhalle Holding GmbH & Co. KG",
+   "country": "EU",
+   "org_type": "yritys",
+   "ror": ""
+  },
+  {
+   "id": "3n-kompetenzzentrum",
+   "kind": "organisaatio",
+   "label": "3N-Kompetenzzentrum",
+   "country": "EU",
+   "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
+   "id": "hochschule-emden-leer",
+   "kind": "organisaatio",
+   "label": "Hochschule Emden/Leer",
+   "country": "EU",
+   "org_type": "amk",
+   "ror": ""
+  },
+  {
+   "id": "stiftung-okowerk-emden",
+   "kind": "organisaatio",
+   "label": "Stiftung Ökowerk Emden",
+   "country": "EU",
+   "org_type": "jarjesto",
+   "ror": ""
+  },
+  {
+   "id": "universitat-vechta",
+   "kind": "organisaatio",
+   "label": "Universität Vechta",
+   "country": "EU",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "south-kerry-development-partnership-clg",
+   "kind": "organisaatio",
+   "label": "South Kerry Development Partnership CLG",
+   "country": "EU",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "uppsala-universitet",
    "kind": "organisaatio",
    "label": "Uppsala Universitet",
@@ -13096,30 +13752,6 @@
    "id": "landkreis-diepholz",
    "kind": "organisaatio",
    "label": "Landkreis Diepholz",
-   "country": "EU",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "stiftung-okowerk-emden",
-   "kind": "organisaatio",
-   "label": "Stiftung Ökowerk Emden",
-   "country": "EU",
-   "org_type": "jarjesto",
-   "ror": ""
-  },
-  {
-   "id": "universitat-vechta",
-   "kind": "organisaatio",
-   "label": "Universität Vechta",
-   "country": "EU",
-   "org_type": "yliopisto",
-   "ror": ""
-  },
-  {
-   "id": "south-kerry-development-partnership-clg",
-   "kind": "organisaatio",
-   "label": "South Kerry Development Partnership CLG",
    "country": "EU",
    "org_type": "viranomainen",
    "ror": ""
@@ -13656,8 +14288,35 @@
    "note": ""
   },
   {
+   "source": "N-DE-NI-3a4e",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "I-DE-NI-1d0c",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-7c4b",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-7c4b",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -13782,6 +14441,42 @@
    "note": ""
   },
   {
+   "source": "N-DE-NI-bdcf",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-f0b5",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-7c6e",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-7c6e",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "K-DE-NI-f68e",
    "target": "T3",
    "kind": "teema",
@@ -13820,6 +14515,24 @@
   {
    "source": "K-DE-NI-c05c",
    "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-a855",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-3cfd",
+   "target": "T5",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -13881,6 +14594,15 @@
    "note": ""
   },
   {
+   "source": "N-DE-NI-87e7",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "K-DE-NI-cf1c",
    "target": "T5",
    "kind": "teema",
@@ -13892,6 +14614,15 @@
   {
    "source": "K-DE-NI-af02",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-db2d",
+   "target": "T2",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -13981,6 +14712,33 @@
   },
   {
    "source": "K-DE-NI-cc25",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-8050",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-8050",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-8050",
    "target": "T6",
    "kind": "teema",
    "weight": 1.0,
@@ -14116,6 +14874,24 @@
   },
   {
    "source": "K-DE-NI-0499",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-c83f",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-a693",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -14260,6 +15036,15 @@
   },
   {
    "source": "K-DE-NI-d8d1",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-bfc3",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -14421,6 +15206,33 @@
    "note": ""
   },
   {
+   "source": "N-DE-NI-f6eb",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-0c04",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "N-DE-NI-4d66",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "K-DE-NI-f3b0",
    "target": "T7",
    "kind": "teema",
@@ -14574,7 +15386,25 @@
    "note": ""
   },
   {
+   "source": "G-EE-439f",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "V-EE-efdf",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "G-EE-d519",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -14709,6 +15539,15 @@
    "note": ""
   },
   {
+   "source": "G-EE-32a3",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "V-EE-b287",
    "target": "T6",
    "kind": "teema",
@@ -14728,6 +15567,15 @@
   },
   {
    "source": "V-EE-3a13",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "G-EE-412f",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -15087,7 +15935,25 @@
    "note": ""
   },
   {
+   "source": "G-EE-d33f",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "V-EE-4177",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "G-EE-abd0",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -15215,6 +16081,15 @@
   {
    "source": "S-EE-fe01",
    "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "G-EE-4308",
+   "target": "T5",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -15638,6 +16513,15 @@
   {
    "source": "V-EE-0a98",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "G-EE-5263",
+   "target": "T2",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21999,6 +22883,15 @@
    "note": "partneri"
   },
   {
+   "source": "landkreis-rotenburg",
+   "target": "N-DE-NI-3a4e",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor",
+   "note": "edunsaaja"
+  },
+  {
    "source": "leibniz-institut-fur-angewandte-geophysi",
    "target": "I-DE-NI-1d0c",
    "kind": "osallistuu",
@@ -22041,6 +22934,24 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://keep.eu/projects/27572/",
+   "note": "partneri"
+  },
+  {
+   "source": "johann-heinrich-von-thunen-institut",
+   "target": "N-DE-NI-7c4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "3n-kompetenzzentrum-niedersachsen-netzwe",
+   "target": "N-DE-NI-7c4b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0",
    "note": "partneri"
   },
   {
@@ -22107,6 +23018,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "georg-august-universitat-gottingen",
+   "target": "N-DE-NI-bdcf",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "technische-universitat-clausthal",
+   "target": "N-DE-NI-bdcf",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember",
+   "note": "partneri"
+  },
+  {
+   "source": "landkreis-friesland",
+   "target": "N-DE-NI-f0b5",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "int-naturpark-bourtanger-moor-veenland",
+   "target": "N-DE-NI-7c6e",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im",
+   "note": "edunsaaja"
+  },
+  {
    "source": "nlwkn",
    "target": "K-DE-NI-f68e",
    "kind": "osallistuu",
@@ -22152,6 +23099,24 @@
    "note": "partneri"
   },
   {
+   "source": "internationaler-naturpark-bourtanger-moo",
+   "target": "N-DE-NI-a855",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "landkreis-stade",
+   "target": "N-DE-NI-3cfd",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore",
+   "note": "edunsaaja"
+  },
+  {
    "source": "hochschule-hannover",
    "target": "D-DE-NI-c0f2",
    "kind": "osallistuu",
@@ -22195,6 +23160,15 @@
    "evidence": "lähde",
    "url": "https://eu-cap-network.ec.europa.eu/projects/industrial-raw-material-using-bog-sites-i-robi_en",
    "note": "partneri"
+  },
+  {
+   "source": "landkreis-emsland",
+   "target": "N-DE-NI-87e7",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten",
+   "note": "edunsaaja"
   },
   {
    "source": "naturschutzstiftung-des-landkreises-cuxh",
@@ -22257,6 +23231,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7262151",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "ostfalia-hochschule-fur-angewandte-wisse",
+   "target": "N-DE-NI-8050",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor",
    "note": "edunsaaja"
   },
   {
@@ -22347,6 +23330,24 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7263538",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "nlwkn-betriebsstelle-luneburg",
+   "target": "N-DE-NI-c83f",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "universitat-rostock",
+   "target": "N-DE-NI-a693",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede",
    "note": "edunsaaja"
   },
   {
@@ -22446,6 +23447,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7261892",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "landkreis-cuxhaven",
+   "target": "N-DE-NI-bfc3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser",
    "note": "edunsaaja"
   },
   {
@@ -22593,6 +23603,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "okologische-schutzstation-steinhuder-mee",
+   "target": "N-DE-NI-f6eb",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "landkreis-heidekreis",
+   "target": "N-DE-NI-0c04",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "ostfalia-hochschule-fur-angewandte-wisse",
+   "target": "N-DE-NI-4d66",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "technische-universitat-braunschweig",
+   "target": "N-DE-NI-4d66",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor",
+   "note": "partneri"
+  },
+  {
    "source": "europaisches-fachzentrum-moor-und-klima-",
    "target": "K-DE-NI-f3b0",
    "kind": "osallistuu",
@@ -22728,12 +23774,30 @@
    "note": "partneri"
   },
   {
+   "source": "tartu-ulikool",
+   "target": "G-EE-439f",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "note": "edunsaaja"
+  },
+  {
    "source": "tallinna-ulikool",
    "target": "V-EE-efdf",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kik.ee/et/projektid/eesti-allikasood-seisund-ja-kaitsevaartused",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "ou-eesti-turbauuringute-keskus",
+   "target": "G-EE-d519",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
    "note": "edunsaaja"
   },
   {
@@ -22833,6 +23897,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://www.etis.ee/Portal/Projects/Display/05be44bf-4fa3-4229-94c6-df1957c85c60",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "milrem",
+   "target": "G-EE-32a3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
    "note": "edunsaaja"
   },
   {
@@ -23142,6 +24215,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "ou-eesti-turbauuringute-keskus",
+   "target": "G-EE-abd0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
+   "note": "edunsaaja"
+  },
+  {
    "source": "tartu-ulikool",
    "target": "V-EE-c03a",
    "kind": "osallistuu",
@@ -23229,6 +24311,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://www.etis.ee/Portal/Projects/Display/69f3751b-c6fe-4bf8-b585-9b83bdfe1814",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "mikskaar-miksgrow",
+   "target": "G-EE-4308",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid",
    "note": "edunsaaja"
   },
   {
@@ -29235,6 +30326,114 @@
    "note": "partneri"
   },
   {
+   "source": "landkreis-stade-amt-fur-naturschutz",
+   "target": "K-DE-NI-dab1",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erarbeitung-von-prioritaeten-im-moor-und-klimaschutz-im-landkreis-stade",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "3-n-kompetenzzentrum",
+   "target": "I-EU-f393",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-markt-0",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "boske-substrat-und-torfwerk",
+   "target": "I-EU-f393",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-markt-0",
+   "note": "partneri"
+  },
+  {
+   "source": "3-n-kompetenzzentrum",
+   "target": "I-DE-NI-c078",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/peat-free-substraines-0",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "corntec",
+   "target": "I-DE-NI-c078",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/peat-free-substraines-0",
+   "note": "partneri"
+  },
+  {
+   "source": "jade-hochschule-oldenbrug",
+   "target": "I-EU-f185",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "terhalle-holding-gmbh-co-kg",
+   "target": "I-EU-f185",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0",
+   "note": "partneri"
+  },
+  {
+   "source": "3n-kompetenzzentrum",
+   "target": "I-EU-f185",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0",
+   "note": "partneri"
+  },
+  {
+   "source": "hochschule-emden-leer",
+   "target": "K-EU-0882",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/buffer-buffer-carbon-water-peatlands-landscapebased-solutions-climate-adaptation-0",
+   "note": "partneri"
+  },
+  {
+   "source": "stiftung-okowerk-emden",
+   "target": "K-EU-0882",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://keep.eu/projects/28492/",
+   "note": "partneri"
+  },
+  {
+   "source": "universitat-vechta",
+   "target": "K-EU-0882",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://keep.eu/projects/28492/",
+   "note": "partneri"
+  },
+  {
+   "source": "south-kerry-development-partnership-clg",
+   "target": "K-EU-0882",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://keep.eu/projects/28492/",
+   "note": "partneri"
+  },
+  {
    "source": "tartu-ulikool",
    "target": "A-EU-18f8",
    "kind": "osallistuu",
@@ -29448,33 +30647,6 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://keep.eu/projects/19148/",
-   "note": "partneri"
-  },
-  {
-   "source": "stiftung-okowerk-emden",
-   "target": "K-EU-0882",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://keep.eu/projects/28492/",
-   "note": "partneri"
-  },
-  {
-   "source": "universitat-vechta",
-   "target": "K-EU-0882",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://keep.eu/projects/28492/",
-   "note": "partneri"
-  },
-  {
-   "source": "south-kerry-development-partnership-clg",
-   "target": "K-EU-0882",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://keep.eu/projects/28492/",
    "note": "partneri"
   },
   {

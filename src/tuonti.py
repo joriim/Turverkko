@@ -31,7 +31,7 @@ EXCLUDE = {
 EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen ulkopuolella)"}
 
 # Lähteen numero → tunnisteen etuliite (K = Kohesio, E = EU CAP Network / EIP)
-SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
+SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S", "12": "G", "19": "N"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro), G = RTK (Viro), N = Projektatlas Niedersachsen  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
 
 # Rivit, jotka ovat jo aineistossa olevia hankkeita (nimi → olemassa oleva tunniste).
 # Rivin tiedot täydentävät olemassa olevaa hanketta eivätkä luo uutta.
@@ -56,6 +56,46 @@ MATCH_EXISTING = {
     "4:BUFFER+ – carbon and water in peatlands: landscape-based solutions for climate adaptation": "K-EU-0882",
     "4:Carbon Connects (CConnects)": "K-EU-48f5",
     "4:Smart Carbon Farming": "K-DE-NI-d14f",
+    # 10.12.2026: Projektatlas Niedersachsen (19) – samat EFRE-hankkeet kuin Kohesiossa (englanninkieliset nimet) ja keep.eussa
+    "19:Moorbeweidung Dümmerniederung, Steinfelder und Südlohner Moor": "K-DE-NI-9163",
+    "19:Renaturierung landeseigener Moore": "K-DE-NI-8755",
+    "19:Klimatools - Klimaschutz und Biodiversität der Diepholzer Moorniederung": "K-DE-NI-accd",
+    "19:Moorland® - KlimaSpende Niedersachsen": "K-DE-NI-a450",
+    "19:Sukzession der Libellenfauna einer Torfmooskultur": "K-DE-NI-cad6",
+    "19:WetWeb Organic Soils - Vernetzte Forschung für Moor und Klima": "K-DE-NI-f3b0",
+    "19:Klimaschutzorientierte Landwirtschaft im Gnarrenburger Moor": "K-DE-NI-7a94",
+    "19:Modellprojekt Gnarrenburger Moor - Unterflurbewässerung im Praxisversuch": "K-DE-NI-cc25",
+    "19:Gnarrenburger Moor – Gebietskonzept und Wassermanagement": "K-DE-NI-c05c",
+    "19:Monitoring des Torfmoosfeldes im Ahlenmoor": "K-DE-NI-34e3",
+    "19:Moor-Informationssystem für den Landkreis Emsland (EL-MIS)": "K-DE-NI-ee94",
+    "19:Moorgebiet Moorhausen, Versuch- und Demonstrationsflächen": "K-DE-NI-03c5",
+    "19:Optimierung der Vernässung des Naturschutzgebietes „Bockholter Dose“": "K-DE-NI-3eb1",
+    "19:Optimierung des Wassermanagements im Moorgebiet von Moorhausen (Varel)": "K-DE-NI-6c80",
+    "19:Moorvernässung Ahrensfelder Moor": "K-DE-NI-bf71",
+    "19:Regeneration einer Hochmoorfläche im Günnemoor": "K-DE-NI-d8d1",
+    "19:Vorstudie zum Klimaschutzprojekt Steinfelder Moor": "K-DE-NI-d3d6",
+    "19:Erarbeitung von Prioritäten im Moor- und Klimaschutz im Landkreis Stade": "K-DE-NI-dab1",
+    "19:Klimaschutz durch das Dahlenburger Moor": "K-DE-NI-e147",
+    "19:Wiedervernässung Sauerbach": "K-DE-NI-0e2b",
+    "19:Pilotstudie zu Torfmoosen im Großen Moor bei Gifhorn": "K-DE-NI-c1d3",
+    "19:Management von Hochmoorflächen": "K-DE-NI-9595",
+    "19:Flächenvernässung bei Westerbeck": "K-DE-NI-61e6",
+    "19:Monitoring von Moorwasserständen": "K-DE-NI-1c15",
+    "19:Optimierung des Wasserhaushalts in Hochmooren der Dieph. Moorniederung": "K-DE-NI-a456",
+    "19:Einrichtung einer „Kompetenzstelle Paludikultur“": "K-DE-NI-f68e",
+    "19:Wiedervernässung des Hangmoores am Forstort Wildenkiel": "K-DE-NI-3ac3",
+    "19:Wiedervernässung des Hangmoores Friedrichshäuser Bruch": "K-DE-NI-6f11",
+    "19:Produktketten aus Niedermoorbiomasse": "NI-02",
+    "19:Wiedervernässung des Hangmoores am Forstort Wurmberg/Böser Hund": "K-DE-NI-c57b",
+    "19:Umsetzung und Erprobung hydrologischer Optimierungsmaßnahmen in Hochmoor": "K-DE-NI-e715",
+    "19:Mäh4Moor - Nachhaltige Moorentwicklung durch Schafhaltung": "K-DE-NI-ca87",
+    "19:Optimierung des Wasserhaushaltes in ausgewählten Mooren der Südheide": "K-DE-NI-b8d9",
+    "19:Wiedervernässung „Totes Moor“": "K-DE-NI-e128",
+    "19:Netzwerk Moorpflege und Moorbewirtschaftung Elbe-Weser (Netzwerk Moor)": "K-DE-NI-1847",
+    "19:Paludi & Markt": "I-EU-f393",
+    "19:Peat free substraines": "I-DE-NI-c078",
+    "19:Paludi Bouw": "I-EU-f185",
+    "19:BUFFER+ – BUFFER carbon + water in peatlands: landscapebased solutions for climate adaptation": "K-EU-0882",
     "4:CANN – Collaborative Action for the Natural Network": "K-IE-0b63",
     "4:Co-operation Across Borders for Biodiversity": "K-IE-06fb",
     "4:Improving cross border cooperation in the field of peat fire prevention and response": "K-LV-37ba",
@@ -157,6 +197,8 @@ THEME_OVERRIDE = {
 # Maaperähankkeet, jotka eivät koske nimetysti turvemaata (rajaus = "maaperä", muut "turvemaa").
 # Ne kuuluvat rajaukseen maaperän päästöjen, hiilensidonnan ja MRV:n vuoksi. Hakusivulla ne voi suodattaa erikseen.
 MAAPERA = {
+    "EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal": "maaperän mikrobit, hiili ja kasvihuonekaasut maankäytön muutoksissa",
+    "Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas": "maaperä–kasvi–rehu-ketju",
     "Kaavoittajan karttatyökalu - Hiilikartta": "maankäytön muutosten vaikutus maaperän ja kasvillisuuden hiilivarastoon kaavoituksessa",
     "Kuntien mahdollisuudet käyttää maankäyttösektorin nettohiilinieluihin perustuvaa kompensointia": "maankäyttösektorin nielut ja kompensaatio",
     "Yhteisen tietopohjan kehittäminen maankäytön ja sen muutosten seurannalle": "maankäytön muutosten seuranta (LULUCF-raportointi)",

@@ -333,8 +333,8 @@
       <data key="d2">DE-NI</data>
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
-      <data key="d8">1822604</data>
-      <data key="d9" />
+      <data key="d8">3454853</data>
+      <data key="d18">816124</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -453,6 +453,24 @@
       <data key="d16" />
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-3a4e">
+      <data key="d0">hanke</data>
+      <data key="d1">Basisanalyse Treibhausgasemissionen auf Moorflächen (THG-Moor)</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Zukunftsregionen</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">174191</data>
+      <data key="d18">104515</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2027</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="I-DE-NI-1d0c">
       <data key="d0">hanke</data>
       <data key="d1">Blue Transition – How to make my region climate resilient</data>
@@ -469,6 +487,24 @@
       <data key="d5">https://keep.eu/projects/27572/</data>
       <data key="d15">True</data>
       <data key="d16">4-keep-eu-2026-11-24.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-7c4b">
+      <data key="d0">hanke</data>
+      <data key="d1">Carbon Farming</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Interreg</data>
+      <data key="d7" />
+      <data key="d8">3094837</data>
+      <data key="d18">1341546</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2018</data>
+      <data key="d14">2022</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="K-DE-NI-1746">
@@ -496,7 +532,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1853955</data>
-      <data key="d9" />
+      <data key="d18">908719</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -532,7 +568,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">58625</data>
-      <data key="d9" />
+      <data key="d18">35173</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -550,7 +586,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1848184</data>
-      <data key="d9" />
+      <data key="d18">735920</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -604,7 +640,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">266917</data>
-      <data key="d9" />
+      <data key="d18">126434</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -615,6 +651,60 @@
       <data key="d16">1-kohesio-2026-11-02.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-bdcf">
+      <data key="d0">hanke</data>
+      <data key="d1">Effiziente Moorbewirtschaftung für erneuerbare Ressourcen (EMBER)</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">691783</data>
+      <data key="d18">276713</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-f0b5">
+      <data key="d0">hanke</data>
+      <data key="d1">Erhaltung, Regeneration und Entwicklung des Moorgebietes von Moorhausen</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Regeneration von Mooren</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">182717</data>
+      <data key="d18">91358</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2016</data>
+      <data key="d14">2018</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-7c6e">
+      <data key="d0">hanke</data>
+      <data key="d1">Erstellung eines Konzeptes zur Optimierung eines Landschaftswasserhaushaltes im Nahbereich zu renaturierender Moore</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">ELER – LEADER</data>
+      <data key="d7">2014–20</data>
+      <data key="d20" />
+      <data key="d18">95706</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2020</data>
+      <data key="d14">2025</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-f68e">
       <data key="d0">hanke</data>
       <data key="d1">Establishment of a “Paludiculture Competence Centre”</data>
@@ -622,7 +712,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">516520</data>
-      <data key="d9" />
+      <data key="d18">192244</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -658,7 +748,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">976679</data>
-      <data key="d9" />
+      <data key="d18">460188</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -667,6 +757,42 @@
       <data key="d5">https://kohesio.ec.europa.eu/en/projects/Q7261822</data>
       <data key="d15">True</data>
       <data key="d16">1-kohesio-2026-11-02.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-a855">
+      <data key="d0">hanke</data>
+      <data key="d1">Grenzenlos Moor – Grenzenlose Entwicklung des Natur-, Wirtschafts- und Erlebnisraums Internationaler Naturpark Bourtanger Moor – Veenland</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Interreg</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">6599161</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2015</data>
+      <data key="d24" />
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-3cfd">
+      <data key="d0">hanke</data>
+      <data key="d1">Hochmoore</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">ELER – Vorhaben für den Erhalt und Entwicklung von Arten und Lebensräumen ländlicher Landschaften (EELA-V)</data>
+      <data key="d7">2014–20</data>
+      <data key="d20" />
+      <data key="d18">370842</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2017</data>
+      <data key="d14">2020</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="D-DE-NI-c0f2">
@@ -694,7 +820,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1081485</data>
-      <data key="d9" />
+      <data key="d18">440700</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -721,6 +847,24 @@
       <data key="d5">https://eu-cap-network.ec.europa.eu/projects/industrial-raw-material-using-bog-sites-i-robi_en</data>
       <data key="d15">False</data>
       <data key="d16">2-eu-cap-network-2026-11-02.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-87e7">
+      <data key="d0">hanke</data>
+      <data key="d1">Kartierung einer Flora und Fauna in den moortypischen Naturschutzgebieten</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">ELER – LEADER</data>
+      <data key="d7">2014–20</data>
+      <data key="d20" />
+      <data key="d18">195284</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2018</data>
+      <data key="d14">2022</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="K-DE-NI-cf1c">
@@ -757,6 +901,24 @@
       <data key="d5">https://kohesio.ec.europa.eu/en/projects/Q7262152</data>
       <data key="d15">True</data>
       <data key="d16">1-kohesio-2026-11-02.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-db2d">
+      <data key="d0">hanke</data>
+      <data key="d1">Landwirtschaftliche Moorschutzberatung Elbe-Weser</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Zukunftsregionen</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">300187</data>
+      <data key="d18">180112</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2025</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/landwirtschaftliche-moorschutzberatung-elbe-weser</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="K-DE-NI-d90f">
@@ -856,7 +1018,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">614286</data>
-      <data key="d9" />
+      <data key="d18">228480</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -874,7 +1036,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">609085</data>
-      <data key="d9" />
+      <data key="d18">239789</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -885,6 +1047,24 @@
       <data key="d16">1-kohesio-2026-11-02.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-8050">
+      <data key="d0">hanke</data>
+      <data key="d1">Monitoring in Moorflächen – MoniMoor</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">622489</data>
+      <data key="d18">373493</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-1c15">
       <data key="d0">hanke</data>
       <data key="d1">Monitoring of moor water levels</data>
@@ -892,7 +1072,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">752500</data>
-      <data key="d9" />
+      <data key="d18">389370</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -910,7 +1090,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">58179</data>
-      <data key="d9" />
+      <data key="d18">28596</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -928,7 +1108,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1356034</data>
-      <data key="d9" />
+      <data key="d18">665058</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -946,7 +1126,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">27486</data>
-      <data key="d9" />
+      <data key="d18">13743</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -964,7 +1144,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">167527</data>
-      <data key="d9" />
+      <data key="d18">83764</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -982,7 +1162,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">43790</data>
-      <data key="d9" />
+      <data key="d18">17516</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1000,7 +1180,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">706289</data>
-      <data key="d9" />
+      <data key="d18">344527</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1018,7 +1198,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1076125</data>
-      <data key="d9" />
+      <data key="d18">538063</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1065,6 +1245,42 @@
       <data key="d16">1-kohesio-2026-11-02.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-c83f">
+      <data key="d0">hanke</data>
+      <data key="d1">Optimierung des Wasserhaushalts in Hochmooren im Bezirk Lüneburg</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Regeneration von Mooren</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">4067975</data>
+      <data key="d18">2033988</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2017</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-a693">
+      <data key="d0">hanke</data>
+      <data key="d1">Optimierung von Hochmoorsanierung Rastede</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Regeneration von Mooren</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">666665</data>
+      <data key="d18">180588</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2016</data>
+      <data key="d14">2021</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-3eb1">
       <data key="d0">hanke</data>
       <data key="d1">Optimisation of the wetting of the nature reserve “Bockholter Dose”</data>
@@ -1072,7 +1288,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">812463</data>
-      <data key="d9" />
+      <data key="d18">346423</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1090,7 +1306,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">462010</data>
-      <data key="d9" />
+      <data key="d18">231005</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1108,7 +1324,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">3726486</data>
-      <data key="d9" />
+      <data key="d18">1304339</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1126,7 +1342,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">130122</data>
-      <data key="d9" />
+      <data key="d18">30709</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1143,13 +1359,13 @@
       <data key="d2">DE-NI</data>
       <data key="d3">Interreg</data>
       <data key="d7">2021–27</data>
-      <data key="d20" />
+      <data key="d8">1516175</data>
       <data key="d9" />
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
-      <data key="d23" />
-      <data key="d24" />
+      <data key="d13">2024</data>
+      <data key="d14">2027</data>
       <data key="d5">https://keep.eu/projects/34965/</data>
       <data key="d15">True</data>
       <data key="d16">4-keep-eu-2026-11-24.csv</data>
@@ -1162,7 +1378,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">395468</data>
-      <data key="d9" />
+      <data key="d18">197734</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1216,7 +1432,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">12886</data>
-      <data key="d9" />
+      <data key="d18">6443</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1234,7 +1450,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">83297</data>
-      <data key="d9" />
+      <data key="d18">41648</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1245,6 +1461,24 @@
       <data key="d16">1-kohesio-2026-11-02.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-bfc3">
+      <data key="d0">hanke</data>
+      <data key="d1">Regionalmanagement für die Zukunftsregion „Moorregion Elbe-Weser“</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Zukunftsregionen</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">1800000</data>
+      <data key="d18">1080000</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2023</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-8755">
       <data key="d0">hanke</data>
       <data key="d1">Restoration of land-owned moors</data>
@@ -1252,7 +1486,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">845000</data>
-      <data key="d9" />
+      <data key="d18">339549</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1288,7 +1522,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">103403</data>
-      <data key="d9" />
+      <data key="d18">51702</data>
       <data key="d10">2</data>
       <data key="d19">150.0</data>
       <data key="d12" />
@@ -1324,7 +1558,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">589940</data>
-      <data key="d9" />
+      <data key="d18">236351</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1342,7 +1576,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1263983</data>
-      <data key="d9" />
+      <data key="d18">559793</data>
       <data key="d10">2</data>
       <data key="d19">72.0</data>
       <data key="d12" />
@@ -1360,7 +1594,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1166300</data>
-      <data key="d9" />
+      <data key="d18">441477</data>
       <data key="d10">2</data>
       <data key="d19">30.0</data>
       <data key="d12" />
@@ -1378,7 +1612,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">1485714</data>
-      <data key="d9" />
+      <data key="d18">635425</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1414,7 +1648,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">31770</data>
-      <data key="d9" />
+      <data key="d18">15885</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1443,6 +1677,60 @@
       <data key="d16">3-life-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="N-DE-NI-f6eb">
+      <data key="d0">hanke</data>
+      <data key="d1">Torfmoosansiedlung zur Schaffung von Pflanzenpools</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">ELER – LEADER</data>
+      <data key="d7">2014–20</data>
+      <data key="d20" />
+      <data key="d18">111836</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2019</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-0c04">
+      <data key="d0">hanke</data>
+      <data key="d1">Vernässung von Mooren im Heidekreis</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Regeneration von Mooren</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">601918</data>
+      <data key="d18">300959</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2017</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="N-DE-NI-4d66">
+      <data key="d0">hanke</data>
+      <data key="d1">Wasser für die Moorvernässung von Hochmooren im Klimawandel (NassMoor)</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">EFRE – Innovation durch Hochschulen und Forschungseinrichtungen (Infrastruktur, Verbünde, Forschung, Klimaschutz in Mooren)</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">868921</data>
+      <data key="d18">521353</data>
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor</data>
+      <data key="d15">True</data>
+      <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-f3b0">
       <data key="d0">hanke</data>
       <data key="d1">WetWeb Organic Soils – Networked Research for Moor and Climate</data>
@@ -1450,7 +1738,7 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">472512</data>
-      <data key="d9" />
+      <data key="d18">236256</data>
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
@@ -1468,8 +1756,8 @@
       <data key="d3">EAKR</data>
       <data key="d7">2014–20</data>
       <data key="d8">130895</data>
-      <data key="d9" />
-      <data key="d10">2</data>
+      <data key="d18">65448</data>
+      <data key="d10">3</data>
       <data key="d19">3.0</data>
       <data key="d12" />
       <data key="d13">2020</data>
@@ -1623,6 +1911,24 @@
       <data key="d16">3-life-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="G-EE-439f">
+      <data key="d0">hanke</data>
+      <data key="d1">EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal</data>
+      <data key="d2">EE</data>
+      <data key="d3">Norja/ETA – Baltic Research Programme</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">907863</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2020</data>
+      <data key="d14">2024</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
+    </node>
     <node id="V-EE-efdf">
       <data key="d0">hanke</data>
       <data key="d1">Eesti allikasood - seisund ja kaitseväärtused</data>
@@ -1639,6 +1945,24 @@
       <data key="d5">https://kik.ee/et/projektid/eesti-allikasood-seisund-ja-kaitsevaartused</data>
       <data key="d15">True</data>
       <data key="d16">11-kik-2026-11-03.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="G-EE-d519">
+      <data key="d0">hanke</data>
+      <data key="d1">Eesti erinevate turvaste ja anorgaaniliste kõvastite (puidu- ja põlevkivituhk, kustutatud ja kustutamata lubi) reaktsioonide ja moodustuvate komposiitide struktuuri prognoosimine</data>
+      <data key="d2">EE</data>
+      <data key="d3">ERDF – Innovatsiooniosakute toetusmeede</data>
+      <data key="d7">2007–13</data>
+      <data key="d8">5000</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2014</data>
+      <data key="d14">2015</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="S-EE-af7b">
@@ -1839,6 +2163,24 @@
       <data key="d16">33-etis-2026-12-08-seulottu.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="G-EE-32a3">
+      <data key="d0">hanke</data>
+      <data key="d1">Green ICT turbatootmise kontseptsioon</data>
+      <data key="d2">EE</data>
+      <data key="d3">Norja/ETA – Green ICT Programme</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">26200</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2019</data>
+      <data key="d14">2019</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="V-EE-b287">
       <data key="d0">hanke</data>
       <data key="d1">Hall-lepikud Eesti metsade süsinikubilansis</data>
@@ -1873,6 +2215,24 @@
       <data key="d5">https://kik.ee/et/projektid/hara-soo-loodusliku-veereziimi-taastamine-lahemaa-rahvuspargis</data>
       <data key="d15">True</data>
       <data key="d16">11-kik-2026-11-03.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="G-EE-412f">
+      <data key="d0">hanke</data>
+      <data key="d1">Hästilagunenud turba väärindamine</data>
+      <data key="d2">EE</data>
+      <data key="d3">ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">9000</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2025</data>
+      <data key="d14">2026</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="V-EE-13e8">
@@ -2415,6 +2775,24 @@
       <data key="d16">33-etis-2026-12-08-seulottu.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="G-EE-d33f">
+      <data key="d0">hanke</data>
+      <data key="d1">Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas</data>
+      <data key="d2">EE</data>
+      <data key="d3">ERDF – Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">158962</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2029</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
+    </node>
     <node id="V-EE-4177">
       <data key="d0">hanke</data>
       <data key="d1">Liikide ja elupaikade soodsa seisundi ning maastike mitmekesisuse tagamine</data>
@@ -2431,6 +2809,24 @@
       <data key="d5">https://kik.ee/et/projektid/liikide-ja-elupaikade-soodsa-seisundi-ning-maastike-mitmekesisuse-tagamine</data>
       <data key="d15">True</data>
       <data key="d16">11-kik-2026-11-03.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="G-EE-abd0">
+      <data key="d0">hanke</data>
+      <data key="d1">Limeron</data>
+      <data key="d2">EE</data>
+      <data key="d3">ERDF – Ettevõtja arenguplaani toetusmeede ettevõtete arendus- ja eksporditegevustele kaasaaitamiseks ning juhtimisvõimekuse tõstmiseks</data>
+      <data key="d7">2014–20</data>
+      <data key="d8">28192</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2016</data>
+      <data key="d14">2016</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="V-EE-c03a">
@@ -2630,6 +3026,24 @@
       <data key="d15">True</data>
       <data key="d16">33-etis-2026-12-08-seulottu.csv</data>
       <data key="d17">maaperä</data>
+    </node>
+    <node id="G-EE-4308">
+      <data key="d0">hanke</data>
+      <data key="d1">Mikskaar Rohetoode</data>
+      <data key="d2">EE</data>
+      <data key="d3">RRF – Rohepöörde kiirendamine</data>
+      <data key="d7">2020–26</data>
+      <data key="d8">643666</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2024</data>
+      <data key="d14">2025</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
     </node>
     <node id="I-EE-14ca">
       <data key="d0">hanke</data>
@@ -3313,6 +3727,24 @@
       <data key="d5">https://kik.ee/et/projektid/soomaa-rahvuspargis-kuresoo-raba-kaguosas-asuva-rikutud-raba-taastamine</data>
       <data key="d15">True</data>
       <data key="d16">11-kik-2026-11-03.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="G-EE-5263">
+      <data key="d0">hanke</data>
+      <data key="d1">Soomaa biostimulant</data>
+      <data key="d2">EE</data>
+      <data key="d3">ERDF – (EK nr 1.1) Teadus- ja innovatsioonivõime, kõrgetasemelised tehnoloogiad</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">41125</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2027</data>
+      <data key="d5">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d15">True</data>
+      <data key="d16">12-rtk-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="S-EE-66aa">
@@ -4077,13 +4509,13 @@
       <data key="d2">EU</data>
       <data key="d3">Interreg</data>
       <data key="d7">2021–27</data>
-      <data key="d20" />
+      <data key="d8">2291916</data>
       <data key="d9" />
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
-      <data key="d23" />
-      <data key="d24" />
+      <data key="d13">2024</data>
+      <data key="d14">2027</data>
       <data key="d5">https://keep.eu/projects/34966/</data>
       <data key="d15">True</data>
       <data key="d16">4-keep-eu-2026-11-24.csv</data>
@@ -4095,13 +4527,13 @@
       <data key="d2">EU</data>
       <data key="d3">Interreg</data>
       <data key="d7">2021–27</data>
-      <data key="d20" />
+      <data key="d8">1064086</data>
       <data key="d9" />
       <data key="d10">1</data>
       <data key="d11" />
       <data key="d12" />
-      <data key="d23" />
-      <data key="d24" />
+      <data key="d13">2023</data>
+      <data key="d14">2026</data>
       <data key="d5">https://keep.eu/projects/34962/</data>
       <data key="d15">True</data>
       <data key="d16">4-keep-eu-2026-11-24.csv</data>
@@ -9612,6 +10044,13 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="landkreis-rotenburg">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Landkreis Rotenburg</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="leibniz-institut-fur-angewandte-geophysi">
       <data key="d0">organisaatio</data>
       <data key="d1">Leibniz-Institut für Angewandte Geophysik</data>
@@ -9647,6 +10086,20 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="johann-heinrich-von-thunen-institut">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Johann Heinrich von Thünen-Institut</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">tutkimuslaitos</data>
+      <data key="d28" />
+    </node>
+    <node id="3n-kompetenzzentrum-niedersachsen-netzwe">
+      <data key="d0">organisaatio</data>
+      <data key="d1">3N Kompetenzzentrum – Niedersachsen Netzwerk NachwachsendeRohstoffe und Bioökonomie</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">tutkimuslaitos</data>
+      <data key="d28" />
+    </node>
     <node id="landkreis-stade">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Stade</data>
@@ -9671,6 +10124,34 @@
     <node id="landkreis-luneburg">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Lüneburg</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="georg-august-universitat-gottingen">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Georg-August-Universität Göttingen</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="technische-universitat-clausthal">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Technische Universität Clausthal</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="landkreis-friesland">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Landkreis Friesland</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="int-naturpark-bourtanger-moor-veenland">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Int. Naturpark Bourtanger Moor-Veenland</data>
       <data key="d2">DE-NI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -9703,6 +10184,13 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="internationaler-naturpark-bourtanger-moo">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Internationaler Naturpark Bourtanger Moor-Bargerveen</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="hochschule-hannover">
       <data key="d0">organisaatio</data>
       <data key="d1">Hochschule Hannover IfBB - Institut für Biokunststoffe und Bioverbundwerkstoffe</data>
@@ -9720,6 +10208,13 @@
     <node id="wester-gbr">
       <data key="d0">organisaatio</data>
       <data key="d1">Wester GbR</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="landkreis-emsland">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Landkreis Emsland</data>
       <data key="d2">DE-NI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -9752,6 +10247,13 @@
       <data key="d27">yritys</data>
       <data key="d28" />
     </node>
+    <node id="ostfalia-hochschule-fur-angewandte-wisse">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Ostfalia Hochschule für angewandte Wissenschaften - Hochschule Braunschweig/Wolfenbüttel</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">amk</data>
+      <data key="d28" />
+    </node>
     <node id="landkreis-cuxhaven">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Cuxhaven</data>
@@ -9759,23 +10261,9 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
-    <node id="landkreis-emsland">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Landkreis Emsland</data>
-      <data key="d2">DE-NI</data>
-      <data key="d27">viranomainen</data>
-      <data key="d28" />
-    </node>
     <node id="landkreis-osterholz">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Osterholz</data>
-      <data key="d2">DE-NI</data>
-      <data key="d27">viranomainen</data>
-      <data key="d28" />
-    </node>
-    <node id="landkreis-friesland">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Landkreis Friesland</data>
       <data key="d2">DE-NI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -9794,11 +10282,11 @@
       <data key="d27">jarjesto</data>
       <data key="d28" />
     </node>
-    <node id="3n-kompetenzzentrum-niedersachsen-netzwe">
+    <node id="nlwkn-betriebsstelle-luneburg">
       <data key="d0">organisaatio</data>
-      <data key="d1">3N-Kompetenzzentrum Niedersachsen Netzwerk Nachwachsende Rohstoffe und Bioökonomie</data>
+      <data key="d1">NLWKN Betriebsstelle Lüneburg</data>
       <data key="d2">DE-NI</data>
-      <data key="d27">tutkimuslaitos</data>
+      <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
     <node id="hochschule-osnabruck">
@@ -9913,6 +10401,27 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="okologische-schutzstation-steinhuder-mee">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Ökologische Schutzstation Steinhuder Meer</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="landkreis-heidekreis">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Landkreis Heidekreis</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="technische-universitat-braunschweig">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Technische Universität Braunschweig</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
     <node id="europaisches-fachzentrum-moor-und-klima-">
       <data key="d0">organisaatio</data>
       <data key="d1">Europäisches Fachzentrum Moor und Klima Wagenfeld</data>
@@ -9997,6 +10506,13 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="ou-eesti-turbauuringute-keskus">
+      <data key="d0">organisaatio</data>
+      <data key="d1">OÜ Eesti Turbauuringute Keskus</data>
+      <data key="d2">EE</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="pollumajandusuuringute-keskus">
       <data key="d0">organisaatio</data>
       <data key="d1">Põllumajandusuuringute Keskus</data>
@@ -10007,6 +10523,13 @@
     <node id="eesti-maaulikool">
       <data key="d0">organisaatio</data>
       <data key="d1">Eesti Maaülikool</data>
+      <data key="d2">EE</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="milrem">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Milrem</data>
       <data key="d2">EE</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -10049,6 +10572,13 @@
     <node id="regionaal-ja-pollumajandusministeerium">
       <data key="d0">organisaatio</data>
       <data key="d1">Regionaal- ja Põllumajandusministeerium</data>
+      <data key="d2">EE</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="mikskaar-miksgrow">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Mikskaar Miksgrow</data>
       <data key="d2">EE</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -12111,6 +12641,83 @@
       <data key="d27">tutkimuslaitos</data>
       <data key="d28" />
     </node>
+    <node id="landkreis-stade-amt-fur-naturschutz">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Landkreis Stade Amt für Naturschutz</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="3-n-kompetenzzentrum">
+      <data key="d0">organisaatio</data>
+      <data key="d1">3 N Kompetenzzentrum</data>
+      <data key="d2">EU</data>
+      <data key="d27">tutkimuslaitos</data>
+      <data key="d28" />
+    </node>
+    <node id="boske-substrat-und-torfwerk">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Böske Substrat- und Torfwerk</data>
+      <data key="d2">EU</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="corntec">
+      <data key="d0">organisaatio</data>
+      <data key="d1">CornTec</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="jade-hochschule-oldenbrug">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Jade Hochschule Oldenbrug</data>
+      <data key="d2">EU</data>
+      <data key="d27">amk</data>
+      <data key="d28" />
+    </node>
+    <node id="terhalle-holding-gmbh-co-kg">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Terhalle Holding GmbH &amp; Co. KG</data>
+      <data key="d2">EU</data>
+      <data key="d27">yritys</data>
+      <data key="d28" />
+    </node>
+    <node id="3n-kompetenzzentrum">
+      <data key="d0">organisaatio</data>
+      <data key="d1">3N-Kompetenzzentrum</data>
+      <data key="d2">EU</data>
+      <data key="d27">tutkimuslaitos</data>
+      <data key="d28" />
+    </node>
+    <node id="hochschule-emden-leer">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Hochschule Emden/Leer</data>
+      <data key="d2">EU</data>
+      <data key="d27">amk</data>
+      <data key="d28" />
+    </node>
+    <node id="stiftung-okowerk-emden">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Stiftung Ökowerk Emden</data>
+      <data key="d2">EU</data>
+      <data key="d27">jarjesto</data>
+      <data key="d28" />
+    </node>
+    <node id="universitat-vechta">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Universität Vechta</data>
+      <data key="d2">EU</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="south-kerry-development-partnership-clg">
+      <data key="d0">organisaatio</data>
+      <data key="d1">South Kerry Development Partnership CLG</data>
+      <data key="d2">EU</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="uppsala-universitet">
       <data key="d0">organisaatio</data>
       <data key="d1">Uppsala Universitet</data>
@@ -12191,27 +12798,6 @@
     <node id="landkreis-diepholz">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Diepholz</data>
-      <data key="d2">EU</data>
-      <data key="d27">viranomainen</data>
-      <data key="d28" />
-    </node>
-    <node id="stiftung-okowerk-emden">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Stiftung Ökowerk Emden</data>
-      <data key="d2">EU</data>
-      <data key="d27">jarjesto</data>
-      <data key="d28" />
-    </node>
-    <node id="universitat-vechta">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Universität Vechta</data>
-      <data key="d2">EU</data>
-      <data key="d27">yliopisto</data>
-      <data key="d28" />
-    </node>
-    <node id="south-kerry-development-partnership-clg">
-      <data key="d0">organisaatio</data>
-      <data key="d1">South Kerry Development Partnership CLG</data>
       <data key="d2">EU</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -12832,7 +13418,28 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="N-DE-NI-3a4e" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="I-DE-NI-1d0c" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-7c4b" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-7c4b" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -12930,6 +13537,34 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="N-DE-NI-bdcf" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-f0b5" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-7c6e" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-7c6e" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="K-DE-NI-f68e" target="T3" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -12959,6 +13594,20 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-c05c" target="T8" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-a855" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-3cfd" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13007,6 +13656,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="N-DE-NI-87e7" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="K-DE-NI-cf1c" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -13015,6 +13671,13 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-af02" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-db2d" target="T2" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13085,6 +13748,27 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-cc25" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-8050" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-8050" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-8050" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13190,6 +13874,20 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-0499" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-c83f" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-a693" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13302,6 +14000,13 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-d8d1" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-bfc3" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13427,6 +14132,27 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="N-DE-NI-f6eb" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-0c04" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="N-DE-NI-4d66" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="K-DE-NI-f3b0" target="T7" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -13546,7 +14272,21 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="G-EE-439f" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="V-EE-efdf" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="G-EE-d519" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13651,6 +14391,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="G-EE-32a3" target="T1" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="V-EE-b287" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -13666,6 +14413,13 @@
       <data key="d38" />
     </edge>
     <edge source="V-EE-3a13" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="G-EE-412f" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -13945,7 +14699,21 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="G-EE-d33f" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="V-EE-4177" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="G-EE-abd0" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -14044,6 +14812,13 @@
       <data key="d38" />
     </edge>
     <edge source="S-EE-fe01" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="G-EE-4308" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -14373,6 +15148,13 @@
       <data key="d38" />
     </edge>
     <edge source="V-EE-0a98" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="G-EE-5263" target="T2" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -21589,6 +22371,13 @@
       <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="landkreis-rotenburg" target="N-DE-NI-3a4e" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/basisanalyse-treibhausgasemissionen-auf-moorflaechen-thg-moor</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="leibniz-institut-fur-angewandte-geophysi" target="I-DE-NI-1d0c" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21631,6 +22420,48 @@
       <data key="d37">https://keep.eu/projects/27572/</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="johann-heinrich-von-thunen-institut" target="N-DE-NI-7c4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="N-DE-NI-7c4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-DE-NI-c078" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/34965/</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="K-DE-NI-d14f" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7735330</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-EU-f185" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/34966/</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-EU-f393" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/34962/</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="landkreis-stade" target="K-DE-NI-1746" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21643,6 +22474,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261897</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-stade" target="N-DE-NI-3cfd" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/hochmoore</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="bund-fur-umwelt-und-naturschutz" target="K-DE-NI-accd" id="0">
@@ -21708,6 +22546,48 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261887</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="georg-august-universitat-gottingen" target="N-DE-NI-bdcf" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="technische-universitat-clausthal" target="N-DE-NI-bdcf" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="landkreis-friesland" target="N-DE-NI-f0b5" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erhaltung-regeneration-und-entwicklung-des-moorgebietes-von-moorhausen</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-friesland" target="K-DE-NI-03c5" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261858</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-friesland" target="K-DE-NI-6c80" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261857</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="int-naturpark-bourtanger-moor-veenland" target="N-DE-NI-7c6e" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erstellung-eines-konzeptes-zur-optimierung-eines-landschaftswasserhaushaltes-im</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="offis" target="E-DE-NI-3e4b" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21735,6 +22615,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eu-cap-network.ec.europa.eu/projects/floragpt-artificial-intelligence-and-sensor-controlled-irrigation-user-friendly-interface_en</data>
       <data key="d38">partneri</data>
+    </edge>
+    <edge source="internationaler-naturpark-bourtanger-moo" target="N-DE-NI-a855" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/grenzenlos-moor-grenzenlose-entwicklung-des-natur-wirtschafts-und-erlebnisraums-2</data>
+      <data key="d38">edunsaaja</data>
     </edge>
     <edge source="hochschule-hannover" target="D-DE-NI-c0f2" id="0">
       <data key="d34">osallistuu</data>
@@ -21764,11 +22651,39 @@
       <data key="d37">https://eu-cap-network.ec.europa.eu/projects/industrial-raw-material-using-bog-sites-i-robi_en</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="landkreis-emsland" target="N-DE-NI-87e7" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/kartierung-einer-flora-und-fauna-den-moortypischen-naturschutzgebieten</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-emsland" target="K-DE-NI-ee94" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261856</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-emsland" target="K-DE-NI-3eb1" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261855</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="universitat-rostock" target="K-DE-NI-44a1" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7263543</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="universitat-rostock" target="N-DE-NI-a693" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-von-hochmoorsanierung-rastede</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="universitat-greifswald" target="K-DE-NI-77b2" id="0">
@@ -21813,6 +22728,20 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7262561</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="ostfalia-hochschule-fur-angewandte-wisse" target="N-DE-NI-8050" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/monitoring-moorflaechen-monimoor</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="ostfalia-hochschule-fur-angewandte-wisse" target="N-DE-NI-4d66" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="landkreis-cuxhaven" target="K-DE-NI-34e3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21827,18 +22756,11 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7716339</data>
       <data key="d38">edunsaaja</data>
     </edge>
-    <edge source="landkreis-emsland" target="K-DE-NI-ee94" id="0">
+    <edge source="landkreis-cuxhaven" target="N-DE-NI-bfc3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
-      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261856</data>
-      <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="landkreis-emsland" target="K-DE-NI-3eb1" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261855</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/regionalmanagement-fuer-die-zukunftsregion-moorregion-elbe-weser</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="landkreis-osterholz" target="K-DE-NI-bf71" id="0">
@@ -21855,20 +22777,6 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261892</data>
       <data key="d38">edunsaaja</data>
     </edge>
-    <edge source="landkreis-friesland" target="K-DE-NI-03c5" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261858</data>
-      <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="landkreis-friesland" target="K-DE-NI-6c80" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7261857</data>
-      <data key="d38">edunsaaja</data>
-    </edge>
     <edge source="archehof-rolfes" target="K-DE-NI-9163" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21883,33 +22791,12 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7262159</data>
       <data key="d38">edunsaaja</data>
     </edge>
-    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-DE-NI-c078" id="0">
+    <edge source="nlwkn-betriebsstelle-luneburg" target="N-DE-NI-c83f" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/34965/</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/optimierung-des-wasserhaushalts-hochmooren-im-bezirk-lueneburg</data>
       <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="K-DE-NI-d14f" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7735330</data>
-      <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-EU-f185" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/34966/</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="I-EU-f393" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/34962/</data>
-      <data key="d38">partneri</data>
     </edge>
     <edge source="hochschule-osnabruck" target="I-DE-NI-c078" id="0">
       <data key="d34">osallistuu</data>
@@ -22064,6 +22951,27 @@
       <data key="d36">lähde</data>
       <data key="d37">https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE15%20IPE/DE/000007</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="okologische-schutzstation-steinhuder-mee" target="N-DE-NI-f6eb" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/torfmoosansiedlung-zur-schaffung-von-pflanzenpools</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="landkreis-heidekreis" target="N-DE-NI-0c04" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="technische-universitat-braunschweig" target="N-DE-NI-4d66" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/wasser-fuer-die-moorvernaessung-von-hochmooren-im-klimawandel-nassmoor</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="europaisches-fachzentrum-moor-und-klima-" target="K-DE-NI-f3b0" id="0">
       <data key="d34">osallistuu</data>
@@ -22288,6 +23196,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE14%20NAT/EE/000126</data>
       <data key="d38">partneri</data>
+    </edge>
+    <edge source="tartu-ulikool" target="G-EE-439f" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d38">edunsaaja</data>
     </edge>
     <edge source="tartu-ulikool" target="S-EE-af7b" id="0">
       <data key="d34">osallistuu</data>
@@ -22625,6 +23540,20 @@
       <data key="d37">https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE14%20NAT/EE/000126</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="ou-eesti-turbauuringute-keskus" target="G-EE-d519" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="ou-eesti-turbauuringute-keskus" target="G-EE-abd0" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="pollumajandusuuringute-keskus" target="V-EE-4e98" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -22884,6 +23813,13 @@
       <data key="d37">https://cordis.europa.eu/project/id/101112942</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="milrem" target="G-EE-32a3" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="keila-linnavalitsus" target="V-EE-13e8" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -22952,6 +23888,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://kik.ee/et/projektid/marjakasvatuse-potentsiaal-ammendatud-turbaaladel-ja-turvasmuldadel-erinevate-kultuuride</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="mikskaar-miksgrow" target="G-EE-4308" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-projektidest/toetatud-projektid</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="latvian-fund-for-nature" target="I-EE-14ca" id="0">
@@ -25572,6 +26515,90 @@
       <data key="d37">https://www.esfondi.lv/istenotie-projekti/istenotie-projekti-2021-2027/6-1-1-2-1-25-a-001</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="landkreis-stade-amt-fur-naturschutz" target="K-DE-NI-dab1" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/erarbeitung-von-prioritaeten-im-moor-und-klimaschutz-im-landkreis-stade</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="3-n-kompetenzzentrum" target="I-EU-f393" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-markt-0</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="3-n-kompetenzzentrum" target="I-DE-NI-c078" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/peat-free-substraines-0</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="boske-substrat-und-torfwerk" target="I-EU-f393" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-markt-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="corntec" target="I-DE-NI-c078" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/peat-free-substraines-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="jade-hochschule-oldenbrug" target="I-EU-f185" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="terhalle-holding-gmbh-co-kg" target="I-EU-f185" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="3n-kompetenzzentrum" target="I-EU-f185" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/paludi-bouw-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="hochschule-emden-leer" target="K-EU-0882" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/buffer-buffer-carbon-water-peatlands-landscapebased-solutions-climate-adaptation-0</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="stiftung-okowerk-emden" target="K-EU-0882" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/28492/</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="universitat-vechta" target="K-EU-0882" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/28492/</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="south-kerry-development-partnership-clg" target="K-EU-0882" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://keep.eu/projects/28492/</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="uppsala-universitet" target="A-EU-18f8" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -25654,27 +26681,6 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://keep.eu/projects/19148/</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="stiftung-okowerk-emden" target="K-EU-0882" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/28492/</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="universitat-vechta" target="K-EU-0882" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/28492/</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="south-kerry-development-partnership-clg" target="K-EU-0882" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://keep.eu/projects/28492/</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="van-hall-larenstein" target="K-EU-48f5" id="0">
