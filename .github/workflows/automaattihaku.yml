@@ -114,6 +114,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 30
         run: python scripts/haku/projektatlas.py
+      - name: Förderkatalog – Saksan liittovaltion hankkeet (lähde 21)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 20
+        run: python scripts/haku/foerderkatalog.py
       - name: ESfondi – Latvian EU-rahastot (lähde 14)
         if: ${{ !inputs.kokeilu }}
         continue-on-error: true

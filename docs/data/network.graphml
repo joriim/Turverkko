@@ -669,6 +669,78 @@
       <data key="d16">19-projektatlas-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="B-DE-NI-cd4b">
+      <data key="d0">hanke</data>
+      <data key="d1">Ein Bewertungstool für Kategorien der Schutzwürdigkeit und für ein fernerkundungsbasiertes Monitoring landwirtschaftlich genutzter Moore</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">1185890</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2018</data>
+      <data key="d14">2022</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=281B301416</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="B-DE-NI-b409">
+      <data key="d0">hanke</data>
+      <data key="d1">Einsatz torfreduzierter Substrate im Zierpflanzenbau – Modellregion Nord</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">349085</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2019</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2818MD001</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="B-DE-NI-b7e0">
+      <data key="d0">hanke</data>
+      <data key="d1">Entwicklung torffreier Kultursubstrate mit ausgeglichener Nährstoffversorgung und reguliertem Wasserhaushalt auf der Basis biogener Reststoffe und regionaler, natürlicher Tone</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">469579</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2020</data>
+      <data key="d14">2024</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2818602B18</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="B-DE-NI-0c62">
+      <data key="d0">hanke</data>
+      <data key="d1">Entwicklung von Torfersatzstoffen auf Basis von Nachwachsenden Rohstoffen</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">23694</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2015</data>
+      <data key="d14">2017</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22016314</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="N-DE-NI-f0b5">
       <data key="d0">hanke</data>
       <data key="d1">Erhaltung, Regeneration und Entwicklung des Moorgebietes von Moorhausen</data>
@@ -1227,6 +1299,24 @@
       <data key="d16">1-kohesio-2026-11-02.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="B-DE-NI-e3a1">
+      <data key="d0">hanke</data>
+      <data key="d1">Nutzung von Laubhölzern und Hölzern aus Kurzumtriebsplantagen als Torfersatz zur Entwicklung von Pflanzsubstraten, Grow-Bags und Grow-Blocks</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">368783</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2019</data>
+      <data key="d14">2022</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22002118</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="K-DE-NI-0499">
       <data key="d0">hanke</data>
       <data key="d1">OptiMOOS – Subproject vegetation development and water management</data>
@@ -1677,6 +1767,24 @@
       <data key="d16">3-life-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="B-DE-NI-aae4">
+      <data key="d0">hanke</data>
+      <data key="d1">Torfmoos-Biomasse (Sphagnum sp.) und Grünschnitt-Kompost aus Landschaftspflegemaßnahmen als Komponenten zur Entwicklung einer neuen Generation von nachhaltig produzierten gärtnerischen Substraten</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">67041</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2015</data>
+      <data key="d14">2018</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2812NA125</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="N-DE-NI-f6eb">
       <data key="d0">hanke</data>
       <data key="d1">Torfmoosansiedlung zur Schaffung von Pflanzenpools</data>
@@ -1711,6 +1819,24 @@
       <data key="d5">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis</data>
       <data key="d15">True</data>
       <data key="d16">19-projektatlas-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="B-DE-NI-003b">
+      <data key="d0">hanke</data>
+      <data key="d1">WIR! – Plant3³ – WieMoDämm – Dämmstoffherstellung aus Dominanzbeständen wiedervernässter Moore</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7">2021–27</data>
+      <data key="d8">117625</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2024</data>
+      <data key="d14">2025</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03WIR2231D</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="N-DE-NI-4d66">
@@ -1765,6 +1891,24 @@
       <data key="d5">https://kohesio.ec.europa.eu/en/projects/Q7262113</data>
       <data key="d15">True</data>
       <data key="d16">1-kohesio-2026-11-02.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="B-DE-NI-9cb2">
+      <data key="d0">hanke</data>
+      <data key="d1">Züchtung und Massenvermehrung von Torfmoosen zur industriellen Produktion eines nachwachsenden Substratausgangsstoffes für den Gartenbau</data>
+      <data key="d2">DE-NI</data>
+      <data key="d3">Kansallinen (liittovaltio)</data>
+      <data key="d7" />
+      <data key="d8">120541</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2017</data>
+      <data key="d14">2021</data>
+      <data key="d5">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22007416</data>
+      <data key="d15">True</data>
+      <data key="d16">21-foerderkatalog-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="D-DE-SH-5a27">
@@ -10142,6 +10286,55 @@
       <data key="d27">yliopisto</data>
       <data key="d28" />
     </node>
+    <node id="eftas-fernerkundung-technologietransfer">
+      <data key="d0">organisaatio</data>
+      <data key="d1">EFTAS Fernerkundung Technologietransfer</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="christian-albrechts-universitat-zu-kiel">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Christian-Albrechts-Universität zu Kiel</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="humboldt-universitat-zu-berlin">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Humboldt-Universität zu Berlin</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="detlef-hegemann-umwelttechnik">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Detlef Hegemann Umwelttechnik</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="leibniz-universitat-hannover">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Leibniz Universität Hannover</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="stephan-schmidt-kg">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Stephan Schmidt KG</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="gramoflor-gmbh-co-kg">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Gramoflor GmbH &amp; Co. KG</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yritys</data>
+      <data key="d28" />
+    </node>
     <node id="landkreis-friesland">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Friesland</data>
@@ -10401,6 +10594,13 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="torfwerk-moorkultur-ramsloh">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Torfwerk Moorkultur Ramsloh</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="okologische-schutzstation-steinhuder-mee">
       <data key="d0">organisaatio</data>
       <data key="d1">Ökologische Schutzstation Steinhuder Meer</data>
@@ -10411,6 +10611,13 @@
     <node id="landkreis-heidekreis">
       <data key="d0">organisaatio</data>
       <data key="d1">Landkreis Heidekreis</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="geko-maschinenbau">
+      <data key="d0">organisaatio</data>
+      <data key="d1">GEKO Maschinenbau</data>
       <data key="d2">DE-NI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -10427,6 +10634,13 @@
       <data key="d1">Europäisches Fachzentrum Moor und Klima Wagenfeld</data>
       <data key="d2">DE-NI</data>
       <data key="d27">tutkimuslaitos</data>
+      <data key="d28" />
+    </node>
+    <node id="niedersachsische-rasenkulturen-nira-gmbh">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Niedersächsische Rasenkulturen NIRA GmbH &amp; Co. KG</data>
+      <data key="d2">DE-NI</data>
+      <data key="d27">yritys</data>
       <data key="d28" />
     </node>
     <node id="fachhochschule-kiel">
@@ -13544,6 +13758,62 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="B-DE-NI-cd4b" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-cd4b" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-cd4b" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-cd4b" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-b409" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-b409" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-b7e0" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-0c62" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="N-DE-NI-f0b5" target="T2" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -13866,6 +14136,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="B-DE-NI-e3a1" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="K-DE-NI-0499" target="T3" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -14132,6 +14409,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="B-DE-NI-aae4" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="N-DE-NI-f6eb" target="T3" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -14140,6 +14424,20 @@
       <data key="d38" />
     </edge>
     <edge source="N-DE-NI-0c04" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-003b" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-003b" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -14168,6 +14466,13 @@
       <data key="d38" />
     </edge>
     <edge source="K-DE-NI-61e6" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="B-DE-NI-9cb2" target="T3" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -22427,6 +22732,13 @@
       <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/carbon-farming-carbon-farming-0</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="johann-heinrich-von-thunen-institut" target="B-DE-NI-cd4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=281B301416</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="3n-kompetenzzentrum-niedersachsen-netzwe" target="N-DE-NI-7c4b" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -22553,12 +22865,68 @@
       <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="georg-august-universitat-gottingen" target="B-DE-NI-e3a1" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22002118</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="technische-universitat-clausthal" target="N-DE-NI-bdcf" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/effiziente-moorbewirtschaftung-fuer-erneuerbare-ressourcen-ember</data>
       <data key="d38">partneri</data>
+    </edge>
+    <edge source="eftas-fernerkundung-technologietransfer" target="B-DE-NI-cd4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=281B301416</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="christian-albrechts-universitat-zu-kiel" target="B-DE-NI-cd4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=281B301416</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="humboldt-universitat-zu-berlin" target="B-DE-NI-cd4b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=281B301416</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="detlef-hegemann-umwelttechnik" target="B-DE-NI-b7e0" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2818602B18</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="leibniz-universitat-hannover" target="B-DE-NI-b7e0" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2818602B18</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="stephan-schmidt-kg" target="B-DE-NI-b7e0" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2818602B18</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="gramoflor-gmbh-co-kg" target="B-DE-NI-0c62" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22016314</data>
+      <data key="d38">edunsaaja</data>
     </edge>
     <edge source="landkreis-friesland" target="N-DE-NI-f0b5" id="0">
       <data key="d34">osallistuu</data>
@@ -22952,6 +23320,13 @@
       <data key="d37">https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE15%20IPE/DE/000007</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="torfwerk-moorkultur-ramsloh" target="B-DE-NI-aae4" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=2812NA125</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="okologische-schutzstation-steinhuder-mee" target="N-DE-NI-f6eb" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -22966,6 +23341,13 @@
       <data key="d37">https://projektatlas.europa-fuer-niedersachsen.de/de/foerderprojekte/vernaessung-von-mooren-im-heidekreis</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="geko-maschinenbau" target="B-DE-NI-003b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=03WIR2231D</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="technische-universitat-braunschweig" target="N-DE-NI-4d66" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -22978,6 +23360,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7260949</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="niedersachsische-rasenkulturen-nira-gmbh" target="B-DE-NI-9cb2" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=view&amp;fkz=22007416</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="fachhochschule-kiel" target="D-DE-SH-5a27" id="0">
