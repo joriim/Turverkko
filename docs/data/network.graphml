@@ -5259,6 +5259,24 @@
       <data key="d16">6-maaseutu-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="Y-FI-8287">
+      <data key="d0">hanke</data>
+      <data key="d1">Ilmastotoimenpiteiden kokonaisvaltainen arviointi valuma-alueilla - Systeemianalyysillä kohti hiilineutraalia maankäyttöä</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
+    </node>
     <node id="A-FI-822d">
       <data key="d0">hanke</data>
       <data key="d1">Improving wetland health in the context of global climate change</data>
@@ -5330,6 +5348,24 @@
       <data key="d15">True</data>
       <data key="d16">6-maaseutu-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
+    </node>
+    <node id="Y-FI-4130">
+      <data key="d0">hanke</data>
+      <data key="d1">Kaavoittajan karttatyökalu - Hiilikartta</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2022</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
     </node>
     <node id="M-FI-82f3">
       <data key="d0">hanke</data>
@@ -5510,6 +5546,24 @@
       <data key="d15">True</data>
       <data key="d16">6-maaseutu-2026-12-08-seulottu.csv</data>
       <data key="d17">turvemaa</data>
+    </node>
+    <node id="Y-FI-5dfc">
+      <data key="d0">hanke</data>
+      <data key="d1">Kuntien mahdollisuudet käyttää maankäyttösektorin nettohiilinieluihin perustuvaa kompensointia</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7">2021–27</data>
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2022</data>
+      <data key="d14">2024</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
     </node>
     <node id="R-FI-34b2">
       <data key="d0">hanke</data>
@@ -6825,6 +6879,24 @@
       <data key="d16">6-maaseutu-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="Y-FI-e434">
+      <data key="d0">hanke</data>
+      <data key="d1">Suoperhoset ja ennallistaminen - pitkäaikaisvaikutusten seurannan kehittäminen</data>
+      <data key="d2">FI</data>
+      <data key="d3">Horizon</data>
+      <data key="d7">2021–27</data>
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2026</data>
+      <data key="d14">2028</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="M-FI-0705">
       <data key="d0">hanke</data>
       <data key="d1">Suot vesienpuhdistajina – Vesienpalautusten edistäminen yksityismailla</data>
@@ -7111,6 +7183,24 @@
       <data key="d5">https://kohesio.ec.europa.eu/en/projects/Q7440782</data>
       <data key="d15">True</data>
       <data key="d16">1-kohesio-2026-11-02.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="Y-FI-7db4">
+      <data key="d0">hanke</data>
+      <data key="d1">Tiedolla ja taidolla kohti ilmastoviisasta ja kestävää maankäyttöä</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7">2021–27</data>
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2023</data>
+      <data key="d14">2024</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="K-FI-ceda">
@@ -7635,6 +7725,24 @@
       <data key="d16">6-maaseutu-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="Y-FI-4f01">
+      <data key="d0">hanke</data>
+      <data key="d1">Uusia innovatiivisia vesiensuojelumenetelmiä turvetuotannon vesistökuormituksen vähentämiseen</data>
+      <data key="d2">FI</data>
+      <data key="d3" />
+      <data key="d7" />
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2011</data>
+      <data key="d14">2015</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="R-FI-727f">
       <data key="d0">hanke</data>
       <data key="d1">Uusiutuvaa energiaa turvesoilta ja pelloilta (ATSOL)</data>
@@ -7778,6 +7886,24 @@
       <data key="d15">True</data>
       <data key="d16">7-research-fi-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
+    </node>
+    <node id="Y-FI-ba1b">
+      <data key="d0">hanke</data>
+      <data key="d1">Yhteisen tietopohjan kehittäminen maankäytön ja sen muutosten seurannalle</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d20" />
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d15">True</data>
+      <data key="d16">27-syke-2026-12-10.csv</data>
+      <data key="d17">maaperä</data>
     </node>
     <node id="A-FI-c8ed">
       <data key="d0">hanke</data>
@@ -10606,6 +10732,13 @@
       <data key="d27">jarjesto</data>
       <data key="d28" />
     </node>
+    <node id="avoin">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Avoin</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="koulutuskeskus-sedu">
       <data key="d0">organisaatio</data>
       <data key="d1">Koulutuskeskus Sedu</data>
@@ -10623,6 +10756,34 @@
     <node id="forest-holding-finland">
       <data key="d0">organisaatio</data>
       <data key="d1">Forest Holding Finland</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="turun-kaupunki">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Turun kaupunki</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="joensuun-kaupunki">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Joensuun kaupunki</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="lahden-kaupunki">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Lahden kaupunki</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="espoon-kaupunki">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Espoon kaupunki</data>
       <data key="d2">FI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -10772,6 +10933,20 @@
       <data key="d1">Kymijoen vesi ja ympäristö</data>
       <data key="d2">FI</data>
       <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="ruotsin-maataloustieteellinen-yliopisto-">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Ruotsin maataloustieteellinen yliopisto SLU</data>
+      <data key="d2">SE</data>
+      <data key="d27">yliopisto</data>
+      <data key="d28" />
+    </node>
+    <node id="tarton-yliopisto">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Tarton yliopisto</data>
+      <data key="d2">EE</data>
+      <data key="d27">yliopisto</data>
       <data key="d28" />
     </node>
     <node id="iin-micropolis">
@@ -10961,6 +11136,13 @@
       <data key="d1">Metsänhoitoyhdistys Länsi-Suomi</data>
       <data key="d2">FI</data>
       <data key="d27">jarjesto</data>
+      <data key="d28" />
+    </node>
+    <node id="maanmittauslaitos">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Maanmittauslaitos</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
     <node id="blackstairs-farming-group">
@@ -11964,6 +12146,27 @@
       <data key="d27">tutkimuslaitos</data>
       <data key="d28" />
     </node>
+    <node id="abo-akademi">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Åbo Akademi</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="gtk">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Gtk</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="pohjois-pohjanmaan-ely-keskus">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Pohjois-Pohjanmaan ELY-keskus</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="intrigo-ltd-ireland">
       <data key="d0">organisaatio</data>
       <data key="d1">Intrigo Ltd.-Ireland</data>
@@ -12058,20 +12261,6 @@
     <node id="jarviseudun-koulutuskuntayhtyma">
       <data key="d0">organisaatio</data>
       <data key="d1">Järviseudun Koulutuskuntayhtymä</data>
-      <data key="d2">FI</data>
-      <data key="d27">viranomainen</data>
-      <data key="d28" />
-    </node>
-    <node id="abo-akademi">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Åbo Akademi</data>
-      <data key="d2">FI</data>
-      <data key="d27">viranomainen</data>
-      <data key="d28" />
-    </node>
-    <node id="gtk">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Gtk</data>
       <data key="d2">FI</data>
       <data key="d27">viranomainen</data>
       <data key="d28" />
@@ -15576,6 +15765,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="Y-FI-8287" target="T4" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="A-FI-822d" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -15633,6 +15829,13 @@
       <data key="d38" />
     </edge>
     <edge source="M-FI-0ce4" target="T8" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-4130" target="T4" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -15773,6 +15976,20 @@
       <data key="d38" />
     </edge>
     <edge source="M-FI-dc42" target="T3" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-5dfc" target="T4" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-5dfc" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -16612,6 +16829,20 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="Y-FI-e434" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-e434" target="T7" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="M-FI-0705" target="T4" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -16830,6 +17061,27 @@
       <data key="d38" />
     </edge>
     <edge source="K-FI-c4ea" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-7db4" target="T1" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-7db4" target="T4" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-7db4" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -17123,6 +17375,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="Y-FI-4f01" target="T1" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="R-FI-727f" target="T2" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -17236,6 +17495,13 @@
       <data key="d38" />
     </edge>
     <edge source="A-FI-a2a9" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="Y-FI-ba1b" target="T4" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -18656,6 +18922,13 @@
       <data key="d37">https://research.fi/fi/results/funding/69773</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="hy" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="hy" target="A-FI-6568" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19223,6 +19496,13 @@
       <data key="d37">https://research.fi/fi/results/funding/69773</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="uef" target="Y-FI-8287" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="uef" target="A-FI-50e3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19278,6 +19558,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440593</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="uef" target="Y-FI-7db4" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="uef" target="A-FI-cf51" id="0">
       <data key="d34">osallistuu</data>
@@ -19531,6 +19818,13 @@
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=A81861</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="oy" target="Y-FI-4f01" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="oy" target="A-FI-5129" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19678,6 +19972,20 @@
       <data key="d37">https://research.fi/fi/results/funding/69773</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="luke" target="Y-FI-8287" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="luke" target="Y-FI-4130" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="luke" target="R-FI-7dd3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19691,6 +19999,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://maaseutuverkosto.fi/hankkeet/kihokin-viljelya-laakekasviksi-pohjois-satakunnan-turvemailla-kestavaa-biotaloutta-2/</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="luke" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="luke" target="A-FI-2fd2" id="0">
       <data key="d34">osallistuu</data>
@@ -19789,6 +20104,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://research.fi/fi/results/funding/88858</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="luke" target="Y-FI-7db4" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="luke" target="L-FI-a176" id="0">
       <data key="d34">osallistuu</data>
@@ -19902,6 +20224,13 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440187</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="luke" target="Y-FI-ba1b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="luke" target="L-LV-1f9f" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19916,6 +20245,13 @@
       <data key="d37">https://projektbank.tillvaxtverket.se/projektbanken2020#page=8f5be081-68fe-4674-8092-115aa06ab78e</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="luke" target="K-FI-ceda" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="luke" target="K-EU-2e51" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -19928,13 +20264,6 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J10741</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="luke" target="K-FI-ceda" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://research.fi/fi/results/funding/35327</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="luke" target="K-FI-879d" id="0">
@@ -20119,6 +20448,13 @@
       <data key="d37">https://maaseutu.fi/?s=Uudistuvaa%20suomets%C3%A4nhoitoa%20Pohjois-Savossa%20%28SUO-SAVO%29</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="metsakeskus" target="Y-FI-ba1b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="metsakeskus" target="L-SE-5a2c" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -20130,7 +20466,7 @@
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
-      <data key="d37">https://research.fi/fi/results/funding/35327</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="chydenius" target="FI-01" id="0">
@@ -20931,12 +21267,33 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440725</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="syke" target="Y-FI-8287" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="syke" target="Y-FI-4130" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="syke" target="R-FI-7dd3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J11116</data>
       <data key="d38">partneri</data>
+    </edge>
+    <edge source="syke" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">edunsaaja</data>
     </edge>
     <edge source="syke" target="R-FI-e3a3" id="0">
       <data key="d34">osallistuu</data>
@@ -20966,6 +21323,13 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440045</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="syke" target="Y-FI-e434" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="syke" target="M-FI-f232" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -20978,6 +21342,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440594</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="syke" target="Y-FI-7db4" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="syke" target="L-FI-a176" id="0">
@@ -20994,6 +21365,20 @@
       <data key="d37">https://research.fi/fi/results/funding/34041</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="syke" target="Y-FI-4f01" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="syke" target="Y-FI-ba1b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="syke" target="M-FI-1cf3" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -21005,7 +21390,7 @@
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
-      <data key="d37">https://research.fi/fi/results/funding/35327</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="keha" target="K-FI-56cf" id="0">
@@ -21195,6 +21580,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://cordis.europa.eu/project/id/101287905</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="metsahallitus" target="Y-FI-e434" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="leibniz-institut-fur-angewandte-geophysi" target="I-DE-NI-1d0c" id="0">
@@ -23437,6 +23829,13 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440186</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="geologian-tutkimuskeskus" target="K-FI-e8b3" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/toimintamallit-happamuuden-ennakoimiseksi-ja-riskien-hallitsemiseksi-turvetuotantoalueilla-sulfa-2</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="tyotehoseura" target="R-FI-6df1" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -23528,6 +23927,20 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7440981</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="savonia-ammattikorkeakoulu" target="Y-FI-8287" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="savonia-ammattikorkeakoulu" target="Y-FI-7db4" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="pohjois-savon-luonnonsuojelupiiri" target="K-FI-2fcc" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -23570,6 +23983,13 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7441403</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="avoin" target="Y-FI-4130" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="koulutuskeskus-sedu" target="R-FI-5c35" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -23590,6 +24010,34 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J10711</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="turun-kaupunki" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="joensuun-kaupunki" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="lahden-kaupunki" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="espoon-kaupunki" target="Y-FI-5dfc" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/kuntanielu</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="lestijarven-kunta" target="R-FI-34b2" id="0">
       <data key="d34">osallistuu</data>
@@ -23639,6 +24087,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://research.fi/fi/results/funding/32705</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="jyvaskylan-yliopisto" target="Y-FI-e434" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="jyvaskylan-yliopisto" target="K-FI-6f20" id="0">
       <data key="d34">osallistuu</data>
@@ -23807,6 +24262,20 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J10578</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="ruotsin-maataloustieteellinen-yliopisto-" target="Y-FI-e434" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="tarton-yliopisto" target="Y-FI-e434" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="iin-micropolis" target="M-FI-0705" id="0">
       <data key="d34">osallistuu</data>
@@ -24010,6 +24479,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J11634</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="maanmittauslaitos" target="Y-FI-ba1b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="blackstairs-farming-group" target="E-IE-e6ef" id="0">
       <data key="d34">osallistuu</data>
@@ -25131,6 +25607,27 @@
       <data key="d37">https://cordis.europa.eu/project/id/101056848</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="abo-akademi" target="K-FI-e8b3" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/toimintamallit-happamuuden-ennakoimiseksi-ja-riskien-hallitsemiseksi-turvetuotantoalueilla-sulfa-2</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="gtk" target="K-FI-e8b3" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://research.fi/fi/results/funding/35517</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="pohjois-pohjanmaan-ely-keskus" target="R-FI-e3a3" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/movetu</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="intrigo-ltd-ireland" target="X-IE-LIFE" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -25227,20 +25724,6 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J10741</data>
-      <data key="d38">partneri</data>
-    </edge>
-    <edge source="abo-akademi" target="K-FI-e8b3" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://research.fi/fi/results/funding/35517</data>
-      <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="gtk" target="K-FI-e8b3" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://research.fi/fi/results/funding/35517</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="J1" target="T7" id="0">

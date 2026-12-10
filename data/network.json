@@ -5520,6 +5520,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "Y-FI-8287",
+   "kind": "hanke",
+   "label": "Ilmastotoimenpiteiden kokonaisvaltainen arviointi valuma-alueilla - Systeemianalyysillä kohti hiilineutraalia maankäyttöä",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "maaperä"
+  },
+  {
    "id": "A-FI-822d",
    "kind": "hanke",
    "label": "Improving wetland health in the context of global climate change",
@@ -5594,6 +5613,25 @@
    "auto_themes": true,
    "imported_from": "6-maaseutu-2026-11-24.csv",
    "rajaus": "turvemaa"
+  },
+  {
+   "id": "Y-FI-4130",
+   "kind": "hanke",
+   "label": "Kaavoittajan karttatyökalu - Hiilikartta",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2023,
+   "url": "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "maaperä"
   },
   {
    "id": "M-FI-82f3",
@@ -5784,6 +5822,25 @@
    "auto_themes": true,
    "imported_from": "6-maaseutu-2026-12-08-seulottu.csv",
    "rajaus": "turvemaa"
+  },
+  {
+   "id": "Y-FI-5dfc",
+   "kind": "hanke",
+   "label": "Kuntien mahdollisuudet käyttää maankäyttösektorin nettohiilinieluihin perustuvaa kompensointia",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "2021–27",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2024,
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "maaperä"
   },
   {
    "id": "R-FI-34b2",
@@ -7173,6 +7230,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "Y-FI-e434",
+   "kind": "hanke",
+   "label": "Suoperhoset ja ennallistaminen - pitkäaikaisvaikutusten seurannan kehittäminen",
+   "country": "FI",
+   "fund": "Horizon",
+   "period": "2021–27",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "M-FI-0705",
    "kind": "hanke",
    "label": "Suot vesienpuhdistajina – Vesienpalautusten edistäminen yksityismailla",
@@ -7474,6 +7550,25 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7440782",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "Y-FI-7db4",
+   "kind": "hanke",
+   "label": "Tiedolla ja taidolla kohti ilmastoviisasta ja kestävää maankäyttöä",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "2021–27",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2024,
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -8028,6 +8123,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "Y-FI-4f01",
+   "kind": "hanke",
+   "label": "Uusia innovatiivisia vesiensuojelumenetelmiä turvetuotannon vesistökuormituksen vähentämiseen",
+   "country": "FI",
+   "fund": "",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2011,
+   "end": 2015,
+   "url": "https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "R-FI-727f",
    "kind": "hanke",
    "label": "Uusiutuvaa energiaa turvesoilta ja pelloilta (ATSOL)",
@@ -8178,6 +8292,25 @@
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-11-24.csv",
    "rajaus": "turvemaa"
+  },
+  {
+   "id": "Y-FI-ba1b",
+   "kind": "hanke",
+   "label": "Yhteisen tietopohjan kehittäminen maankäytön ja sen muutosten seurannalle",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "auto_themes": true,
+   "imported_from": "27-syke-2026-12-10.csv",
+   "rajaus": "maaperä"
   },
   {
    "id": "A-FI-c8ed",
@@ -11296,6 +11429,14 @@
    "ror": ""
   },
   {
+   "id": "avoin",
+   "kind": "organisaatio",
+   "label": "Avoin",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "koulutuskeskus-sedu",
    "kind": "organisaatio",
    "label": "Koulutuskeskus Sedu",
@@ -11315,6 +11456,38 @@
    "id": "forest-holding-finland",
    "kind": "organisaatio",
    "label": "Forest Holding Finland",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "turun-kaupunki",
+   "kind": "organisaatio",
+   "label": "Turun kaupunki",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "joensuun-kaupunki",
+   "kind": "organisaatio",
+   "label": "Joensuun kaupunki",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "lahden-kaupunki",
+   "kind": "organisaatio",
+   "label": "Lahden kaupunki",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "espoon-kaupunki",
+   "kind": "organisaatio",
+   "label": "Espoon kaupunki",
    "country": "FI",
    "org_type": "viranomainen",
    "ror": ""
@@ -11485,6 +11658,22 @@
    "label": "Kymijoen vesi ja ympäristö",
    "country": "FI",
    "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "ruotsin-maataloustieteellinen-yliopisto-",
+   "kind": "organisaatio",
+   "label": "Ruotsin maataloustieteellinen yliopisto SLU",
+   "country": "SE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "tarton-yliopisto",
+   "kind": "organisaatio",
+   "label": "Tarton yliopisto",
+   "country": "EE",
+   "org_type": "yliopisto",
    "ror": ""
   },
   {
@@ -11701,6 +11890,14 @@
    "label": "Metsänhoitoyhdistys Länsi-Suomi",
    "country": "FI",
    "org_type": "jarjesto",
+   "ror": ""
+  },
+  {
+   "id": "maanmittauslaitos",
+   "kind": "organisaatio",
+   "label": "Maanmittauslaitos",
+   "country": "FI",
+   "org_type": "viranomainen",
    "ror": ""
   },
   {
@@ -12848,6 +13045,30 @@
    "ror": ""
   },
   {
+   "id": "abo-akademi",
+   "kind": "organisaatio",
+   "label": "Åbo Akademi",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "gtk",
+   "kind": "organisaatio",
+   "label": "Gtk",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "pohjois-pohjanmaan-ely-keskus",
+   "kind": "organisaatio",
+   "label": "Pohjois-Pohjanmaan ELY-keskus",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "intrigo-ltd-ireland",
    "kind": "organisaatio",
    "label": "Intrigo Ltd.-Ireland",
@@ -12955,22 +13176,6 @@
    "id": "jarviseudun-koulutuskuntayhtyma",
    "kind": "organisaatio",
    "label": "Järviseudun Koulutuskuntayhtymä",
-   "country": "FI",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "abo-akademi",
-   "kind": "organisaatio",
-   "label": "Åbo Akademi",
-   "country": "FI",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "gtk",
-   "kind": "organisaatio",
-   "label": "Gtk",
    "country": "FI",
    "org_type": "viranomainen",
    "ror": ""
@@ -17222,6 +17427,15 @@
    "note": ""
   },
   {
+   "source": "Y-FI-8287",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "A-FI-822d",
    "target": "T5",
    "kind": "teema",
@@ -17296,6 +17510,15 @@
   {
    "source": "M-FI-0ce4",
    "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-4130",
+   "target": "T4",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -17476,6 +17699,24 @@
   {
    "source": "M-FI-dc42",
    "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-5dfc",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-5dfc",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -18554,6 +18795,24 @@
    "note": ""
   },
   {
+   "source": "Y-FI-e434",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-e434",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "M-FI-0705",
    "target": "T4",
    "kind": "teema",
@@ -18834,6 +19093,33 @@
   },
   {
    "source": "K-FI-c4ea",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-7db4",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-7db4",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-7db4",
    "target": "T6",
    "kind": "teema",
    "weight": 1.0,
@@ -19211,6 +19497,15 @@
    "note": ""
   },
   {
+   "source": "Y-FI-4f01",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "R-FI-727f",
    "target": "T2",
    "kind": "teema",
@@ -19357,6 +19652,15 @@
   {
    "source": "A-FI-a2a9",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "Y-FI-ba1b",
+   "target": "T4",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -24989,6 +25293,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "syke",
+   "target": "Y-FI-8287",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "savonia-ammattikorkeakoulu",
+   "target": "Y-FI-8287",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "note": "partneri"
+  },
+  {
+   "source": "uef",
+   "target": "Y-FI-8287",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "note": "partneri"
+  },
+  {
+   "source": "luke",
+   "target": "Y-FI-8287",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "note": "partneri"
+  },
+  {
    "source": "hetejarven-kalastuskunta",
    "target": "M-FI-3104",
    "kind": "osallistuu",
@@ -25014,6 +25354,33 @@
    "evidence": "lähde",
    "url": "https://maaseutu.fi/?s=Kaakon%20vesiosaaja",
    "note": "edunsaaja"
+  },
+  {
+   "source": "syke",
+   "target": "Y-FI-4130",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "luke",
+   "target": "Y-FI-4130",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta",
+   "note": "partneri"
+  },
+  {
+   "source": "avoin",
+   "target": "Y-FI-4130",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta",
+   "note": "partneri"
   },
   {
    "source": "oulun-ammattikorkeakoulu",
@@ -25122,6 +25489,69 @@
    "evidence": "lähde",
    "url": "https://maaseutuverkosto.fi/hankkeet/kuiviketurpeen-korvaajat-broilerituotannossa-2/",
    "note": "edunsaaja"
+  },
+  {
+   "source": "syke",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "hy",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
+  },
+  {
+   "source": "luke",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
+  },
+  {
+   "source": "turun-kaupunki",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
+  },
+  {
+   "source": "joensuun-kaupunki",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
+  },
+  {
+   "source": "lahden-kaupunki",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
+  },
+  {
+   "source": "espoon-kaupunki",
+   "target": "Y-FI-5dfc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "note": "partneri"
   },
   {
    "source": "lestijarven-kunta",
@@ -26105,6 +26535,51 @@
    "note": "edunsaaja"
   },
   {
+   "source": "syke",
+   "target": "Y-FI-e434",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "metsahallitus",
+   "target": "Y-FI-e434",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "note": "partneri"
+  },
+  {
+   "source": "jyvaskylan-yliopisto",
+   "target": "Y-FI-e434",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "note": "partneri"
+  },
+  {
+   "source": "ruotsin-maataloustieteellinen-yliopisto-",
+   "target": "Y-FI-e434",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "note": "partneri"
+  },
+  {
+   "source": "tarton-yliopisto",
+   "target": "Y-FI-e434",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "note": "partneri"
+  },
+  {
    "source": "iin-micropolis",
    "target": "M-FI-0705",
    "kind": "osallistuu",
@@ -26328,6 +26803,42 @@
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7440782",
    "note": "edunsaaja"
+  },
+  {
+   "source": "syke",
+   "target": "Y-FI-7db4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "savonia-ammattikorkeakoulu",
+   "target": "Y-FI-7db4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "note": "partneri"
+  },
+  {
+   "source": "luke",
+   "target": "Y-FI-7db4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "note": "partneri"
+  },
+  {
+   "source": "uef",
+   "target": "Y-FI-7db4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "note": "partneri"
   },
   {
    "source": "tapio",
@@ -26735,6 +27246,24 @@
    "note": "edunsaaja"
   },
   {
+   "source": "syke",
+   "target": "Y-FI-4f01",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "oy",
+   "target": "Y-FI-4f01",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka",
+   "note": "partneri"
+  },
+  {
    "source": "centria-ammattikorkeakoulu",
    "target": "R-FI-727f",
    "kind": "osallistuu",
@@ -26814,6 +27343,42 @@
    "evidence": "lähde",
    "url": "https://research.fi/fi/results/funding/69745",
    "note": "edunsaaja"
+  },
+  {
+   "source": "syke",
+   "target": "Y-FI-ba1b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "maanmittauslaitos",
+   "target": "Y-FI-ba1b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "note": "partneri"
+  },
+  {
+   "source": "luke",
+   "target": "Y-FI-ba1b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "note": "partneri"
+  },
+  {
+   "source": "metsakeskus",
+   "target": "Y-FI-ba1b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "note": "partneri"
   },
   {
    "source": "syke",
@@ -28769,6 +29334,69 @@
    "note": "partneri"
   },
   {
+   "source": "geologian-tutkimuskeskus",
+   "target": "K-FI-e8b3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/toimintamallit-happamuuden-ennakoimiseksi-ja-riskien-hallitsemiseksi-turvetuotantoalueilla-sulfa-2",
+   "note": "partneri"
+  },
+  {
+   "source": "abo-akademi",
+   "target": "K-FI-e8b3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/toimintamallit-happamuuden-ennakoimiseksi-ja-riskien-hallitsemiseksi-turvetuotantoalueilla-sulfa-2",
+   "note": "partneri"
+  },
+  {
+   "source": "gtk",
+   "target": "K-FI-e8b3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://research.fi/fi/results/funding/35517",
+   "note": "partneri"
+  },
+  {
+   "source": "syke",
+   "target": "K-FI-ceda",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi",
+   "note": "partneri"
+  },
+  {
+   "source": "luke",
+   "target": "K-FI-ceda",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi",
+   "note": "partneri"
+  },
+  {
+   "source": "metsakeskus",
+   "target": "K-FI-ceda",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi",
+   "note": "partneri"
+  },
+  {
+   "source": "pohjois-pohjanmaan-ely-keskus",
+   "target": "R-FI-e3a3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.syke.fi/fi/projektit/movetu",
+   "note": "partneri"
+  },
+  {
    "source": "intrigo-ltd-ireland",
    "target": "X-IE-LIFE",
    "kind": "osallistuu",
@@ -28985,57 +29613,12 @@
    "note": "edunsaaja"
   },
   {
-   "source": "metsakeskus",
-   "target": "K-FI-ceda",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://research.fi/fi/results/funding/35327",
-   "note": "partneri"
-  },
-  {
-   "source": "luke",
-   "target": "K-FI-ceda",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://research.fi/fi/results/funding/35327",
-   "note": "partneri"
-  },
-  {
-   "source": "syke",
-   "target": "K-FI-ceda",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://research.fi/fi/results/funding/35327",
-   "note": "partneri"
-  },
-  {
    "source": "luke",
    "target": "K-FI-879d",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://research.fi/fi/results/funding/34928",
-   "note": "partneri"
-  },
-  {
-   "source": "abo-akademi",
-   "target": "K-FI-e8b3",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://research.fi/fi/results/funding/35517",
-   "note": "edunsaaja"
-  },
-  {
-   "source": "gtk",
-   "target": "K-FI-e8b3",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://research.fi/fi/results/funding/35517",
    "note": "partneri"
   },
   {

@@ -31,7 +31,7 @@ EXCLUDE = {
 EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen ulkopuolella)"}
 
 # Lähteen numero → tunnisteen etuliite (K = Kohesio, E = EU CAP Network / EIP)
-SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "33": "S"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
+SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
 
 # Rivit, jotka ovat jo aineistossa olevia hankkeita (nimi → olemassa oleva tunniste).
 # Rivin tiedot täydentävät olemassa olevaa hanketta eivätkä luo uutta.
@@ -112,6 +112,9 @@ MATCH_EXISTING = {
     '23:SOCIO-ECONOMIC AND CLIMATE AND ENVIRONMENTAL ASPECTS OF PALUDICULTURE': "A-EU-1958",
     '23:Towards an Integrated Consistent European LULUCF Monitoring and Policy Pathway Assessment Framework.': "A-EU-e163",
     '23:WET HORIZONS - upgrading knowledge and solutions to fast-track wetland restoration across Europe': "A-EU-88ad",
+    "27:Monimuotokosteikkojen vesistö- ja ilmastovaikutukset turvetuotannosta poistuneilla alueilla": "R-FI-e3a3",
+    "27:Toimintamallit happamuuden ennakoimiseksi ja riskien hallitsemiseksi turvetuotantoalueilla": "K-FI-e8b3",
+    "27:Työkaluja ja menetelmiä turvemaiden metsien käytön vesistö- ja ilmastovaikutusten torjuntaan": "K-FI-ceda",
     "5:Turvevapaa ruokaketju": "FI-08",  # sama SEAMKin hanke oli kahdesti (käsin kirjattu FI-08 ja EURA)
     "Our Moor Future Oldenburger Graben - Cooperative moorland in the Oldenburger Graben in Schleswig-Holstein for climate protection and agricultural added value": "X-DE-SH",
 }
@@ -154,6 +157,10 @@ THEME_OVERRIDE = {
 # Maaperähankkeet, jotka eivät koske nimetysti turvemaata (rajaus = "maaperä", muut "turvemaa").
 # Ne kuuluvat rajaukseen maaperän päästöjen, hiilensidonnan ja MRV:n vuoksi. Hakusivulla ne voi suodattaa erikseen.
 MAAPERA = {
+    "Kaavoittajan karttatyökalu - Hiilikartta": "maankäytön muutosten vaikutus maaperän ja kasvillisuuden hiilivarastoon kaavoituksessa",
+    "Kuntien mahdollisuudet käyttää maankäyttösektorin nettohiilinieluihin perustuvaa kompensointia": "maankäyttösektorin nielut ja kompensaatio",
+    "Yhteisen tietopohjan kehittäminen maankäytön ja sen muutosten seurannalle": "maankäytön muutosten seuranta (LULUCF-raportointi)",
+    "Ilmastotoimenpiteiden kokonaisvaltainen arviointi valuma-alueilla - Systeemianalyysillä kohti hiilineutraalia maankäyttöä": "valuma-aluetason maankäytön ilmastotoimet",
     "Sopeutumiskeinoja mustaliuskealueiden maankäyttöön muuttuvassa ilmastossa (SOLMU)": "maaperän haitta-aineriskit maankäytössä (mustaliuske) ja ilmastosopeutus",
     "Towards a carbon-neutral research farm — Investment project (hitu-I)": "maatilan päästöjen ja maaperän hiilen tutkimusinfrastruktuuri",
     "Towards a carbon-neutral research farm — Development project (hitu-D)": "maatilan päästöjen ja maaperän hiilen tutkimus",

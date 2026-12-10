@@ -50,6 +50,8 @@ def collab_graph(nodes, edges, include_unverified=True, copubs=False):
 # Käsin tarkistetut ehdokasparit, jotka EIVÄT ole sama hanke (2026-11-05). Perustelu jää näkyviin.
 # Todelliset kaksoiskappaleet yhdistetään src/tuonti.py:n MATCH_EXISTING-listalla, jolloin parempi lähde jää pääriviksi.
 NOT_DUPLICATE = {
+    frozenset({"A-FI-99f9", "Y-FI-8287"}): "Turvemaiden maankäyttömuotojen ympäristövaikutukset (Akatemia) ja SysteemiHiili (MMM, valuma-aluesuunnittelu) ovat eri hankkeita.",
+    frozenset({"A-FI-cf51", "Y-FI-8287"}): "Viljely- ja hoitomenetelmät (Akatemia) ja SysteemiHiili (MMM) ovat eri hankkeita.",
     frozenset({"A-EU-18f8", "H-EU-8318"}): "FORPEAT (suometsät) ja avoin hiilirekisteri ovat eri Horizon-hankkeita.",
     frozenset({"A-EU-1958", "H-EU-8318"}): "Paludi4All ja avoin hiilirekisteri ovat eri Horizon-hankkeita.",
     frozenset({"A-EU-1958", "H-EU-a88e"}): "Paludi4All ja Carbon Farming Monitoring and Registry ovat eri Horizon-hankkeita; yhteinen toimija Thünen-instituutti.",

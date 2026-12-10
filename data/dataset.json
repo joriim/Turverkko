@@ -10292,6 +10292,7 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q3749915",
    "urls": [
     "https://kohesio.ec.europa.eu/en/projects/Q3749915",
+    "https://www.syke.fi/fi/projektit/toimintamallit-happamuuden-ennakoimiseksi-ja-riskien-hallitsemiseksi-turvetuotantoalueilla-sulfa-2",
     "https://research.fi/fi/results/funding/35517"
    ],
    "programme": "2014-2020 (Sustainable growth and jobs - FI - ERDF/ESF)",
@@ -10301,7 +10302,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
-   "description_extra": "Rahoittaja: EU (ERDF). EU (ERDF)",
+   "description_extra": "Hankkeessa kehitetään toimintatapoja ja menetelmiä happaman valumaveden syntymisen estämiseksi ja jo muodostuneiden ongelmien ratkaisemiseksi turvetuotannossa. Rahoitus EAKR Pohjois-Pohjanmaan ELY-keskuksen kautta sekä Bioenergia ry, Stora Enso Oyj ja Nordkalk Oy Ab. Loppuraportti: Suomen ympäristökeskuksen raportteja 16/2020 Rahoittaja: EU (ERDF). EU (ERDF)",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -12492,6 +12493,49 @@
    ]
   },
   {
+   "id": "Y-FI-8287",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Ilmastotoimenpiteiden kokonaisvaltainen arviointi valuma-alueilla - Systeemianalyysillä kohti hiilineutraalia maankäyttöä",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T4"
+   ],
+   "auto_themes": true,
+   "outputs": "Loppuraportti: Valuma-aluesuunnittelulla kohti hiilineutraalia maankäyttöä (Suomen ympäristökeskuksen raportteja 35/2023)",
+   "description": "Hankkeen tavoitteena on parantaa menetelmällisiä valmiuksia ja ymmärrystä maankäytön muutosten vaikutusketjuista ja kokonaisvaikutuksista sekä tukea ilmastoviisaiden ja kustannustehokkaiden ratkaisujen käyttöönottoa valuma-alue- ja paikallisella tasolla. Rahoittaja maa- ja metsätalousministeriö.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/ilmastotoimenpiteiden-kokonaisvaltainen-arviointi-valuma-alueilla-systeemianalyysilla-kohti"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "SysteemiHiili",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "valuma-aluetason maankäytön ilmastotoimet",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
+   ]
+  },
+  {
    "id": "A-FI-822d",
    "country": "FI",
    "region": "",
@@ -12667,6 +12711,49 @@
    "ha_other": null,
    "regions": [
     "Kymenlaakso"
+   ]
+  },
+  {
+   "id": "Y-FI-4130",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Kaavoittajan karttatyökalu - Hiilikartta",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2022,
+   "end": 2023,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T4"
+   ],
+   "auto_themes": true,
+   "outputs": "Hiilikartta-työkalu (hiilikartta.avoin.org), julkaistu 23.1.2024",
+   "description": "Hankkeen päätavoite on tukea kuntia lain edellyttämässä kaavoituksen ilmastovaikutusten arvioinnissa. Hankkeessa tuotetaan paikkatietopohjainen, selaimessa toimiva työkalu kaavan aiheuttamien maaperän ja kasvillisuuden hiilivarasto- ja -nieluvaikutusten arviointiin. Rahoittaja maa- ja metsätalousministeriö.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/kaavoittajan-karttatyokalu-hiilikartta"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "Hiilikartta",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "maankäytön muutosten vaikutus maaperän ja kasvillisuuden hiilivarastoon kaavoituksessa",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
    ]
   },
   {
@@ -13131,6 +13218,50 @@
    "ha_other": null,
    "regions": [
     "Seinäjoki"
+   ]
+  },
+  {
+   "id": "Y-FI-5dfc",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Kansallinen",
+   "period": "2021–27",
+   "name": "Kuntien mahdollisuudet käyttää maankäyttösektorin nettohiilinieluihin perustuvaa kompensointia",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2022,
+   "end": 2024,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T4",
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Opas maankäyttösektorin ilmastotoimien hyödyntämiseen kuntien ilmasto- ja luontotyössä (Suomen ympäristökeskuksen raportteja 33/2024)",
+   "description": "Hankkeen päätavoite on luoda kunnille edellytyksiä vahvistaa maankäyttösektorin nettonielua sekä luoda perusta kuntatason kompensaatiotoiminnalle. Hankkeessa todennetaan nieluja, vahvistetaan kompensaatioiden tietoperustaa ja luodaan säännöt kompensaatiokeinoille. Rahoittaja maa- ja metsätalousministeriö.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/kuntanielu",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/kuntanielu"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "KUNTANIELU",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "maankäyttösektorin nielut ja kompensaatio",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
    ]
   },
   {
@@ -13737,7 +13868,8 @@
    "evidence": 3,
    "url": "https://eura2021.fi/hanketietopalvelu?koodi=A80036",
    "urls": [
-    "https://eura2021.fi/hanketietopalvelu?koodi=A80036"
+    "https://eura2021.fi/hanketietopalvelu?koodi=A80036",
+    "https://www.syke.fi/fi/projektit/movetu"
    ],
    "programme": "2021–2027",
    "imported_from": "5-eura2021-2026-11-03.csv",
@@ -13746,6 +13878,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
+   "description_extra": "Projektissa selvitetään, mihin maankäyttömuotoihin entiset turvetuotantoalueet ovat Pohjois-Pohjanmaalla päätyneet, minkälaista vesistö- ja ilmastokuormitusta niistä aiheutuu sekä arvioidaan millaiset jälkihoitokosteikot ovat päästöjen kannalta kestävimpiä. Toimintamalli ja suositukset turvetuotannon jatkokäyttökosteikoiden perustamiseen; selvitykset Pohjois-Pohjanmaan jatkokäyttökosteikoista",
    "evidence_basis": [
     "kuvaus toimenpiteistä",
     "raportoitu toteuma: “palvelussa; tavoite/toteuma: yritykset yhteistyössä 5/10”"
@@ -16380,6 +16513,50 @@
    ]
   },
   {
+   "id": "Y-FI-e434",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Horizon",
+   "period": "2021–27",
+   "name": "Suoperhoset ja ennallistaminen - pitkäaikaisvaikutusten seurannan kehittäminen",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2026,
+   "end": 2028,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T5",
+    "T7"
+   ],
+   "auto_themes": true,
+   "outputs": "SuoPea+ kehittää soiden ennallistamisen pitkäaikaisvaikutusten seurantaa ja yhtenäistää sen menetelmiä eri valtioiden välillä, erityisesti hyönteisseurantojen osalta. Pääfokuksena Suomen ennallistettujen soiden perhosseurantaverkosto sekä Ruotsissa ja Virossa tehtävät samankaltaiset seurannat. Rahoittaja Horisontti Eurooppa ja ympäristöministeriö.",
+   "description": "SuoPea+ kehittää soiden ennallistamisen pitkäaikaisvaikutusten seurantaa ja yhtenäistää sen menetelmiä eri valtioiden välillä, erityisesti hyönteisseurantojen osalta. Pääfokuksena Suomen ennallistettujen soiden perhosseurantaverkosto sekä Ruotsissa ja Virossa tehtävät samankaltaiset seurannat. Rahoittaja Horisontti Eurooppa ja ympäristöministeriö.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/suoperhoset-ja-ennallistaminen-pitkaaikaisvaikutusten-seurannan-kehittaminen-suopea"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "SuoPea+",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
+   ]
+  },
+  {
    "id": "M-FI-0705",
    "country": "FI",
    "region": "Pohjois-Pohjanmaa",
@@ -17131,6 +17308,51 @@
    "regions": []
   },
   {
+   "id": "Y-FI-7db4",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Kansallinen",
+   "period": "2021–27",
+   "name": "Tiedolla ja taidolla kohti ilmastoviisasta ja kestävää maankäyttöä",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2023,
+   "end": 2024,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T1",
+    "T4",
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Kestäviä konsteja maa- ja metsätalouteen -podcast (2024)",
+   "description": "Hankkeen tavoitteena on parantaa maankäyttösektorin eri toimijoiden tietotaitoa ilmastoviisaista ja kokonaiskestävistä ratkaisuista ja suunnittelumenetelmistä sekä valmiuksia suunnitella ja toteuttaa ratkaisuja maa- ja metsätaloudessa sekä turvetuotantoalueiden jatkokäytössä. Rahoittaja maa- ja metsätalousministeriö.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "HiiliVie",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
+   ]
+  },
+  {
    "id": "K-FI-ceda",
    "country": "FI",
    "region": "",
@@ -17152,6 +17374,7 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q3754206",
    "urls": [
     "https://kohesio.ec.europa.eu/en/projects/Q3754206",
+    "https://www.syke.fi/fi/projektit/tyokaluja-ja-menetelmia-turvemaiden-metsien-kayton-vesisto-ja-ilmastovaikutusten-torjuntaan-turvi",
     "https://research.fi/fi/results/funding/35327"
    ],
    "programme": "2014-2020 (Sustainable growth and jobs - FI - ERDF/ESF)",
@@ -17161,7 +17384,7 @@
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
    "partners_note": "",
-   "description_extra": "Rahoittaja: EU (ERDF). EU (ERDF)",
+   "description_extra": "Hankkeen tavoitteena on löytää suometsien hoitoon menetelmä, jonka avulla voidaan välttää tarpeettoman syvien ojien kaivu ojitusalueilla vesistökuormituksen ja kasvihuonekaasupäästöjen vähentämiseksi sekä edistää tehokkaampien vesiensuojelurakenteiden käyttöönottoa. Lisäksi kehitetään turvemaiden laskentatyökalua (Suosimulaattori). Rahoittaja: EU (ERDF). EU (ERDF)",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
    ],
@@ -18404,6 +18627,47 @@
    ]
   },
   {
+   "id": "Y-FI-4f01",
+   "country": "FI",
+   "region": "",
+   "fund": "",
+   "period": "",
+   "name": "Uusia innovatiivisia vesiensuojelumenetelmiä turvetuotannon vesistökuormituksen vähentämiseen",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2011,
+   "end": 2015,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T1"
+   ],
+   "auto_themes": true,
+   "outputs": "Sulka-hankkeen loppuraportti",
+   "description": "Turvetuotannon vesistökuormituksen muodostumista ja uusia hallintamenetelmiä on tutkittu SulKa-hankkeessa. Tuloksena saatiin uutta tietoa turvetuotannon vesistökuormituksen synnystä ja vesienkäsittelymenetelmistä. Rahoittaja ei mainittu.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/uusia-innovatiivisia-vesiensuojelumenetelmia-turvetuotannon-vesistokuormituksen-vahentamiseen-sulka"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "SulKa",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
    "id": "R-FI-727f",
    "country": "FI",
    "region": "Ylivieska",
@@ -18776,6 +19040,49 @@
    "ha_primary": null,
    "ha_other": null,
    "regions": []
+  },
+  {
+   "id": "Y-FI-ba1b",
+   "country": "FI",
+   "region": "koko maa",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Yhteisen tietopohjan kehittäminen maankäytön ja sen muutosten seurannalle",
+   "lead": "Suomen ympäristökeskus",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": null,
+   "eur_eu": null,
+   "themes": [
+    "T4"
+   ],
+   "auto_themes": true,
+   "outputs": "Hankkeen tavoitteena on parantaa maankäyttöä ja sen muutoksia kuvaavaa tietopohjaa raportoinnin ja suunnittelun pohjaksi ja luoda maankäyttötietoa tuottaville organisaatioille yhteinen toimintamalli maankäytön muutostiedon säännölliseen seurantaan. Rahoitus maa- ja metsätalousministeriön Hiilestä kiinni -ohjelma.",
+   "description": "Hankkeen tavoitteena on parantaa maankäyttöä ja sen muutoksia kuvaavaa tietopohjaa raportoinnin ja suunnittelun pohjaksi ja luoda maankäyttötietoa tuottaville organisaatioille yhteinen toimintamalli maankäytön muutostiedon säännölliseen seurantaan. Rahoitus maa- ja metsätalousministeriön Hiilestä kiinni -ohjelma.",
+   "evidence": 1,
+   "url": "https://www.syke.fi/fi/projektit/mammutti",
+   "urls": [
+    "https://www.syke.fi/fi/projektit/mammutti"
+   ],
+   "programme": "",
+   "imported_from": "27-syke-2026-12-10.csv",
+   "currency_note": "",
+   "acronym": "Mammutti",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "maankäytön muutosten seuranta (LULUCF-raportointi)",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": [
+    "koko maa"
+   ]
   },
   {
    "id": "A-FI-c8ed",
@@ -23703,6 +24010,12 @@
    "type": "jarjesto"
   },
   {
+   "id": "avoin",
+   "name": "Avoin",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
    "id": "koulutuskeskus-sedu",
    "name": "Koulutuskeskus Sedu",
    "country": "FI",
@@ -23717,6 +24030,30 @@
   {
    "id": "forest-holding-finland",
    "name": "Forest Holding Finland",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "turun-kaupunki",
+   "name": "Turun kaupunki",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "joensuun-kaupunki",
+   "name": "Joensuun kaupunki",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "lahden-kaupunki",
+   "name": "Lahden kaupunki",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "espoon-kaupunki",
+   "name": "Espoon kaupunki",
    "country": "FI",
    "type": "viranomainen"
   },
@@ -23847,6 +24184,18 @@
    "name": "Kymijoen vesi ja ympäristö",
    "country": "FI",
    "type": "viranomainen"
+  },
+  {
+   "id": "ruotsin-maataloustieteellinen-yliopisto-",
+   "name": "Ruotsin maataloustieteellinen yliopisto SLU",
+   "country": "SE",
+   "type": "yliopisto"
+  },
+  {
+   "id": "tarton-yliopisto",
+   "name": "Tarton yliopisto",
+   "country": "EE",
+   "type": "yliopisto"
   },
   {
    "id": "iin-micropolis",
@@ -24009,6 +24358,12 @@
    "name": "Metsänhoitoyhdistys Länsi-Suomi",
    "country": "FI",
    "type": "jarjesto"
+  },
+  {
+   "id": "maanmittauslaitos",
+   "name": "Maanmittauslaitos",
+   "country": "FI",
+   "type": "viranomainen"
   },
   {
    "id": "blackstairs-farming-group",
@@ -24869,6 +25224,24 @@
    "type": "tutkimuslaitos"
   },
   {
+   "id": "abo-akademi",
+   "name": "Åbo Akademi",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "gtk",
+   "name": "Gtk",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "pohjois-pohjanmaan-ely-keskus",
+   "name": "Pohjois-Pohjanmaan ELY-keskus",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
    "id": "intrigo-ltd-ireland",
    "name": "Intrigo Ltd.-Ireland",
    "country": "IE",
@@ -24949,18 +25322,6 @@
   {
    "id": "jarviseudun-koulutuskuntayhtyma",
    "name": "Järviseudun Koulutuskuntayhtymä",
-   "country": "FI",
-   "type": "viranomainen"
-  },
-  {
-   "id": "abo-akademi",
-   "name": "Åbo Akademi",
-   "country": "FI",
-   "type": "viranomainen"
-  },
-  {
-   "id": "gtk",
-   "name": "Gtk",
    "country": "FI",
    "type": "viranomainen"
   }
