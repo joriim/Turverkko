@@ -1,34 +1,24 @@
-"""Kokeilu: vastaavatko jäljellä olevat selainlähteet GitHubista, ja miltä niiden hakusivut näyttävät.
+"""Kokeilu, vaihe 2: Förderkatalogin hakulistan rakenne, Projektatlas Niedersachsen ja RTK:n tuettujen hankkeiden data.
 Ajetaan työnkulussa Automaattihaku (kokeilu = true, skripti = kokeile_koneluettavat.py)."""
-import re, time, urllib.error, urllib.request
+import re, urllib.error, urllib.request, http.cookiejar
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
-URLS = [
-    ("18 EPA Research haku", "https://www.epa.ie/search/?q=peatland"),
-    ("18 EPA Research julkaisut", "https://www.epa.ie/publications/research/"),
-    ("21 Förderkatalog", "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=searchmask"),
-    ("21 Förderkatalog lista", "https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=searchlist&suche.themaSuche=Moor"),
-    ("19 Europa für Niedersachsen", "https://www.europa-fuer-niedersachsen.niedersachsen.de/startseite/"),
-    ("19 ELER Projekte", "https://www.ml.niedersachsen.de/startseite/themen/eu_forderung_pfeil/"),
-    ("15 Lauku atbalsta dienests", "https://www.lad.gov.lv/lv/projektu-meklesana"),
-    ("12 Struktuurivahendid", "https://www.struktuurifondid.ee/et/projektid"),
-    ("12 RTK", "https://www.rtk.ee/toetatud-projektid"),
-    ("16 CAP Network Ireland", "https://www.capnetworkireland.ie/eip"),
-    ("17 EMRA", "https://www.emra.ie/eu-just-transition-fund/"),
-    ("32 Maainfo EIP", "https://www.maainfo.ee/index.php?page=3870"),
-    ("26 mmm.fi", "https://mmm.fi/hiilestakiinni"),
-]
-for name, u in URLS:
+op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+def get(u):
     try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=40) as r:
-            b = r.read(800_000).decode("utf-8", "replace"); st = r.status; fu = r.geturl()
+        with op.open(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60) as r:
+            return r.status, r.read(3_000_000).decode("latin-1" if "foerder" in u else "utf-8", "replace"), r.headers.get("Content-Type", "")
     except urllib.error.HTTPError as e:
-        b = e.read(3000).decode("utf-8", "replace"); st = e.code; fu = u
+        return e.code, e.read(2000).decode("utf-8", "replace"), ""
     except Exception as e:
-        print(f"\n===== {name}: virhe {type(e).__name__} {str(e)[:100]}\n{u}"); continue
-    t = re.search(r"<title[^>]*>(.*?)</title>", b, re.S)
-    print(f"\n===== {name}: {st} {len(b)} merkkiä\n{fu}\nTITLE: {(t.group(1).strip() if t else '')[:120]}")
-    print("LOMAKKEET:", re.findall(r"<form[^>]*>", b, re.I)[:4])
-    print("KENTÄT:", sorted(set(re.findall(r"<(?:input|select)[^>]*name=[\"']([^\"']+)", b, re.I)))[:30])
-    for h, txt in [l for l in re.findall(r'href="([^"]+)"[^>]*>([^<]{8,120})<', b) if re.search(r"projekt|project|research|eip|hanke|toetus|detail", l[0], re.I)][:15]:
-        print("LINKKI:", h[:140], "|", txt.strip()[:90])
-    time.sleep(1.5)
+        return None, str(e), ""
+st, b, _ = get("https://foerderportal.bund.de/foekat/jsp/SucheAction.do?actionMode=searchlist&suche.themaSuche=Moor")
+txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " | ", b))
+i = txt.find("FKZ")
+print("FOEKAT", st, len(b), "\n", txt[max(0, i - 300):i + 3500])
+print("FOEKAT linkit:", sorted(set(re.findall(r'href="([^"]*(?:actionMode|export|csv|xls)[^"]*)"', b)))[:20])
+st, b, ct = get("https://projektatlas.europa-fuer-niedersachsen.de/")
+print("\nATLAS", st, ct, len(b), re.findall(r'(?:src|href)="([^"]+\.js[^"]*)"', b)[:10], re.findall(r'["\'](/api/[^"\']+|https?://[^"\']*api[^"\']*)["\']', b)[:20])
+print(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b))[:1500])
+st, b, _ = get("https://www.rtk.ee/toetatud-projektid")
+print("\nRTK linkit:", sorted(set(re.findall(r'href="([^"]*(?:\.xlsx|\.csv|andmed|projekt|toetatud|opendata|avaandmed)[^"]*)"', b, re.I)))[:30])
+i = b.find("Toetatud projektid"); print(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", b[i:i + 20000]))[:3000])
