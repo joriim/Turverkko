@@ -50,6 +50,12 @@ def collab_graph(nodes, edges, include_unverified=True, copubs=False):
 # Käsin tarkistetut ehdokasparit, jotka EIVÄT ole sama hanke (2026-11-05). Perustelu jää näkyviin.
 # Todelliset kaksoiskappaleet yhdistetään src/tuonti.py:n MATCH_EXISTING-listalla, jolloin parempi lähde jää pääriviksi.
 NOT_DUPLICATE = {
+    frozenset({"A-EU-18f8", "H-EU-8318"}): "FORPEAT (suometsät) ja avoin hiilirekisteri ovat eri Horizon-hankkeita.",
+    frozenset({"A-EU-1958", "H-EU-8318"}): "Paludi4All ja avoin hiilirekisteri ovat eri Horizon-hankkeita.",
+    frozenset({"A-EU-1958", "H-EU-a88e"}): "Paludi4All ja Carbon Farming Monitoring and Registry ovat eri Horizon-hankkeita; yhteinen toimija Thünen-instituutti.",
+    frozenset({"FI-01", "M-FI-0ce4"}): "TUKKA (turvemaaklusteri) ja Kaakon vesiosaaja (vesienhoito) ovat Metsäkeskuksen eri hankkeita.",
+    frozenset({"FI-01", "M-FI-30d7"}): "TUKKA ja Hiiliviljelyn portaat -koulutushanke ovat SEAMKin eri hankkeita.",
+    frozenset({"A-EU-fcae", "A-EU-1958"}): "Paludiculture demonstrations ja Paludi4All ovat eri Horizon-hankkeita; yhteinen toimija Luke.",
     frozenset({"FI-03", "K-FI-e290"}): "PUHTI (Pohjois-Pohjanmaa, Kainuu, Lappi) ja KAVE (Kaakkois-Suomi) ovat KEHA-keskuksen eri alueiden ennallistamishankkeita.",
     frozenset({"FI-07", "R-FI-5c35"}): "TUPSU on suometsitystutkimus, KEMMO koulutushanke; yhteinen toimija vain SEAMK.",
     frozenset({"FI-07", "R-FI-7dd3"}): "TUPSU on suometsitystutkimus, Kestävää kasvua Pohjois-Pohjanmaalle alueellinen seurantajärjestelmä; yhteisiä toimijoita IL ja Oulun yliopisto.",

@@ -31,7 +31,7 @@ EXCLUDE = {
 EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen ulkopuolella)"}
 
 # Lähteen numero → tunnisteen etuliite (K = Kohesio, E = EU CAP Network / EIP)
-SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "22": "O", "23": "H"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
+SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "33": "S"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
 
 # Rivit, jotka ovat jo aineistossa olevia hankkeita (nimi → olemassa oleva tunniste).
 # Rivin tiedot täydentävät olemassa olevaa hanketta eivätkä luo uutta.
@@ -100,6 +100,18 @@ MATCH_EXISTING = {
     "11:Soode kaitse ja taastamine II": "L-EE-89f5",
     "11:Soode kaitse ja taastamine II (Conservation and restoration of Mire Habitats - LIFE Mires Estonia)": "L-EE-89f5",
     "5:Kestävää kasvua Pohjois-Pohjanmaalle – vihreän siirtymän seurantajärjestelmä - investointi": "R-FI-7dd3",  # hankepari käsitellään yhtenä
+    # 10.12.2026: seulotut automaattihaun rivit, jotka ovat jo aineistossa
+    '5:Turvemaiden kestävän käytön osaamisklusterin aktivointi- ja koordinaatiohanke (TUKKA)': "FI-01",
+    '5:TURBITS, Turvemaiden uudet viljelykasvit sekä biosivuvirrat:  Investointi arvoaineiden analytiikkaan': "K-FI-6f20",
+    '5:Turvetuotantoalueiden palauttaminen suometsiksi (TUPSU) - investointihanke': "FI-07",
+    '5:Aurinkosuo - Lyhytkiertoviljelyn ja aurinkovoimalan energiatuotos, kannattavuus ja ilmastovaikutukset turvetuotannosta poistetuilla suopohjilla Pohjois-Savossa': "M-FI-17f1",
+    '5:Pohjois-Pohjanmaan turvetuotantoalueiden muokkaaminen monitavoitteisiksi kosteikkoalueiksi 2025-2026 - POPKA 2': "K-FI-665a",
+    '5:Pirttinevan entisen turvetuotantoalueen ennallistamisen suunnitteluhanke': "K-FI-16d2",
+    '23:FORest PEATland ecosystem assessment and targeted management for enhanced carbon sequestration, biodiversity and water quality': "A-EU-18f8",
+    '23:REstoration of WETlands to minimise emissions and maximise carbon uptake – a strategy for long term climate mitigation': "A-EU-10ff",
+    '23:SOCIO-ECONOMIC AND CLIMATE AND ENVIRONMENTAL ASPECTS OF PALUDICULTURE': "A-EU-1958",
+    '23:Towards an Integrated Consistent European LULUCF Monitoring and Policy Pathway Assessment Framework.': "A-EU-e163",
+    '23:WET HORIZONS - upgrading knowledge and solutions to fast-track wetland restoration across Europe': "A-EU-88ad",
     "5:Turvevapaa ruokaketju": "FI-08",  # sama SEAMKin hanke oli kahdesti (käsin kirjattu FI-08 ja EURA)
     "Our Moor Future Oldenburger Graben - Cooperative moorland in the Oldenburger Graben in Schleswig-Holstein for climate protection and agricultural added value": "X-DE-SH",
 }
@@ -344,11 +356,13 @@ def _org_name(n):
 
 
 # KIK (11) ja ESfondi (14): rivit, joissa ei ole turve- tai suosanaa, ovat maaperähankkeita (metsien hiilitase, kuivatus, KHK-inventaario)
-_PEAT_RX = re.compile(r"turba|turvas|\bsoo|soode|soomets|kõdusoo|jääksoo|raba|madalso|allikaso|kūdr|purv|organisk|organogen|peat|bog\b|mire|märgal", re.I)
+_PEAT_RX = re.compile(r"turve|turpe|\bsuo|soiden|peat|\bmoor|torf|\btorv|myr|\bfen|turba|turvas|\bsoo|soode|soomets|kõdusoo|jääksoo|raba|madalso|allikaso|kūdr|purv|organisk|organogen|peat|bog\b|mire|märgal", re.I)
 
 
 def _soil_only(row):
-    return row["lahde"].strip() in ("11", "14") and not _PEAT_RX.search(" ".join([row["hanke_nimi"], row["kuvaus"], row["tuotokset"]]))
+    """KIK, ESfondi ja seulotut automaattihaun rivit: ilman turve- tai suosanaa maaperähanke."""
+    seulottu = "seulottu" in row.get("_file", "")
+    return (row["lahde"].strip() in ("11", "14") or seulottu) and not _PEAT_RX.search(" ".join([row["hanke_nimi"], row["kuvaus"], row["tuotokset"]]))
 
 
 def _themes(text):
