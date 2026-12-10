@@ -11,9 +11,13 @@ from yhteinen import SCOPE, EXCLUDE, FIELDS, fold, known, write, UA
 BASE = "https://foerderportal.bund.de"
 F = BASE + "/foekat/jsp/"
 TERMS = ["%Moor%", "%Torf%", "%Paludi%", "%vernäss%", "%vernaess%", "%organische Böden%", "%Torfmoos%", "%Sphagnum%", "%peatland%"]
-DE = re.compile(r"\bmoor|moore\b|moorbod|moorschutz|moorstandort|moorkund|niedermoor|hochmoor|torf|anmoor|paludi|wiedervern|"
+DE = re.compile(r"\bmoor(e|en|es|s)?\b|moor\w*(schutz|bod|böd|nutz|vernäss|renatur|entwickl|kund|standort|klima|erhalt|regener|"
+                r"manag|bewirtschaft|landwirt|forsch|wasser|ökolog|emission|biomass|pflanz)|niedermoor|hochmoor|torf|paludi|wiedervern|"
                 r"organische[nr]? böden|organic soils?|peat|sphagnum|nasswiese|wasserstandsanhebung", re.I)
-NOT_DE = re.compile(r"hemmoor|moorweide|moormann|moorhuhn|moorlage|grevesmühlen|dachmoor", re.I)
+NOT_DE = re.compile(r"^(KSI|NKI: (Klimaschutz|Erstellung|Energie|Sanierung|Radverkehr)|Ladeinfrastruktur|E-Mobilität)|"
+                    r"straße|weg\b|radweg|beleuchtung|schule|kita|im moore \d|moorgärten|moorhus|moordorf|moormerland|moorrege|"
+                    r"königsmoor|bleckeder moor|sielbecker moor|hemmoor", re.I)
+PRIVATE = re.compile(r"keine anzeige|datenschutz", re.I)
 STATES = {"Niedersachsen": "DE-NI", "Schleswig-Holstein": "DE-SH"}
 
 
@@ -71,7 +75,9 @@ def main():
     groups = {}
     for fkz, r in hits.items():
         theme = col(r, "Thema")
-        if not (DE.search(theme) or SCOPE.search(theme)) or NOT_DE.search(theme) and not DE.search(NOT_DE.sub("", theme)) or EXCLUDE.search(theme):
+        if not (DE.search(theme) or SCOPE.search(theme)) or NOT_DE.search(theme) or EXCLUDE.search(theme):
+            continue
+        if year(col(r, "Laufzeit bis")) and year(col(r, "Laufzeit bis")) < "2014":
             continue
         states = {col(r, "Bundesland")} | {v for k, v in r.items() if k.startswith("Bundesland")}
         region = next((STATES[s] for s in states if s in STATES), None)
@@ -87,11 +93,11 @@ def main():
         if not g["regions"] or fold(g["name"]) in names:
             continue
         rs = g["rows"]
-        orgs = list(dict.fromkeys(col(r, "Förderempfänger") for r in rs if col(r, "Förderempfänger")))
+        orgs = list(dict.fromkeys(col(r, "Förderempfänger") for r in rs if col(r, "Förderempfänger") and not PRIVATE.search(col(r, "Förderempfänger"))))
         total = 0.0
         for r in rs:
             try:
-                total += float(re.sub(r"[^\d,]", "", col(r, "Förder", "Summe")).replace(",", ".") or 0)
+                total += float(re.sub(r"[^\d,]", "", col(r, "Förder- /")).replace(",", ".") or 0)
             except ValueError:
                 pass
         starts = [year(col(r, "Laufzeit von", "Laufzeit")) for r in rs]
