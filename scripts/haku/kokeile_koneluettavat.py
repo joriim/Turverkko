@@ -1,29 +1,16 @@
-"""Kokeilu: Förderkatalogin sivutus, Hankeikkunan rajapinta, maainfo.ee:n projektilistat, EMRA:n JTF-tuensaajat."""
-import json, re, urllib.error, urllib.request, urllib.parse, http.cookiejar
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
-op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-def req(u, data=None, enc="utf-8", ref=None, accept=None):
-    h = {"User-Agent": UA}
-    if ref: h["Referer"] = ref
-    if accept: h["Accept"] = accept
+"""Kokeilu: aja Förderkatalog-haku ja tulosta CSV lokiin; Hankeikkunan rajapintakuvaus."""
+import re, runpy, sys, urllib.request
+sys.path.insert(0, "scripts/haku")
+print("#####CSV foerderkatalog")
+runpy.run_path("scripts/haku/foerderkatalog.py", run_name="__main__")
+print("#####LOPPU foerderkatalog")
+UA = "Mozilla/5.0 Turverkko/1.0"
+b = urllib.request.urlopen(urllib.request.Request("https://api.hankeikkuna.fi/api", headers={"User-Agent": UA}), timeout=60).read().decode()
+print("HANKEIKKUNA api-sivu:", b[:1500])
+for s in re.findall(r'(?:src|href)="([^"]+)"', b):
+    u = s if s.startswith("http") else "https://api.hankeikkuna.fi/api/" + s.lstrip("./")
     try:
-        r = op.open(urllib.request.Request(u, data=urllib.parse.urlencode(data, encoding="iso-8859-15").encode() if data else None, headers=h), timeout=90)
-        return r.status, r.read(3_000_000).decode(enc, "replace"), r.geturl()
-    except urllib.error.HTTPError as e:
-        return e.code, e.read(3000).decode("utf-8", "replace"), u
+        t = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60).read().decode("utf-8", "replace")
+        print("HANKEIKKUNA", u, len(t), re.findall(r'url\s*:\s*["\']([^"\']+)', t)[:5], re.findall(r'["\'](/[a-z0-9/_-]*(?:api-docs|openapi|swagger)[a-z0-9/._-]*)', t)[:5])
     except Exception as e:
-        return None, str(e), u
-def txt(b): return re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", b, flags=re.S))
-F = "https://foerderportal.bund.de/foekat/jsp/"
-st, b, fu = req(F + "SucheAction.do?actionMode=searchmask", enc="latin-1")
-act = re.search(r'id="searchForm"[^>]*action="([^"]+)"', b).group(1)
-st, b, fu = req("https://foerderportal.bund.de" + act + "?actionMode=searchlist", {"suche.detailSuche": "false", "suche.schnellSuche": "%Paludi%", "submitAction": "Schnellsuche starten"}, enc="latin-1", ref=fu)
-print("FOEKAT kaikki hrefit:", sorted(set(re.sub(r";jsessionid=\w+", "", h) for h in re.findall(r'href="([^"]+)"', b) if "view" not in h))[:60])
-print("FOEKAT onclick:", sorted(set(re.findall(r'onclick="([^"]+)"', b)))[:20])
-for pt in ["csv", "xls", "xlsx", "excel"]:
-    st, d, _ = req(F + f"SucheAction.do?actionMode=print&presentationType={pt}", enc="latin-1")
-    print("FOEKAT print", pt, st, len(d), d[:300].replace("\n", " "))
-for u in ["https://api.hankeikkuna.fi/v3/api-docs", "https://api.hankeikkuna.fi/api/v3/api-docs", "https://api.hankeikkuna.fi/api/swagger-initializer.js"]:
-    st, b2, fu = req(u, accept="application/json"); print(f"\nHANKEIKKUNA {u} {st} {len(b2)}\n", b2[:4000])
-st, b3, fu = req("https://www.emra.ie/eu-jtf/beneficiaries/")
-print("EMRA linkit:", [h for h in re.findall(r'href="([^"]+)"', b3) if re.search(r"\.(xlsx?|csv|pdf)|operation|project|uploads", h, re.I)][:30])
+        print("HANKEIKKUNA", u, e)
