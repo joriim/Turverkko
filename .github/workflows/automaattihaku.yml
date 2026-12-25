@@ -28,7 +28,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: automaattihaku
+  group: automaattihaku-${{ inputs.kokeilu && 'kokeilu' || 'viikko' }}   # kokeilu ei jää odottamaan viikkoajoa
   cancel-in-progress: false
 
 jobs:
