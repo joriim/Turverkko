@@ -55,9 +55,46 @@ def known():
     return urls, names
 
 
+KASITELLYT = OUT / "kasitellyt.csv"
+KASITELLYT_FIELDS = ["lahde", "hanke_nimi", "paatos", "peruste", "pvm", "url"]
+
+
+def kasitellyt():
+    """Aiemmin käsitellyt ehdokkaat: (lähde, nimi) -avaimet ja yksilöivät osoitteet. Ks. automaattihaku/README.md."""
+    keys, urls = set(), set()
+    if KASITELLYT.exists():
+        with open(KASITELLYT, encoding="utf-8-sig") as fh:
+            for r in csv.DictReader(fh):
+                keys.add((r["lahde"], fold(r["hanke_nimi"])))
+                if r.get("url"):
+                    urls.add(r["url"])
+    return keys, urls
+
+
+def uudet(rows):
+    """Pudottaa rivit, jotka on jo käsitelty (kasitellyt.csv) tai joiden yksilöivä osoite on jo aineistossa."""
+    keys, done_urls = kasitellyt()
+    data_urls, _ = known()
+    counts = {}
+    for r in rows:
+        counts[r.get("url", "")] = counts.get(r.get("url", ""), 0) + 1
+    out = []
+    for r in rows:
+        u = r.get("url", "")
+        specific = u and counts[u] == 1  # sama osoite usealla rivillä = lähteen yleinen hakusivu, ei tunniste
+        if (str(r.get("lahde", "")), fold(r.get("hanke_nimi"))) in keys or (specific and (u in done_urls or u in data_urls)):
+            continue
+        out.append(r)
+    return out
+
+
 def write(name, rows):
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / name
+    n = len(rows)
+    rows = uudet(rows)
+    if n != len(rows):
+        print(f"{name}: {n - len(rows)} aiemmin käsiteltyä ehdokasta jätetty pois", file=sys.stderr)
     with open(path, "w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=FIELDS, quoting=csv.QUOTE_MINIMAL)
         w.writeheader()
