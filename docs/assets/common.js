@@ -3,7 +3,7 @@ const TV = (() => {
   const REPO = "https://github.com/joriim/Turverkko";
   // SEAMK-tunnus: site.py täyttää originaalitiedostojen nimet, jos ne on lisätty kansioon site/pages/assets/
   // Hakulähteiden kattavuus (scripts/site.py täyttää hakulahteet/lahteet.csv:stä)
-  const COV = {"total": 31, "full": 17, "partial": 4, "linked": 1, "searched_not_in": 2, "todo": 7};
+  const COV = {"total": 31, "full": 17, "partial": 5, "linked": 1, "searched_not_in": 2, "todo": 6};
   const LOGO = "", LOGO_DARK = "";
   const COUNTRY = {FI:"Suomi", SE:"Ruotsi", EE:"Viro", LV:"Latvia", IE:"Irlanti", "DE-NI":"Niedersachsen", "DE-SH":"Schleswig-Holstein", EU:"Ylikansallinen (useita maita)"};
   const FUND = {JTF:"JTF – oikeudenmukainen siirtymä", EAKR:"EAKR / EFRE / ERDF", EIP:"EIP-AGRI", MSR:"Maaseuturahasto (EAFRD)",

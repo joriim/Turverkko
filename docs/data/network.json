@@ -6793,6 +6793,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "C-FI-81b9",
+   "kind": "hanke",
+   "label": "Metsät turvemailla – ratkaisuja päästöjen hillintään ja hiilinielujen kasvattamiseen",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": 1170400,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "auto_themes": true,
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "A-FI-2fd2",
    "kind": "hanke",
    "label": "MiDiPeat - peat microbial diversity and carbon dynamics across European peatlands",
@@ -7190,6 +7209,25 @@
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-11-24.csv",
    "rajaus": "turvemaa"
+  },
+  {
+   "id": "C-FI-08ae",
+   "kind": "hanke",
+   "label": "Peltomaan prosessit hiilensidontatoimien kohdentamisen pohjana",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": 1126982,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "auto_themes": true,
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "rajaus": "maaperä"
   },
   {
    "id": "R-FI-a987",
@@ -8712,6 +8750,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "C-FI-e332",
+   "kind": "hanke",
+   "label": "Turvepeltojen hiilipäästöt kuriin innovatiivisella vesienhallinnalla",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": 890700,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "auto_themes": true,
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "M-FI-3e7b",
    "kind": "hanke",
    "label": "Turvetoimialaa koskevan tiedon tuottaminen",
@@ -8880,6 +8937,25 @@
    "url": "https://eura2021.fi/hanketietopalvelu?koodi=J10266",
    "auto_themes": true,
    "imported_from": "5-eura2021-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "C-FI-1b28",
+   "kind": "hanke",
+   "label": "Tuuli, metsät ja suot – maankäytöllä kohti hiilineutraalia yhteiskuntaa",
+   "country": "FI",
+   "fund": "Kansallinen",
+   "period": "",
+   "eur_total": 1110378,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "auto_themes": true,
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -14125,6 +14201,14 @@
    "ror": ""
   },
   {
+   "id": "soilfood",
+   "kind": "organisaatio",
+   "label": "Soilfood",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "petajaveden-kunta",
    "kind": "organisaatio",
    "label": "Petäjäveden kunta",
@@ -14421,6 +14505,22 @@
    "ror": ""
   },
   {
+   "id": "maanmittauslaitos",
+   "kind": "organisaatio",
+   "label": "Maanmittauslaitos",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "salaojayhdistys",
+   "kind": "organisaatio",
+   "label": "Salaojayhdistys",
+   "country": "FI",
+   "org_type": "jarjesto",
+   "ror": ""
+  },
+  {
    "id": "kehittamisyhtio-karstulanseutu",
    "kind": "organisaatio",
    "label": "Kehittämisyhtiö Karstulanseutu",
@@ -14482,14 +14582,6 @@
    "label": "Metsänhoitoyhdistys Länsi-Suomi",
    "country": "FI",
    "org_type": "jarjesto",
-   "ror": ""
-  },
-  {
-   "id": "maanmittauslaitos",
-   "kind": "organisaatio",
-   "label": "Maanmittauslaitos",
-   "country": "FI",
-   "org_type": "viranomainen",
    "ror": ""
   },
   {
@@ -21043,6 +21135,15 @@
    "note": ""
   },
   {
+   "source": "C-FI-81b9",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "A-FI-2fd2",
    "target": "T6",
    "kind": "teema",
@@ -21333,6 +21434,24 @@
   {
    "source": "A-FI-8915",
    "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "C-FI-08ae",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "C-FI-08ae",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -22636,6 +22755,15 @@
    "note": ""
   },
   {
+   "source": "C-FI-e332",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "M-FI-3e7b",
    "target": "T1",
    "kind": "teema",
@@ -22745,6 +22873,15 @@
   },
   {
    "source": "R-FI-7f1e",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "C-FI-1b28",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -31321,6 +31458,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "hy",
+   "target": "C-FI-81b9",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "il",
+   "target": "C-FI-81b9",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "oy",
+   "target": "C-FI-81b9",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "seamk",
+   "target": "C-FI-81b9",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
    "source": "luke",
    "target": "A-FI-2fd2",
    "kind": "osallistuu",
@@ -31562,6 +31735,60 @@
    "evidence": "lähde",
    "url": "https://research.fi/fi/results/funding/79858",
    "note": "edunsaaja"
+  },
+  {
+   "source": "luke",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "hameen-ammattikorkeakoulu",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "jyvaskylan-yliopisto",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "hy",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "soilfood",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "syke",
+   "target": "C-FI-08ae",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
   },
   {
    "source": "petajaveden-kunta",
@@ -32824,6 +33051,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "luke",
+   "target": "C-FI-e332",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "oy",
+   "target": "C-FI-e332",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "maanmittauslaitos",
+   "target": "C-FI-e332",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "salaojayhdistys",
+   "target": "C-FI-e332",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
    "source": "kehittamisyhtio-karstulanseutu",
    "target": "M-FI-3e7b",
    "kind": "osallistuu",
@@ -32894,6 +33157,42 @@
    "evidence": "lähde",
    "url": "https://eura2021.fi/hanketietopalvelu?koodi=J10266",
    "note": "edunsaaja"
+  },
+  {
+   "source": "luke",
+   "target": "C-FI-1b28",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "uef",
+   "target": "C-FI-1b28",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "vtt",
+   "target": "C-FI-1b28",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
+  },
+  {
+   "source": "geologian-tutkimuskeskus",
+   "target": "C-FI-1b28",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "note": "partneri"
   },
   {
    "source": "tyrsky-konsultointi",

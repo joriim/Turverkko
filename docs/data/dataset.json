@@ -15472,6 +15472,47 @@
    "regions": []
   },
   {
+   "id": "C-FI-81b9",
+   "country": "FI",
+   "region": "",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Metsät turvemailla – ratkaisuja päästöjen hillintään ja hiilinielujen kasvattamiseen",
+   "lead": "Helsingin yliopisto",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": 1170400,
+   "eur_eu": null,
+   "themes": [
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Turvemaametsien päästöjen hillintä ja hiilinielujen kasvattaminen.",
+   "description": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Turvemaametsien päästöjen hillintä ja hiilinielujen kasvattaminen.",
+   "evidence": 1,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "urls": [
+    "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa"
+   ],
+   "programme": "",
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "currency_note": "",
+   "acronym": "TURNEE",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
    "id": "A-FI-2fd2",
    "country": "FI",
    "region": "",
@@ -16385,6 +16426,48 @@
    "acronym": "",
    "rajaus": "turvemaa",
    "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
+   "id": "C-FI-08ae",
+   "country": "FI",
+   "region": "",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Peltomaan prosessit hiilensidontatoimien kohdentamisen pohjana",
+   "lead": "Luonnonvarakeskus",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": 1126982,
+   "eur_eu": null,
+   "themes": [
+    "T2",
+    "T6"
+   ],
+   "auto_themes": true,
+   "outputs": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Peltomaan hiilensidonnan prosessit ja toimien kohdentaminen.",
+   "description": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Peltomaan hiilensidonnan prosessit ja toimien kohdentaminen.",
+   "evidence": 1,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "urls": [
+    "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa"
+   ],
+   "programme": "",
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "currency_note": "",
+   "acronym": "HiiletIn",
+   "rajaus": "maaperä",
+   "rajaus_peruste": "kivennäis- ja eloperäisten peltomaiden hiilensidonta, ei turvemaihin rajattu",
    "partners_note": "",
    "evidence_basis": [
     "kuvaus toimenpiteistä"
@@ -20027,6 +20110,47 @@
    ]
   },
   {
+   "id": "C-FI-e332",
+   "country": "FI",
+   "region": "",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Turvepeltojen hiilipäästöt kuriin innovatiivisella vesienhallinnalla",
+   "lead": "Luonnonvarakeskus",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": 890700,
+   "eur_eu": null,
+   "themes": [
+    "T2"
+   ],
+   "auto_themes": true,
+   "outputs": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Turvepeltojen päästöjen vähentäminen pohjaveden pinnan säädöllä.",
+   "description": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Turvepeltojen päästöjen vähentäminen pohjaveden pinnan säädöllä.",
+   "evidence": 1,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "urls": [
+    "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa"
+   ],
+   "programme": "",
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "currency_note": "",
+   "acronym": "Vesihiisi",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
+  },
+  {
    "id": "M-FI-3e7b",
    "country": "FI",
    "region": "Karstula",
@@ -20419,6 +20543,47 @@
    "regions": [
     "Satakunta"
    ]
+  },
+  {
+   "id": "C-FI-1b28",
+   "country": "FI",
+   "region": "",
+   "fund": "Kansallinen",
+   "period": "",
+   "name": "Tuuli, metsät ja suot – maankäytöllä kohti hiilineutraalia yhteiskuntaa",
+   "lead": "Luonnonvarakeskus",
+   "start": 2021,
+   "end": 2023,
+   "eur_total": 1110378,
+   "eur_eu": null,
+   "themes": [
+    "T5"
+   ],
+   "auto_themes": true,
+   "outputs": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Maankäytön vaihtoehdot (tuulivoima, metsät, suot) ja niiden ilmastovaikutukset.",
+   "description": "Hiilestä kiinni -tutkimus- ja innovaatio-ohjelman hanke (1. haku). Budjetti = MMM:n rahoitus vuosille 2021–2023. Maankäytön vaihtoehdot (tuulivoima, metsät, suot) ja niiden ilmastovaikutukset.",
+   "evidence": 1,
+   "url": "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa",
+   "urls": [
+    "https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa"
+   ],
+   "programme": "",
+   "imported_from": "26-hiilesta-kiinni-2026-12-25.csv",
+   "currency_note": "",
+   "acronym": "LandUseZero",
+   "rajaus": "turvemaa",
+   "rajaus_peruste": "",
+   "partners_note": "",
+   "evidence_basis": [
+    "kuvaus toimenpiteistä"
+   ],
+   "pubs_n": 0,
+   "ha_target": null,
+   "ha_realised": null,
+   "ha_action": null,
+   "ha_primary": null,
+   "ha_other": null,
+   "regions": []
   },
   {
    "id": "A-FI-cf51",
@@ -29789,6 +29954,12 @@
    "type": "viranomainen"
   },
   {
+   "id": "soilfood",
+   "name": "Soilfood",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
    "id": "petajaveden-kunta",
    "name": "Petäjäveden kunta",
    "country": "FI",
@@ -30012,6 +30183,18 @@
    "type": "viranomainen"
   },
   {
+   "id": "maanmittauslaitos",
+   "name": "Maanmittauslaitos",
+   "country": "FI",
+   "type": "viranomainen"
+  },
+  {
+   "id": "salaojayhdistys",
+   "name": "Salaojayhdistys",
+   "country": "FI",
+   "type": "jarjesto"
+  },
+  {
    "id": "kehittamisyhtio-karstulanseutu",
    "name": "Kehittämisyhtiö Karstulanseutu",
    "country": "FI",
@@ -30058,12 +30241,6 @@
    "name": "Metsänhoitoyhdistys Länsi-Suomi",
    "country": "FI",
    "type": "jarjesto"
-  },
-  {
-   "id": "maanmittauslaitos",
-   "name": "Maanmittauslaitos",
-   "country": "FI",
-   "type": "viranomainen"
   },
   {
    "id": "university-of-dublin",
