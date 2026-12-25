@@ -114,6 +114,7 @@ def main():
                 continue
             rid = m[0]
             ror_rows.append(dict(org_id=o["id"], nimi=o["name"], maa=o.get("country", ""), ror=rid, ror_nimi=m[1], pisteet=m[2], haku=m[3]))
+        oid = None
         try:
             oid = oa_org(rid)
             if a.nayte and oid and not prods:
