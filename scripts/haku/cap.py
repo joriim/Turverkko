@@ -1,9 +1,9 @@
-"""EU CAP Network -haku (lähde 2): EIP-AGRI-hanketietokanta (toimintaryhmät, Horizon-monitoimijahankkeet, muut innovaatiohankkeet).
+"""EU CAP Network -haku (lähde 2): EIP-AGRI-hanketietokannan uusimmat hankkeet.
 
-Tietokannan hakuparametrit eivät toimi palvelinhaussa, mutta koko listaus on sivutettuna osoitteessa
-/projects/search_en?page=N (10 hanketta sivulla, noin 620 sivua). Skripti käy listauksen läpi, seuloo otsikot
-turve- ja suosanoilla ja lukee osumien hankesivut. Mukaan otetaan hankkeet, joiden sivulla mainitaan rajauksen maa
-tai alue. Kattaa myös Irlannin EIP-toimintaryhmät (lähde 16). Tulos: hakulahteet/automaattihaku/2-cap-<pvm>.csv.
+Tietokannan haku- ja suodatusparametrit eivät toimi palvelinhaussa, ja sivutus toimii vain sivuille 0–9
+(/projects/search_en?page=N, 10 hanketta sivulla): muut pyynnöt palauttavat ensimmäisen sivun (tarkistettu 25.12.2026).
+Skripti seuraa siksi vain sataa uusinta hanketta: se seuloo otsikot turve- ja suosanoilla ja lukee osumien hankesivut.
+Koko tietokannan (noin 6 200 hanketta) läpikäynti vaatii selainhaun. Tulos: hakulahteet/automaattihaku/2-cap-<pvm>.csv.
 """
 import csv, datetime, html, os, re, sys, time, urllib.request
 from yhteinen import EXCLUDE, FIELDS, fold, known, write
@@ -35,27 +35,19 @@ def text(s):
 def main():
     today = datetime.date.today().isoformat()
     urls, names = known()
-    items, page, empty = {}, 0, 0
-    limit = int(os.environ.get("CAP_SIVUT", "900"))
-    while page < limit and empty < 4:
+    items, page = {}, 0
+    limit = int(os.environ.get("CAP_SIVUT", "10"))
+    while page < limit:
         try:
             b = get(f"{BASE}/projects/search_en?page={page}")
         except Exception as e:  # noqa: BLE001
-            print(f"CAP sivu {page}: {e}", file=sys.stderr); empty += 1; page += 1; continue
+            print(f"CAP sivu {page}: {e}", file=sys.stderr); page += 1; continue
         new = 0
         for href, inner in re.findall(r'<a[^>]+href="(/projects/[^"?#]+_en)"[^>]*>(.*?)</a>', b, re.S):
             t = text(inner)
             if SKIP.match(href) or len(t) < 6 or href in items:
                 continue
             items[href] = t; new += 1
-        if not new:
-            empty += 1
-            print(f"CAP sivu {page}: ei uusia hankkeita ({len(b)} merkkiä): {text(b)[:160]}", file=sys.stderr)
-            time.sleep(90)   # palvelin rajoittaa tiheitä pyyntöjä: odota ja yritä samaa sivua uudelleen
-            if empty < 3:
-                continue
-        else:
-            empty = 0
         page += 1
         time.sleep(3)
     print(f"CAP: {page} sivua, {len(items)} hanketta", file=sys.stderr)
@@ -82,7 +74,7 @@ def main():
         coord = re.search(r"(?:Project coordinator|Coordinator|Main funding source[^A-Z]*)\s+([A-ZÅÄÖ][^.|]{3,90}?)\s+(?:Project partners?|Contact|Location|Address|E-mail)", t)
         kind = "Horizon" if re.search(r"Horizon (2020|Europe)", t[:1500]) else "EIP"
         rows.append({
-            "lahde": "2", "haettu": today, "hakusana": "EU CAP Network: koko hankelistaus sivuittain, otsikon seulonta",
+            "lahde": "2", "haettu": today, "hakusana": "EU CAP Network: sata uusinta hanketta, otsikon seulonta",
             "hanke_nimi": title, "maa": cc, "rahasto": kind, "alku": m.group(1) if m else "", "loppu": m.group(2) if m else "",
             "toteuttaja": coord.group(1).strip() if coord else "", "kuvaus": t[:1700], "url": url,
         })

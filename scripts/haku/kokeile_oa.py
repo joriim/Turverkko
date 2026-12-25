@@ -1,14 +1,20 @@
-"""Kokeilu: EU CAP Networkin sivutuksen muunnelmat sivuille, jotka palauttivat ensimmäisen sivun."""
-import re, time, urllib.request
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
-C = "https://eu-cap-network.ec.europa.eu/projects/"
-def first(u):
+"""Kertakokeilu: OpenAIRE researchProducts -parametrit organisaatiolle (kehitysapu, ei tuota tiedostoja)."""
+import json, sys, urllib.error
+from yhteinen import get
+OA = "https://api.openaire.eu/graph/v1/researchProducts"
+org = "openorgs____::6e16c0bf9dd63d3d0c21cce4295d3dba"  # Oulun yliopisto
+tries = [
+    {"relOrganizationId": org, "pageSize": 2},
+    {"relOrganizationId": org, "search": "peatland", "pageSize": 2},
+    {"relOrganizationId": org, "search": "peat OR peatland", "pageSize": 2},
+    {"relOrganizationId": org, "search": "peatland", "pageSize": 2, "cursor": "*"},
+    {"relOrganizationId": org, "search": "peatland", "pageSize": 2, "page": 1},
+    {"relOrganizationId": org, "title": "peatland", "pageSize": 2},
+]
+for t in tries:
     try:
-        b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=60).read().decode("utf-8", "replace")
-    except Exception as e:
-        return f"virhe {e}"
-    l = [h for h in dict.fromkeys(re.findall(r'href="(/projects/[^"?#]+_(?:en|de|fr))"', b)) if "practice-abstracts" not in h]
-    return f"{len(b)} {len(l)} {l[0][10:60] if l else ''} | viimeinen sivu: {max([int(x) for x in re.findall(r'[?&]page=(\d+)', b)] or [0])}"
-for p in (0, 5, 6, 7, 10, 11, 50, 300, 600):
-    for v in (f"search_en?page={p}", f"search_en?page={p}&x={p}", f"search_de?page={p}", f"search_fr?page={p}", f"search_en?page={p}&f%5B0%5D=project_type%3Aoperational_group_project"):
-        print(p, v[:40], "=>", first(C + v)); time.sleep(1.5)
+        d = get(OA, t, tries=1)
+        h = d.get("header") or {}
+        print("OK ", json.dumps(t, ensure_ascii=False), "numFound", h.get("numFound"), "nextCursor" in h, [r.get("mainTitle", "")[:60] for r in d.get("results") or []])
+    except urllib.error.HTTPError as e:
+        print("ERR", json.dumps(t, ensure_ascii=False), e.code, e.read()[:300])
