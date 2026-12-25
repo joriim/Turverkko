@@ -123,6 +123,10 @@ jobs:
       - name: Hakukattavuus tunnetuilla hankkeilla
         continue-on-error: true
         run: python scripts/kattavuus.py
+      - name: Poista edellinen ehdokashaara
+        # Actions ei saa päivittää haaraa, jonka historiaan tulisi työnkulkutiedostojen muutoksia; uusi haara luodaan mainista.
+        continue-on-error: true
+        run: git push origin --delete automaattihaku
       - name: Pull request
         continue-on-error: true  # jos Actions ei saa luoda PR:ää, tulokset jäävät haaraan automaattihaku
         uses: peter-evans/create-pull-request@v7

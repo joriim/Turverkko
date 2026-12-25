@@ -15,6 +15,7 @@ PAGE = "https://www.rtk.ee/toetuste-ulevaated-oigusaktid/ulevaade-toetatud-proje
 EE = re.compile(r"\bturba\w*|\bturvas\w*|\braba(de|d|s|l|st|le|ala|alad|alade|metsa\w*)?\b|\bsoo(d|de|ala|alad|alade|alal|st|s|le|metsa\w*|"
                 r"taim\w*|elupaik\w*|kooslus\w*|stik\w*|niidu\w*)?\b|\bmärgal\w*|\bmadalsoo\w*|\bsiirdesoo\w*|\bkõrgsoo\w*|\bpaludi\w*|"
                 r"\bmuld\w*|\bmulla\w*|\bpinnas\w*", re.I)
+PLACE = re.compile(r"\b(Raba|Turba|Turbas|Soo)\b(?! taastam)")  # isolla alkukirjaimella: paikannimi
 NAME_KEYS = ("Projekti nimi", "Projekti nimetus")
 SUM_KEYS = ("Projekti lühikokkuvõte", "Projekti eesmärk ja oodatavad või tegelikud saavutused")
 
@@ -63,6 +64,10 @@ def main():
                 name, summ = pick(d, *NAME_KEYS), pick(d, *SUM_KEYS)
                 blob = f"{name} {summ}"
                 if not name or not (EE.search(blob) or SCOPE.search(blob)) or EXCLUDE.search(blob):
+                    continue
+                if d.get("Toetuse saaja", "").strip() == "Eraisik":  # yksityishenkilöiden liittymä- ja remonttituet
+                    continue
+                if PLACE.search(name) and not EE.search(summ):  # Raba tn 5, Turba alevik: kadun- ja paikannimiä
                     continue
                 nr = d.get("Projekti number", "")
                 key = nr or fold(name)

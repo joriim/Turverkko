@@ -68,7 +68,8 @@ def screen(rows, src):
     """Palauttaa (pidettävät, hylätyt); hylätyt ovat (rivi, peruste) -pareja."""
     keep, rejected, seen = [], [], set()
     for r in rows:
-        key = (r["url"] or r["hanke_nimi"]).split("/sv/")[-1] if src != "6" else (r["lyhenne"] or r["hanke_nimi"])
+        # Osoite ei yksin kelpaa avaimeksi: osalla lähteistä (RTK) kaikilla riveillä on sama hakusivun osoite
+        key = (r["url"].split("/sv/")[-1], fold(r["hanke_nimi"])) if src != "6" else (r["lyhenne"] or r["hanke_nimi"])
         if key in seen:
             continue
         seen.add(key)
