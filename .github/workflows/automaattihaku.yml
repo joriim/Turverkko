@@ -119,6 +119,23 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         run: python scripts/haku/foerderkatalog.py
+      - name: EPA Research – Irlannin tutkimushankkeet (lähde 18)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python scripts/haku/epa.py
+      - name: SweCRIS – Ruotsin tutkimusrahoitus (lähde 10)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          SWECRIS_TOKEN: ${{ secrets.SWECRIS_TOKEN }}
+        run: python scripts/haku/swecris.py
+      - name: maainfo.ee – Viron AKIS-hankkeet (lähde 32)
+        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python scripts/haku/maainfo.py
       - name: ESfondi – Latvian EU-rahastot (lähde 14)
         if: ${{ !inputs.kokeilu }}
         continue-on-error: true
@@ -128,6 +145,9 @@ jobs:
         if: ${{ !inputs.kokeilu }}
         continue-on-error: true
         run: python scripts/haku/yhteisjulkaisut.py ${{ inputs.naytteet && '--nayte' || '' }}
+      - name: Seulonta ja hylättyjen kirjaus muistiin
+        if: ${{ !inputs.kokeilu }}
+        run: python scripts/haku/seulo.py --kirjaa
       - name: Hakukattavuus tunnetuilla hankkeilla
         if: ${{ !inputs.kokeilu }}
         run: python scripts/kattavuus.py
@@ -142,11 +162,14 @@ jobs:
           commit-message: "Automaattihaku: uudet hankeehdokkaat"
           title: "Automaattihaku: uudet hankeehdokkaat tarkistettavaksi"
           body: |
-            Viikoittainen automaattihaku avoimista rajapinnoista.
+            Viikoittainen automaattihaku avoimista rajapinnoista. Tämä PR ei muuta aineistoa.
 
+            - `hakulahteet/automaattihaku/ehdokkaat.md`: yhteenveto ja seulan läpäisseet ehdokkaat linkkeineen
+            - `hakulahteet/automaattihaku/*-<pvm>.csv`: samat ehdokkaat tuontimuodossa
+            - `hakulahteet/automaattihaku/kasitellyt.csv`: seulassa hylätyt on lisätty muistiin, eikä niitä ehdoteta uudelleen
             - `hakulahteet/automaattihaku/saavutettavuus.md`: mitkä lähteet vastasivat GitHubin palvelimelta
-            - `hakulahteet/automaattihaku/*-<pvm>.csv`: uudet ehdokkaat, joita ei vielä ole aineistossa
 
-            Tarkista rajaus ja siirrä hyväksytyt rivit kansioon `hakulahteet/tulokset/`
-            ([ohje](../blob/main/hakulahteet/automaattihaku/README.md)). Tämä PR ei muuta aineistoa.
+            Tarkista ehdokkaat, siirrä hyväksytyt rivit kansioon `hakulahteet/tulokset/`, lisää hylätyt tiedostoon
+            `kasitellyt.csv` (paatos = hylätty käsin) ja yhdistä PR
+            ([ohje](../blob/main/hakulahteet/automaattihaku/README.md)).
           labels: automaattihaku

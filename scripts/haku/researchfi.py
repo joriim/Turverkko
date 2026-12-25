@@ -75,7 +75,8 @@ def main():
         rows.append(dict(
             lahde="7", haettu=today, hakusana="automaattihaku: research.fi-hakuindeksi", hanke_nimi=name, lyhenne=s(p.get("funderProjectNumber")),
             maa="FI", alue="", rahasto="Kansallinen", ohjelmakausi=s(p.get("callProgrammeNameFi")) or s(p.get("callProgrammeNameEn")),
-            alku=s(p.get("fundingStartYear")), loppu=s(p.get("fundingEndDate"))[:10] or s(p.get("fundingEndYear")),
+            alku=s(p.get("fundingStartYear")),
+            loppu=(lambda e: "" if e[:4] < "2000" else e)(s(p.get("fundingEndDate"))[:10] or s(p.get("fundingEndYear"))),  # 1900 = puuttuva
             toteuttaja=orgs[0] if orgs else "", partnerit="; ".join(orgs[1:]), budjetti_eur=str(p.get("amount_in_EUR") or ""), eu_osuus_eur="",
             kuvaus=(desc[:1700] + f" Rahoittaja: {funder}; {kind}." + (" Henkilökohtainen apuraha." if personal and not orgs else ""))[:2000],
             tuotokset="", url=url))

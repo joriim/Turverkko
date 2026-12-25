@@ -1986,25 +1986,6 @@
    "rajaus": "turvemaa"
   },
   {
-   "id": "D-DE-SH-5a27",
-   "kind": "hanke",
-   "label": "Kooperative Moornutzung im Oldenburger Graben in Schleswig-Holstein - UMZOG",
-   "country": "DE-SH",
-   "fund": "EIP",
-   "period": "2023–27",
-   "eur_total": 499900,
-   "eur_eu": "",
-   "evidence_level": 1,
-   "ha_target": "",
-   "ha_realised": "",
-   "start": 2024,
-   "end": "",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "auto_themes": true,
-   "imported_from": "20-dvs-2026-12-08-seulottu.csv",
-   "rajaus": "turvemaa"
-  },
-  {
    "id": "V-EE-8de1",
    "kind": "hanke",
    "label": "\"Kasvuhoonegaaside heitkoguste inventuuri uuringud riikliku aruandluse täitmiseks metsavarise ja -mulla osas\"",
@@ -2689,6 +2670,25 @@
    "rajaus": "maaperä"
   },
   {
+   "id": "S-EE-dccd",
+   "kind": "hanke",
+   "label": "Kasvuhoonegaaside vood märgalades lokaalsest globaalseni – kliima soojenemise ja maakasutuse mõju",
+   "country": "EE",
+   "fund": "Kansallinen",
+   "period": "Personaalse uurimistoetuse rühmagrant (PRG)",
+   "eur_total": 1241375,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2023,
+   "url": "https://www.etis.ee/Portal/Projects/Display/bde5b042-b973-48d2-8452-979771b12774",
+   "auto_themes": true,
+   "imported_from": "33-etis-2026-12-21.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "V-EE-d59e",
    "kind": "hanke",
    "label": "Kasvukoha süsinikubilansi dünaamika lageraie järgselt",
@@ -3259,6 +3259,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "S-EE-5648",
+   "kind": "hanke",
+   "label": "Meetme 8.1 tulemuste hindamise metoodika välja töötamine: Sooelupaikade sihttaastamise tulemuslikkuse hindamise metoodika ja tulemuslikkuse seire kava koostamine.",
+   "country": "EE",
+   "fund": "Kansallinen",
+   "period": "Kliimaministeerium",
+   "eur_total": 16400,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2019,
+   "url": "https://www.etis.ee/Portal/Projects/Display/709de570-f3a1-4404-b745-49df3e143071",
+   "auto_themes": true,
+   "imported_from": "33-etis-2026-12-21.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "V-EE-bff8",
    "kind": "hanke",
    "label": "Melioreeritud turbamaardlate kasutusvõimaluste hindamine. Pilootprojekt",
@@ -3427,6 +3446,25 @@
    "url": "https://kik.ee/et/projektid/muraka-soostiku-servaala-veereziimi-ja-sooelupaikade-taastamine",
    "auto_themes": true,
    "imported_from": "11-kik-2026-11-03.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "S-EE-750f",
+   "kind": "hanke",
+   "label": "Märgalade taastamise optimeerimine ja majandamise strateegiate arendamine süsiniku sidumiseks atmosfäärist",
+   "country": "EE",
+   "fund": "Kansallinen",
+   "period": "Personaalse uurimistoetuse stardigrant (PSG)",
+   "eur_total": 677000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.etis.ee/Portal/Projects/Display/abb14d11-f340-42fc-857a-c026d4fa1ad0",
+   "auto_themes": true,
+   "imported_from": "33-etis-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -4301,6 +4339,25 @@
    "url": "https://www.etis.ee/Portal/Projects/Display/8b4e1139-2d3f-4ce3-aae8-49c6e2e59040",
    "auto_themes": true,
    "imported_from": "33-etis-2026-12-08-seulottu.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "S-EE-87a7",
+   "kind": "hanke",
+   "label": "Tillniidu looduskaitseala loodusliku veerežiimi taastamise hinnang",
+   "country": "EE",
+   "fund": "Kansallinen",
+   "period": "Riiklikud sihtasutused ja ametid",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2024,
+   "url": "https://www.etis.ee/Portal/Projects/Display/31c177d6-c3eb-4c4d-b40e-a4312662d96d",
+   "auto_themes": true,
+   "imported_from": "33-etis-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -5532,7 +5589,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2023,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/71478",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -5669,6 +5726,25 @@
    "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11668",
    "auto_themes": false,
    "imported_from": "5-eura2021-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "R-FI-cfa8",
+   "kind": "hanke",
+   "label": "ENNOS - Ennallistamisosaamisen oppimisympäristö investointihanke",
+   "country": "FI",
+   "fund": "JTF",
+   "period": "2021–27",
+   "eur_total": 86275,
+   "eur_eu": "",
+   "evidence_level": 3,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2027,
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11669",
+   "auto_themes": true,
+   "imported_from": "5-eura2021-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -5950,7 +6026,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/80081",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -5992,6 +6068,25 @@
    "url": "https://maaseutuverkosto.fi/hankkeet/hiiliviljelyn-portaat-koulutushanke-2/",
    "auto_themes": true,
    "imported_from": "6-maaseutu-2026-12-08-seulottu.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "M-FI-405d",
+   "kind": "hanke",
+   "label": "Huomio soihin! Kosteikkometsätalouden pilotti",
+   "country": "FI",
+   "fund": "MSR",
+   "period": "Euroopan maaseuturahasto 2023–2027",
+   "eur_total": 357928,
+   "eur_eu": 153909,
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2029,
+   "url": "https://maaseutuverkosto.fi/hankkeet/huomio-soihin-kosteikkometsatalouden-pilotti-2/",
+   "auto_themes": true,
+   "imported_from": "6-maaseutu-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -6372,6 +6467,25 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7441313",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "R-FI-8ebb",
+   "kind": "hanke",
+   "label": "Kosteikko Soinin Konttisuolle",
+   "country": "FI",
+   "fund": "JTF",
+   "period": "2021–27",
+   "eur_total": 15225,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2026,
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11639",
+   "auto_themes": true,
+   "imported_from": "5-eura2021-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -7622,7 +7736,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2025,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/82307",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -7800,6 +7914,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "M-FI-5e8d",
+   "kind": "hanke",
+   "label": "Suometsien hoidon ilmasto- ja vesistöviisaat ratkaisut Pohjois-Karjalassa (SUOPOKA)",
+   "country": "FI",
+   "fund": "MSR",
+   "period": "Euroopan maaseuturahasto 2023–2027",
+   "eur_total": 322820,
+   "eur_eu": 138813,
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://maaseutuverkosto.fi/hankkeet/suometsien-hoidon-ilmasto-ja-vesistoviisaat-ratkaisut-pohjois-karjalassa-suopoka-2/",
+   "auto_themes": true,
+   "imported_from": "6-maaseutu-2026-12-21.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "M-FI-0c06",
    "kind": "hanke",
    "label": "Suometsien puunkorjuun uudet tuulet",
@@ -7835,6 +7968,25 @@
    "url": "https://maaseutu.fi/?s=Suometsiin%20liittyv%C3%A4n%20tiedon%20lis%C3%A4%C3%A4minen%20ja%20osaamisen%20parantaminen",
    "auto_themes": true,
    "imported_from": "6-maaseutu-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "R-FI-d2d0",
+   "kind": "hanke",
+   "label": "Suonpohjien ennallistamista ja vesistökunnostusta Länsi-Suomessa - SuoVesi",
+   "country": "FI",
+   "fund": "JTF",
+   "period": "2021–27",
+   "eur_total": 1205306,
+   "eur_eu": "",
+   "evidence_level": 3,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2027,
+   "end": 2030,
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11902",
+   "auto_themes": true,
+   "imported_from": "5-eura2021-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -8066,6 +8218,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "R-FI-35fb",
+   "kind": "hanke",
+   "label": "TeOs Tekijöitä osaaviksi ennallistajiksi",
+   "country": "FI",
+   "fund": "JTF",
+   "period": "2021–27",
+   "eur_total": 216211,
+   "eur_eu": "",
+   "evidence_level": 3,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2027,
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11362",
+   "auto_themes": true,
+   "imported_from": "5-eura2021-2026-12-21.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "A-FI-5a0a5772",
    "kind": "hanke",
    "label": "Testate amoeba communities as proxy for boreal peatland ecological state",
@@ -8196,6 +8367,25 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q3754206",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "M-FI-d803",
+   "kind": "hanke",
+   "label": "Torvmarksskog för framtiden – Suometsä tulevaisuutta varten",
+   "country": "FI",
+   "fund": "MSR",
+   "period": "Euroopan maaseuturahasto 2023–2027",
+   "eur_total": 182340,
+   "eur_eu": 78406,
+   "evidence_level": 3,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://maaseutuverkosto.fi/hankkeet/torvmarksskog-for-framtiden-suometsa-tulevaisuutta-varten-2/",
+   "auto_themes": true,
+   "imported_from": "6-maaseutu-2026-12-21.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -8933,7 +9123,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/86058",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -8952,7 +9142,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/85812",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -8971,7 +9161,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/85486",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -8990,7 +9180,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/85827",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -9009,7 +9199,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2025,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/87422",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -9028,7 +9218,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2024,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/85977",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -9047,7 +9237,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2025,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/87687",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -9066,7 +9256,7 @@
    "ha_target": "",
    "ha_realised": "",
    "start": 2022,
-   "end": 1900,
+   "end": "",
    "url": "https://research.fi/fi/results/funding/76737",
    "auto_themes": true,
    "imported_from": "7-research-fi-2026-12-08-seulottu.csv",
@@ -9111,6 +9301,196 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "P-IE-fd2b",
+   "kind": "hanke",
+   "label": "A framework for the restoration of degraded peatlands",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 347807,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2018,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/a-framework-for-the-restoration-of-degraded-peatlands.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-d283",
+   "kind": "hanke",
+   "label": "A new isotopic method to reveal blanket bog drought resilience: DRYPEAT (Deuterium-excess Reconstruction to Yield Peatland Evaporation, Aridity, and Transpiration)",
+   "country": "IE",
+   "fund": "Kansallinen – Taighde Éireann-Research Ireland",
+   "period": "2021–27",
+   "eur_total": 690535,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2028,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/a-new-isotopic-method-to-reveal-blanket-bog-drought-resilience-drypeat-deuterium-excess-reconstruction-to-yield-peatland-evaporation-aridity-and-transpiration.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-e873",
+   "kind": "hanke",
+   "label": "AGRI-SOC: Evaluating Land Use and Land Management Impacts on Soil organic Carbon in Irish Agricultural Systems",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food & the Marine",
+   "period": "",
+   "eur_total": 598052,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2020,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/agri-soc-evaluating-land-use-and-land-management-impacts-on-soil-organic-carbon-in-irish-agricultural-systems.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "maaperä"
+  },
+  {
+   "id": "P-IE-3792",
+   "kind": "hanke",
+   "label": "AUGER: peAtland properties inflUencing greenhouse Gas Emissions and Removals",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 299956,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2019,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/auger-peatland-properties-influencing-greenhouse-gas-emissions-and-removals.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-46d7",
+   "kind": "hanke",
+   "label": "Advanced Integrated Measurements and Modelling Approaches for Predicting Carbon Emissions and Removals from Irish Peatlands",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency (EPA)",
+   "period": "2021–27",
+   "eur_total": 611465,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2029,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/advanced-integrated-measurements-and-modelling-approaches-for-predicting-carbon-emissions-and-removals-from-irish-peatlands.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-9a12",
+   "kind": "hanke",
+   "label": "All-Ireland, AI-enhanced Peatland Monitoring Platform (AI2Peat): Combining Artificial and Human Intelligence to Combat Climate Change at National Scale",
+   "country": "IE",
+   "fund": "Kansallinen – Taighde Éireann-Research Ireland",
+   "period": "2021–27",
+   "eur_total": 644330,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2025,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/all-ireland-ai-enhanced-peatland-monitoring-platform-ai2peat-combining-artificial-and-human-intelligence-to-combat-climate-change-at-national-scale.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-81ff",
+   "kind": "hanke",
+   "label": "Analysis of terrestrial methane emissions and impacts of peatland restoration on Ireland’s Carbon Cycle",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "2021–27",
+   "eur_total": 290597,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2025,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/analysis-of-terrestrial-methane-emissions-and-impacts-of-peatland-restoration-on-irelandas-carbon-cycle.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-55a4",
+   "kind": "hanke",
+   "label": "Assessing Peatland Emissions of Nitrous Oxide",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "2021–27",
+   "eur_total": 394192,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/assessing-peatland-emissions-of-nitrous-oxide.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-94a8",
+   "kind": "hanke",
+   "label": "Assessment of Agricultural Activity on Drained Organic Soils",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 58894,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2014,
+   "end": 2014,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/assessment-of-agricultural-activity-on-drained-organic-soils.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-24cf",
+   "kind": "hanke",
+   "label": "BeyondPeat",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 1692446,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/beyondpeat.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "E-IE-e6ef",
    "kind": "hanke",
    "label": "Blackstairs farming Futures (BFF) Sustainable farming project in the Blackstairs Mountains",
@@ -9127,6 +9507,25 @@
    "url": "https://eu-cap-network.ec.europa.eu/projects/blackstairs-farming-futures-bff-sustainable-farming-project-blackstairs-mountains_en",
    "auto_themes": false,
    "imported_from": "2-eu-cap-network-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-96f7",
+   "kind": "hanke",
+   "label": "Building on Tellus: Preliminary Investigations into Geochemical Processes occurring in Connemara Blanket Bogs",
+   "country": "IE",
+   "fund": "Kansallinen – Geological Survey Of Ireland (GSI)",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2018,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/building-on-tellus-preliminary-investigations-into-geochemical-processes-occurring-in-connemara-blanket-bogs.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -9206,6 +9605,158 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "P-IE-ae56",
+   "kind": "hanke",
+   "label": "Dataspace for Empowered Monitoring of Peatland Stability and Climate Resilience in Ireland",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency (EPA)",
+   "period": "2021–27",
+   "eur_total": 494999,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2028,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/dataspace-for-empowered-monitoring-of-peatland-stability--and-climate-resilience-in-ireland.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-095a",
+   "kind": "hanke",
+   "label": "Enhanced understanding of CarbOn and groundWAter Dynamics in European peatlands and their related ecosystem services",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency (EPA)",
+   "period": "2021–27",
+   "eur_total": 149361,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/enhanced-understanding-of-carbon-and-groundwater-dynamics-in-european-peatlands-and-their-related-ecosystem-services.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-a8df",
+   "kind": "hanke",
+   "label": "Evaluation of a peatland restoration project using nematodes and their communities as environmental indicators",
+   "country": "IE",
+   "fund": "Kansallinen – Irish Research Council",
+   "period": "2021–27",
+   "eur_total": 99513,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2024,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/evaluation-of-a-peatland-restoration-project-using-nematodes-and-their-communities-as-environmental-indicators.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-9724",
+   "kind": "hanke",
+   "label": "Facilitating water table management on carbon rich soils",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 250000,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2025,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/facilitating-water-table-management-on-carbon-rich-soils.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-57c8",
+   "kind": "hanke",
+   "label": "Fen conservation, restoration and ecosystem services",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency (EPA)",
+   "period": "2021–27",
+   "eur_total": 659820,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2029,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/fen-conservation-restoration-and-ecosystem-services.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-d706",
+   "kind": "hanke",
+   "label": "GSI-NPWS scientific assessment to determine the main contributing factors of three major peatland landslides in Donegal, Kerry and Leitrim",
+   "country": "IE",
+   "fund": "Kansallinen – National Parks and Wildlife Service",
+   "period": "",
+   "eur_total": 140000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2022,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/gsi-npws-scientific-assessment-to-determine-the-main-contributing-factors-of-three-major-peatland-landslides-in-donegal-kerry-and-leitrim.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-1883",
+   "kind": "hanke",
+   "label": "Greenhouse gas balances in rewetted peatland forests",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 73499,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2013,
+   "end": 2016,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/greenhouse-gas-balances-in-rewetted-peatland-forests.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-7e33",
+   "kind": "hanke",
+   "label": "Greenhouse gas emissions and sink potential of Irish peatlands",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 285109,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2013,
+   "end": 2015,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/greenhouse-gas-emissions-and-sink-potential-of-irish-peatlands.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "L-IE-ed33",
    "kind": "hanke",
    "label": "Improving ecosystem resilience & reducing nutrient pollution in Lough Carra, one of Europe's premier SAC marl lakes",
@@ -9263,6 +9814,101 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "P-IE-53bd",
+   "kind": "hanke",
+   "label": "Investigating the past climate influence on the carbon accumulation rates of Irish blanket bogs (PCARB)",
+   "country": "IE",
+   "fund": "Kansallinen – Science Foundation Ireland",
+   "period": "2021–27",
+   "eur_total": 570570,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/investigating-the-past-climate-influence-on-the-carbon-accumulation-rates-of-irish-blanket-bogs-pcarb.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-c5cd",
+   "kind": "hanke",
+   "label": "Irish Peatland Resilience to changing climate and increased frequency and severity of drought",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 298591,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2023,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/irish-peatland-resilience-to-changing-climate-and-increased-frequency-and-severity-of-drought.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-428b",
+   "kind": "hanke",
+   "label": "Management of peatland forests for climate, biodiversity and water quality",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 2746012,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2029,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/management-of-peatland-forests-for-climate-biodiversity-and-water-quality.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-870c",
+   "kind": "hanke",
+   "label": "Modelling and measuring agricultural management on peat soils to enhance removals and sequestration of carbon",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 1027290,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2028,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/modelling-and-measuring-agricultural-management-on-peat-soils-to-enhance-removals-and-sequestration-of-carbon.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-2f8b",
+   "kind": "hanke",
+   "label": "Natural colonisation of forest on post-industrial peatlands – implications for ecosystem services",
+   "country": "IE",
+   "fund": "Kansallinen – Irish Research Council",
+   "period": "2021–27",
+   "eur_total": 110000,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/natural-colonisation-of-forest-on-post-industrial-peatlands-a-implications-for-ecosystem-services.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "H-IE-9561",
    "kind": "hanke",
    "label": "PALUdiculture large-Scale DEMOnstrationS",
@@ -9279,6 +9925,44 @@
    "url": "https://cordis.europa.eu/project/id/101182338",
    "auto_themes": true,
    "imported_from": "23-cordis-2026-12-08-seulottu.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-c3d7",
+   "kind": "hanke",
+   "label": "Peat-Hub-Ireland",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "2021–27",
+   "eur_total": 83189,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2024,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/peat-hub-ireland.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-f273",
+   "kind": "hanke",
+   "label": "Peatlands - A New Conversation",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 12000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2015,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/peatlands---a-new-conversation.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -9301,6 +9985,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "P-IE-5fff",
+   "kind": "hanke",
+   "label": "Process&Policy - A Mechanistic simulation of Carbon GHG Dynamics&Inventories in Irish Upland Mire Dominated Catchments",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 90000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2020,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/processpolicy---a-mechanistic-simulation-of-carbon-ghg-dynamicsinventories-in-irish-upland-mire-dominated-catchments.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "L-IE-4ec5",
    "kind": "hanke",
    "label": "Protect and restore high ecological status waterbodies in Ireland",
@@ -9317,6 +10020,101 @@
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE18%20IPE/IE/000003",
    "auto_themes": true,
    "imported_from": "3-life-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-3073",
+   "kind": "hanke",
+   "label": "Proximal sensing for near real-time monitoring of soil organic carbon pools for climate smart management",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 809607,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2028,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/proximal-sensing-for-near-real-time-monitoring-of-soil-organic-carbon-pools-for-climate-smart-management.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "maaperä"
+  },
+  {
+   "id": "P-IE-fedf",
+   "kind": "hanke",
+   "label": "Quantification of Blanket Bog Ecosystem Services to Water (QUBBES)",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 330820,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2019,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/quantification-of-blanket-bog-ecosystem-services-to-water-qubbes.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-2bc0",
+   "kind": "hanke",
+   "label": "REWET – rewetting of agricultural peat soils (Teagasc)",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 595219,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2025,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/rewet.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-d7ac",
+   "kind": "hanke",
+   "label": "Re-wetting of Peatlands for Enhanced Restoration",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "2021–27",
+   "eur_total": 498338,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2026,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/re-wetting-of-peatlands-for-enhanced-restoration.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-4ba6",
+   "kind": "hanke",
+   "label": "RePeat",
+   "country": "IE",
+   "fund": "Kansallinen – Department of Agriculture, Food and the Marine",
+   "period": "2021–27",
+   "eur_total": 60000,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2024,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/repeat.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -9337,6 +10135,63 @@
    "auto_themes": true,
    "imported_from": "3-life-2026-11-24.csv",
    "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-296d",
+   "kind": "hanke",
+   "label": "Sensor Application to Peatland Hydrology in Remote Environments (SAPHIRE)",
+   "country": "IE",
+   "fund": "Kansallinen – Science Foundation Ireland",
+   "period": "2021–27",
+   "eur_total": 423055,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2025,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/sensor-application-to-peatland-hydrology-in-remote-environments-saphire.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-a83e",
+   "kind": "hanke",
+   "label": "Smart observations of management impacts on peatland function",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 497310,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2023,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/smart-observations-of-management-impacts-on-peatland-function.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-66f5",
+   "kind": "hanke",
+   "label": "Soil Organic carbon and Land Use Mapping (SOLUM)",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 299719,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2020,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/soil-organic-carbon-and-land-use-mapping-solum.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "maaperä"
   },
   {
    "id": "K-IE-d7ff",
@@ -9374,6 +10229,44 @@
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE22-IPN-IE-LIFE-SNS-Ireland/101103707",
    "auto_themes": true,
    "imported_from": "3-life-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-0e36",
+   "kind": "hanke",
+   "label": "Strategies to improve Water quality from Managed Peatlands",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 500503,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2023,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/strategies-to-improve-water-quality-from-managed-peatlands.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-0ad4",
+   "kind": "hanke",
+   "label": "Sustainable bogs: Challenges in transition",
+   "country": "IE",
+   "fund": "Kansallinen – Irish Research Council",
+   "period": "",
+   "eur_total": 48000,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2022,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/sustainable-bogs-challenges-in-transition.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -9431,6 +10324,63 @@
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE18%20IPE/IE/000002",
    "auto_themes": true,
    "imported_from": "3-life-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-34d9",
+   "kind": "hanke",
+   "label": "Vegetation diversity, water balance and carbon storage in Irish fen peatlands: Revealing spatial patterns and processes for climate mitigation",
+   "country": "IE",
+   "fund": "Kansallinen – Irish Research Council",
+   "period": "",
+   "eur_total": 19643,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2023,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/vegetation-diversity-water-balance-and-carbon-storage-in-irish-fen-peatlands-revealing-spatial-patterns-and-processes-for-climate-mitigation.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-4593",
+   "kind": "hanke",
+   "label": "Vulnerability Assessment of Peatlands: exploration of impacts and adaptation options in relation to climate change",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 150505,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2016,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/vulnerability-assessment-of-peatlands-exploration-of-impacts-and-adaptation-options-in-relation-to-climate-change.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "P-IE-23f1",
+   "kind": "hanke",
+   "label": "Water Management for Sustainable Use and Protection of Peatlands",
+   "country": "IE",
+   "fund": "Kansallinen – Environmental Protection Agency",
+   "period": "",
+   "eur_total": 148242,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2022,
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/water-management-for-sustainable-use-and-protection-of-peatlands.php",
+   "auto_themes": true,
+   "imported_from": "18-epa-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -9985,6 +10935,82 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "W-SE-d97a",
+   "kind": "hanke",
+   "label": "Användande av laserskanning (LiDAR) för att modellera produktionen av metan och koldioxid i nordliga myrar",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 311014,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2022,
+   "url": "https://www.vr.se/swecris?#/project/2016-00896_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-c452",
+   "kind": "hanke",
+   "label": "Att förutsäga hur återvätning av torvmarker påverkar vattenhushållning och vattenkvalitet",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 1505056,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2027,
+   "url": "https://www.vr.se/swecris?#/project/2022-02106_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-2889",
+   "kind": "hanke",
+   "label": "BALANS i Våtmarker: Balanserade åtgärder för lägre kol-läckage och naturvård samtidigt i våtmarker",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 542187,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2031,
+   "url": "https://www.vr.se/swecris?#/project/2025-02224_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-adfa",
+   "kind": "hanke",
+   "label": "Bättre koll på markkolet – förbättrade provtagnings- och analysmetoder för ökad precision i övervakningen av markkol",
+   "country": "SE",
+   "fund": "Kansallinen – Naturvårdsverket",
+   "period": "2021–27",
+   "eur_total": 408357,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2028,
+   "url": "https://www.vr.se/swecris?#/project/2024-00121_NV",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "maaperä"
+  },
+  {
    "id": "L-SE-53b2",
    "kind": "hanke",
    "label": "Circular Biomass Build Up",
@@ -10042,6 +11068,196 @@
    "rajaus": "maaperä"
   },
   {
+   "id": "W-SE-b123",
+   "kind": "hanke",
+   "label": "Dikning av torvmark för skogsbruk som en faktor bakom brunifiering av sötvatten - betydelsen av svampsamhällen",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 262054,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2027,
+   "url": "https://www.vr.se/swecris?#/project/2023-00826_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-f839",
+   "kind": "hanke",
+   "label": "Dränerade torvmarker, framtagande av specifika emissionsfaktorer för begränsning av växthusgasemissioner - att använda för åtgär",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 316827,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2016,
+   "end": 2018,
+   "url": "https://www.vr.se/swecris?#/project/2015-01287_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-d905",
+   "kind": "hanke",
+   "label": "Drönare och artificiell intelligens som hjälpmedel för att kvantifiera myrornas påverkan på den Arktiska markens kol",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "",
+   "eur_total": "",
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": "",
+   "url": "https://www.vr.se/swecris?#/project/2020-04854_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-a817",
+   "kind": "hanke",
+   "label": "Effekten av ökad CO2 halt i atmosfären på växters koldioxidupptag i tropiska skogar och nordliga torvmarker: Mätningar och modellering",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "2021–27",
+   "eur_total": 376278,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2024-05713_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-589b",
+   "kind": "hanke",
+   "label": "Effekter av askgödsling i skogar på dikade torvmarker",
+   "country": "SE",
+   "fund": "Kansallinen – Statens energimyndighet",
+   "period": "",
+   "eur_total": 85687,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2018,
+   "end": 2020,
+   "url": "https://www.vr.se/swecris?#/project/P39191-2_Energi",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-754d",
+   "kind": "hanke",
+   "label": "Effekter av kväve- och svaveldeposition och temperatur på mikrobiella samhällen och på funktionella mikrobiella grupper i en boreal, minerotrof myr - analys inom ett manipulerat långtidsexper",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "",
+   "eur_total": 280266,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2012,
+   "end": 2014,
+   "url": "https://www.vr.se/swecris?#/project/2011-04907_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-8e05",
+   "kind": "hanke",
+   "label": "Effekter av trädetablering på torvmarkers hydrologi och kolbalans – Laserablation och isotopanalyser av trädringar för högupplösande klimatdata",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "",
+   "eur_total": 290604,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2021,
+   "url": "https://www.vr.se/swecris?#/project/2016-04726_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-a323",
+   "kind": "hanke",
+   "label": "Effekter av återvätning av svenska torvmarker på bioackumulering av kvicksilver (Hg) i ekosystem nedströms: processkvantifiering med hjälp av stabila Hg-isotoper",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 544985,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2024-00770_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-356d",
+   "kind": "hanke",
+   "label": "Effektiva återvätningsåtgärder genom hydrologisk vattennivåplanering, övervakning och styrning (RemWat)",
+   "country": "SE",
+   "fund": "Kansallinen – Naturvårdsverket",
+   "period": "2021–27",
+   "eur_total": 361404,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2025-00069_NV",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-b9ed",
+   "kind": "hanke",
+   "label": "En handbok som visar hur vi bäst åtgärdar organogen mark från höga växthusgasemissioner till sänkor",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 707366,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2019-01991_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "J-SE-5a7e",
    "kind": "hanke",
    "label": "Fossil-free growing media",
@@ -10061,6 +11277,120 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "W-SE-c2fc",
+   "kind": "hanke",
+   "label": "Förbättrad förståelse för kol och grundvattendynamik i Europa torvmarker och deras relaterade ekosystemtjänster (ECO-WADE)",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 302580,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2028,
+   "url": "https://www.vr.se/swecris?#/project/2024-00992_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-a78a",
+   "kind": "hanke",
+   "label": "Förvaltning av torvtäckt skogsmark med avseende på klimat och biodiversitet",
+   "country": "SE",
+   "fund": "Kansallinen – Statens energimyndighet",
+   "period": "",
+   "eur_total": 307992,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2011,
+   "end": 2015,
+   "url": "https://www.vr.se/swecris?#/project/P35273-1_Energi",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-811c",
+   "kind": "hanke",
+   "label": "Geofysisk och hydrogeologisk övervakning av grundvattendynamik vid återvätning av ett skogsekosystem (GeoHydås)",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 542091,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2031,
+   "url": "https://www.vr.se/swecris?#/project/2025-02104_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-c329",
+   "kind": "hanke",
+   "label": "Hotade subarktiska palsmyrar: ny integrerad metod för att kartlägga och förstå permafrostens nedbrytningsmekanismer",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 261274,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2026,
+   "url": "https://www.vr.se/swecris?#/project/2022-00959_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-d03c",
+   "kind": "hanke",
+   "label": "Hur påverkas flödet av växthusgaser i beskogade torvmarker av dikning och dikesrensning?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 309701,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2020,
+   "url": "https://www.vr.se/swecris?#/project/2016-01289_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-8a5e",
+   "kind": "hanke",
+   "label": "Hur ser förutsättningarna för bildning och konsumtion av metan ut i återskapad våtmark jämfört med naturliga våtmarker?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 295588,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2025,
+   "url": "https://www.vr.se/swecris?#/project/2020-01436_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "L-SE-1410",
    "kind": "hanke",
    "label": "Improving connectivity, hydrology, habitats and water resilience in aquatic ecosystems",
@@ -10077,6 +11407,44 @@
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE23-NAT-SE-Improve-Aquatic-LIFE/101148230",
    "auto_themes": true,
    "imported_from": "3-life-2026-11-24.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-c047",
+   "kind": "hanke",
+   "label": "Inside the black box: förstå stabiliteten av växthusgaser lagrade i norliga myrar",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet ja Formas",
+   "period": "",
+   "eur_total": 396579,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2023,
+   "url": "https://www.vr.se/swecris?#/project/2019-06269_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-eb79",
+   "kind": "hanke",
+   "label": "Kan nuvarande förlust av kvicksilver föroreningar från torvmark till atmosfären förklaras med hjälp av den sammansättning av kvicksilver isotoper och koncentrationer längs torvprofilerna",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "",
+   "eur_total": 237981,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2022,
+   "url": "https://www.vr.se/swecris?#/project/2018-04695_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -10137,6 +11505,158 @@
    "rajaus": "maaperä"
   },
   {
+   "id": "W-SE-4d9f",
+   "kind": "hanke",
+   "label": "Kvantifiering av torvmarkmedierade återkopplingar till klimatsystemet",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 286126,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2019-01151_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-c7cf",
+   "kind": "hanke",
+   "label": "Långsiktig uppföljning av restaurering av våtmarker – effekter på hydrologi, biodiversitet, vattenkvalitet, och växthusgasbalans",
+   "country": "SE",
+   "fund": "Kansallinen – Naturvårdsverket",
+   "period": "2021–27",
+   "eur_total": 78702,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2025,
+   "url": "https://www.vr.se/swecris?#/project/2024-00013_NV",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-b542",
+   "kind": "hanke",
+   "label": "MOSS - Återställnings och bevarandestrategier för trädbevuxna torvmarksekosystem",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 352495,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2026,
+   "url": "https://www.vr.se/swecris?#/project/2020-00936_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-4376",
+   "kind": "hanke",
+   "label": "Metanemissioner från nordliga myrar",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "2021–27",
+   "eur_total": 319196,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2018-03966_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-2736",
+   "kind": "hanke",
+   "label": "Metanutsläpp från arktiska torvmarker: att korsa ett Rubicon av 0 ºC",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "",
+   "eur_total": 263780,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2013,
+   "end": 2015,
+   "url": "https://www.vr.se/swecris?#/project/2012-04906_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-2cc3",
+   "kind": "hanke",
+   "label": "Mobilisering av kvicksilver från nedbrytande torvmarker i permafrostområden",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 262410,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2027,
+   "url": "https://www.vr.se/swecris?#/project/2023-01561_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-7cab",
+   "kind": "hanke",
+   "label": "Moståndskraftiga ekosystem i Sverige; kan vi främja hållbarhet genom hyggesfritt skogsbruk och återvätning av våtmarker",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 518594,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2024,
+   "end": 2027,
+   "url": "https://www.vr.se/swecris?#/project/2023-02436_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-8dbc",
+   "kind": "hanke",
+   "label": "Mätning av framgången med återvåtning av skogar för fladdermuspopulationer.",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 478877,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2030,
+   "url": "https://www.vr.se/swecris?#/project/2025-00439_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "H-SE-aaec",
    "kind": "hanke",
    "label": "Northern Peatlands in the face of climate warming and abrupt changes",
@@ -10153,6 +11673,101 @@
    "url": "https://cordis.europa.eu/project/id/101224813",
    "auto_themes": true,
    "imported_from": "23-cordis-2026-12-08-seulottu.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-6e4a",
+   "kind": "hanke",
+   "label": "PEATWISE Uthålligt nyttjande av dränerade torvmarker i en biobaserad ekonomi: Utveckling av förbättrade utvärderingsmetoder och hållbara tekniker för att minimera växthusgasavgången",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 265871,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2017,
+   "end": 2021,
+   "url": "https://www.vr.se/swecris?#/project/2017-01748_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-69a6",
+   "kind": "hanke",
+   "label": "PREWET: Minimera påverkan av återvätning av torvmarker på nedströms primärproduktion och algsammansättning",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 450134,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2025,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2024-00491_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-94c3",
+   "kind": "hanke",
+   "label": "REWET – Restaurera våtmarker för att minska växthusgaser och gynna biologisk mångfald",
+   "country": "SE",
+   "fund": "Kansallinen – Naturvårdsverket",
+   "period": "2021–27",
+   "eur_total": 361458,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2025-00038_NV",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-f325",
+   "kind": "hanke",
+   "label": "Restaurering av avslutade torvtäkter genom återvätning",
+   "country": "SE",
+   "fund": "Kansallinen – Statens energimyndighet",
+   "period": "",
+   "eur_total": 542123,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2011,
+   "end": 2018,
+   "url": "https://www.vr.se/swecris?#/project/P7494-6_Energi",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-c1e6",
+   "kind": "hanke",
+   "label": "Restaurering eller dikesrensning: Hur ska igenväxande skogsmarksdiken hanteras för att minimera påverkan på vattenkvaliten?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 295668,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2021,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2020-01372_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -10194,6 +11809,25 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "W-SE-fd26",
+   "kind": "hanke",
+   "label": "Shedding light on the dark reduction mobilizing mercury in peat acrotelm",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "2021–27",
+   "eur_total": 366900,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2026,
+   "url": "https://www.vr.se/swecris?#/project/2021-04168_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "J-SE-50cf",
    "kind": "hanke",
    "label": "Svensk klimatkompensation - jordbruket som kolsänka",
@@ -10232,6 +11866,120 @@
    "rajaus": "turvemaa"
   },
   {
+   "id": "W-SE-7783",
+   "kind": "hanke",
+   "label": "Tinande permafrost: Hur påverkas subarktiska torvmarker av klimatförändringar?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 364569,
+   "eur_eu": "",
+   "evidence_level": 2,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2015,
+   "end": 2017,
+   "url": "https://www.vr.se/swecris?#/project/2014-00562_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-bd84",
+   "kind": "hanke",
+   "label": "Tormarker med permafrost under komplexa klimatscenarier: kollaps, resiliens eller stabilitet? (PRISE)",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "2021–27",
+   "eur_total": 313622,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2027,
+   "url": "https://www.vr.se/swecris?#/project/2022-04839_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-fa68",
+   "kind": "hanke",
+   "label": "Uppföljning av försök med asktillförsel i äldre dikade torvmarksskogar",
+   "country": "SE",
+   "fund": "Kansallinen – Statens energimyndighet",
+   "period": "",
+   "eur_total": 30609,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2014,
+   "end": 2015,
+   "url": "https://www.vr.se/swecris?#/project/P39191-1_Energi",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-b734",
+   "kind": "hanke",
+   "label": "Utvecklingsbanor av biologisk mångfald efter torvmarksrestaurering",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 541873,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2030,
+   "url": "https://www.vr.se/swecris?#/project/2025-00877_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-89f1",
+   "kind": "hanke",
+   "label": "Vad är den totala klimatpåverkan vid restaurering av dikad beskogad torvmark i den boreala delen av Sverige?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 376188,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2022,
+   "end": 2026,
+   "url": "https://www.vr.se/swecris?#/project/2021-00611_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-4bd3",
+   "kind": "hanke",
+   "label": "Vidareutveckling av modeller för myrarnas kolbalans genom assimilering av data med hög tidsupplösning på olika kolflöden samt växters fenologi",
+   "country": "SE",
+   "fund": "Kansallinen – Vetenskapsrådet",
+   "period": "2021–27",
+   "eur_total": 351175,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2020,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2019-04676_VR",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
    "id": "J-SE-a3d4",
    "kind": "hanke",
    "label": "Vägval - odlingssystem på tre gårdar för jordhälsa, produktivitet och kolinlagring",
@@ -10249,6 +11997,25 @@
    "auto_themes": false,
    "imported_from": "9-jordbruksverket-eip-2026-11-02.csv",
    "rajaus": "maaperä"
+  },
+  {
+   "id": "W-SE-e3c9",
+   "kind": "hanke",
+   "label": "Växtindikatorer för restaurerade torvmarkers funktion och integritet",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 331757,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2026,
+   "end": 2030,
+   "url": "https://www.vr.se/swecris?#/project/2026-01232_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
   },
   {
    "id": "K-SE-be89",
@@ -10286,6 +12053,63 @@
    "url": "https://kohesio.ec.europa.eu/en/projects/Q4299111",
    "auto_themes": true,
    "imported_from": "1-kohesio-2026-11-02.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-b499",
+   "kind": "hanke",
+   "label": "Är våtmarksrestaurering ett effektivt sätt att minimera extremväder på vatten",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "2021–27",
+   "eur_total": 283310,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2024,
+   "url": "https://www.vr.se/swecris?#/project/2018-02840_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-7547",
+   "kind": "hanke",
+   "label": "Är återskapande av våtmark en effektiv åtgärd för att minska avgivningen av växthusgaser från dikad beskogad torvmark i mellersta och norra Sverige?",
+   "country": "SE",
+   "fund": "Kansallinen – Formas",
+   "period": "",
+   "eur_total": 282933,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2019,
+   "end": 2022,
+   "url": "https://www.vr.se/swecris?#/project/2018-00792_Formas",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
+   "rajaus": "turvemaa"
+  },
+  {
+   "id": "W-SE-0101",
+   "kind": "hanke",
+   "label": "Återvätning av skogliga våtmarker: strategier för implementering och anpassning till framtidens klimat",
+   "country": "SE",
+   "fund": "Kansallinen – Naturvårdsverket",
+   "period": "2021–27",
+   "eur_total": 1916495,
+   "eur_eu": "",
+   "evidence_level": 1,
+   "ha_target": "",
+   "ha_realised": "",
+   "start": 2023,
+   "end": 2029,
+   "url": "https://www.vr.se/swecris?#/project/2022-00110_NV",
+   "auto_themes": true,
+   "imported_from": "10-swecris-2026-12-25.csv",
    "rajaus": "turvemaa"
   },
   {
@@ -11274,46 +13098,6 @@
    "label": "Niedersächsische Rasenkulturen NIRA GmbH & Co. KG",
    "country": "DE-NI",
    "org_type": "yritys",
-   "ror": ""
-  },
-  {
-   "id": "fachhochschule-kiel",
-   "kind": "organisaatio",
-   "label": "Fachhochschule Kiel",
-   "country": "DE-SH",
-   "org_type": "amk",
-   "ror": ""
-  },
-  {
-   "id": "bearbeitungsgebietsverband-wagrien-fehma",
-   "kind": "organisaatio",
-   "label": "Bearbeitungsgebietsverband Wagrien-Fehmarn",
-   "country": "DE-SH",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "wasser-und-bodenverband-oldenburg",
-   "kind": "organisaatio",
-   "label": "Wasser- und Bodenverband Oldenburg",
-   "country": "DE-SH",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "kreisbauernverband-ostholstein-lubeck",
-   "kind": "organisaatio",
-   "label": "Kreisbauernverband Ostholstein-Lübeck",
-   "country": "DE-SH",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "naturschutzbegleitung",
-   "kind": "organisaatio",
-   "label": "Naturschutzbegleitung",
-   "country": "DE-SH",
-   "org_type": "viranomainen",
    "ror": ""
   },
   {
@@ -12461,6 +14245,14 @@
    "ror": ""
   },
   {
+   "id": "kehittamis-ja-hallintokeskus",
+   "kind": "organisaatio",
+   "label": "kehittämis- ja hallintokeskus",
+   "country": "FI",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "ruotsin-maataloustieteellinen-yliopisto-",
    "kind": "organisaatio",
    "label": "Ruotsin maataloustieteellinen yliopisto SLU",
@@ -12701,6 +14493,30 @@
    "ror": ""
   },
   {
+   "id": "university-of-dublin",
+   "kind": "organisaatio",
+   "label": "University of Dublin",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "atlantic-technological-university",
+   "kind": "organisaatio",
+   "label": "Atlantic Technological University",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "university-of-limerick",
+   "kind": "organisaatio",
+   "label": "University of Limerick",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
    "id": "blackstairs-farming-group",
    "kind": "organisaatio",
    "label": "Blackstairs Farming Group",
@@ -12765,6 +14581,22 @@
    "ror": ""
   },
   {
+   "id": "south-east-technological-university",
+   "kind": "organisaatio",
+   "label": "South East Technological University",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "fehily-timoney-and-co",
+   "kind": "organisaatio",
+   "label": "Fehily & Timoney and Co.",
+   "country": "IE",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
    "id": "mayo-county-council",
    "kind": "organisaatio",
    "label": "Mayo County Council",
@@ -12813,6 +14645,22 @@
    "ror": ""
   },
   {
+   "id": "maynooth-university",
+   "kind": "organisaatio",
+   "label": "Maynooth University",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "university-of-birmingham",
+   "kind": "organisaatio",
+   "label": "University of Birmingham",
+   "country": "IE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
    "id": "fh-media-consulting",
    "kind": "organisaatio",
    "label": "Fh Media Consulting",
@@ -12850,6 +14698,14 @@
    "label": "Peatland Finance Ireland Clg",
    "country": "IE",
    "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "technological-university-dublin",
+   "kind": "organisaatio",
+   "label": "Technological University Dublin",
+   "country": "IE",
+   "org_type": "yliopisto",
    "ror": ""
   },
   {
@@ -12914,6 +14770,14 @@
    "label": "Clare Local Development Company CLG",
    "country": "IE",
    "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "queen-s-university-belfast",
+   "kind": "organisaatio",
+   "label": "Queen's University Belfast",
+   "country": "IE",
+   "org_type": "yliopisto",
    "ror": ""
   },
   {
@@ -13469,6 +15333,14 @@
    "ror": ""
   },
   {
+   "id": "uppsala-universitet",
+   "kind": "organisaatio",
+   "label": "Uppsala universitet",
+   "country": "SE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
    "id": "green-landscaping-group",
    "kind": "organisaatio",
    "label": "Green Landscaping Group",
@@ -13498,6 +15370,38 @@
    "label": "KTH Royal Institute of Technology",
    "country": "SE",
    "org_type": "tutkimuslaitos",
+   "ror": ""
+  },
+  {
+   "id": "goteborgs-universitet",
+   "kind": "organisaatio",
+   "label": "Göteborgs universitet",
+   "country": "SE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "umea-universitet",
+   "kind": "organisaatio",
+   "label": "Umeå universitet",
+   "country": "SE",
+   "org_type": "yliopisto",
+   "ror": ""
+  },
+  {
+   "id": "energiforsk",
+   "kind": "organisaatio",
+   "label": "Energiforsk",
+   "country": "SE",
+   "org_type": "viranomainen",
+   "ror": ""
+  },
+  {
+   "id": "linkopings-universitet",
+   "kind": "organisaatio",
+   "label": "Linköpings universitet",
+   "country": "SE",
+   "org_type": "yliopisto",
    "ror": ""
   },
   {
@@ -13765,14 +15669,6 @@
    "ror": ""
   },
   {
-   "id": "kehittamis-ja-hallintokeskus",
-   "kind": "organisaatio",
-   "label": "kehittämis- ja hallintokeskus",
-   "country": "FI",
-   "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
    "id": "mittetulundusuhing-arheovisioon",
    "kind": "organisaatio",
    "label": "Mittetulundusühing Arheovisioon",
@@ -13890,14 +15786,6 @@
    "label": "South Kerry Development Partnership CLG",
    "country": "EU",
    "org_type": "viranomainen",
-   "ror": ""
-  },
-  {
-   "id": "uppsala-universitet",
-   "kind": "organisaatio",
-   "label": "Uppsala Universitet",
-   "country": "EU",
-   "org_type": "yliopisto",
    "ror": ""
   },
   {
@@ -15609,33 +17497,6 @@
    "note": ""
   },
   {
-   "source": "D-DE-SH-5a27",
-   "target": "T2",
-   "kind": "teema",
-   "weight": 1.0,
-   "evidence": "",
-   "url": "",
-   "note": ""
-  },
-  {
-   "source": "D-DE-SH-5a27",
-   "target": "T3",
-   "kind": "teema",
-   "weight": 1.0,
-   "evidence": "",
-   "url": "",
-   "note": ""
-  },
-  {
-   "source": "D-DE-SH-5a27",
-   "target": "T8",
-   "kind": "teema",
-   "weight": 1.0,
-   "evidence": "",
-   "url": "",
-   "note": ""
-  },
-  {
    "source": "V-EE-8de1",
    "target": "T4",
    "kind": "teema",
@@ -16077,6 +17938,15 @@
    "note": ""
   },
   {
+   "source": "S-EE-dccd",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "V-EE-d59e",
    "target": "T6",
    "kind": "teema",
@@ -16410,6 +18280,15 @@
    "note": ""
   },
   {
+   "source": "S-EE-5648",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "V-EE-bff8",
    "target": "T4",
    "kind": "teema",
@@ -16502,6 +18381,24 @@
   {
    "source": "V-EE-9bf8",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "S-EE-750f",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "S-EE-750f",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -17060,6 +18957,15 @@
   {
    "source": "S-EE-4244",
    "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "S-EE-87a7",
+   "target": "T1",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -18255,6 +20161,24 @@
    "note": ""
   },
   {
+   "source": "R-FI-cfa8",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-cfa8",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "A-FI-d390",
    "target": "T6",
    "kind": "teema",
@@ -18536,6 +20460,33 @@
   {
    "source": "M-FI-30d7",
    "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-405d",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-405d",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-405d",
+   "target": "T8",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -18886,6 +20837,24 @@
   },
   {
    "source": "K-FI-6c73",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-8ebb",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-8ebb",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -20010,6 +21979,33 @@
    "note": ""
   },
   {
+   "source": "M-FI-5e8d",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-5e8d",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-5e8d",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "M-FI-0c06",
    "target": "T4",
    "kind": "teema",
@@ -20021,6 +22017,33 @@
   {
    "source": "M-FI-5dac",
    "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-d2d0",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-d2d0",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-d2d0",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -20262,6 +22285,42 @@
    "note": ""
   },
   {
+   "source": "R-FI-35fb",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-35fb",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-35fb",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "R-FI-35fb",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "A-FI-5a0a5772",
    "target": "T5",
    "kind": "teema",
@@ -20363,6 +22422,42 @@
   {
    "source": "K-FI-ceda",
    "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-d803",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-d803",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-d803",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "M-FI-d803",
+   "target": "T8",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21018,6 +23113,285 @@
    "note": ""
   },
   {
+   "source": "P-IE-fd2b",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-fd2b",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-fd2b",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d283",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d283",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-e873",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-e873",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-3792",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-3792",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-46d7",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-46d7",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-46d7",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-46d7",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9a12",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9a12",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9a12",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9a12",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-81ff",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-55a4",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-55a4",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-55a4",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-55a4",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-55a4",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-94a8",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-94a8",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-24cf",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "E-IE-e6ef",
    "target": "T2",
    "kind": "teema",
@@ -21029,6 +23403,33 @@
   {
    "source": "E-IE-e6ef",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-96f7",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-96f7",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-96f7",
+   "target": "T7",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21108,6 +23509,195 @@
    "note": ""
   },
   {
+   "source": "P-IE-ae56",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-ae56",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-ae56",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-ae56",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-095a",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a8df",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a8df",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a8df",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9724",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9724",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9724",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-9724",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-57c8",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-57c8",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d706",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-1883",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-1883",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-1883",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-7e33",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-7e33",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-7e33",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "L-IE-ed33",
    "target": "T2",
    "kind": "teema",
@@ -21146,6 +23736,132 @@
   {
    "source": "K-IE-0814",
    "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-53bd",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-53bd",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-c5cd",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-c5cd",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-428b",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-428b",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-428b",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-870c",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-870c",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-870c",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2f8b",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2f8b",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2f8b",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2f8b",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21198,6 +23914,42 @@
    "note": ""
   },
   {
+   "source": "P-IE-c3d7",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-c3d7",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-c3d7",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-f273",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "K-IE-7fa4",
    "target": "T2",
    "kind": "teema",
@@ -21216,6 +23968,42 @@
    "note": ""
   },
   {
+   "source": "P-IE-5fff",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-5fff",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-5fff",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-5fff",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "L-IE-4ec5",
    "target": "T5",
    "kind": "teema",
@@ -21225,6 +24013,132 @@
    "note": ""
   },
   {
+   "source": "P-IE-3073",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-3073",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-fedf",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-fedf",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2bc0",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2bc0",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-2bc0",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d7ac",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d7ac",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d7ac",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-d7ac",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-4ba6",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-4ba6",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-4ba6",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "L-IE-f155",
    "target": "T5",
    "kind": "teema",
@@ -21235,6 +24149,78 @@
   },
   {
    "source": "L-IE-f155",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-296d",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a83e",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a83e",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-a83e",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-66f5",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-66f5",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-66f5",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-66f5",
    "target": "T7",
    "kind": "teema",
    "weight": 1.0,
@@ -21281,6 +24267,51 @@
   {
    "source": "L-IE-b2a4",
    "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-0e36",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-0e36",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-0e36",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-0ad4",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-0ad4",
+   "target": "T8",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21335,6 +24366,132 @@
   {
    "source": "L-IE-d4a5",
    "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-34d9",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-34d9",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-34d9",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-34d9",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-4593",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-4593",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "P-IE-23f1",
+   "target": "T8",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -21936,6 +25093,69 @@
    "note": ""
   },
   {
+   "source": "W-SE-d97a",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c452",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-2889",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-2889",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-2889",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-adfa",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-adfa",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "L-SE-53b2",
    "target": "T3",
    "kind": "teema",
@@ -21990,8 +25210,350 @@
    "note": ""
   },
   {
+   "source": "W-SE-b123",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b123",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f839",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f839",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f839",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-d905",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-d905",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a817",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a817",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-589b",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-589b",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-754d",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-754d",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8e05",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a323",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a323",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a323",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-356d",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-356d",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b9ed",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b9ed",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b9ed",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b9ed",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "J-SE-5a7e",
    "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c2fc",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c2fc",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a78a",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-a78a",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-811c",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-811c",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-811c",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c329",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c329",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-d03c",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-d03c",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-d03c",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8a5e",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8a5e",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8a5e",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -22044,6 +25606,24 @@
    "note": ""
   },
   {
+   "source": "W-SE-c047",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-eb79",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "J-SE-b073",
    "target": "T2",
    "kind": "teema",
@@ -22100,6 +25680,132 @@
   {
    "source": "J-SE-2f3b",
    "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-4d9f",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-4d9f",
+   "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c7cf",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c7cf",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c7cf",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b542",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-4376",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-4376",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-2736",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-2cc3",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7cab",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7cab",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8dbc",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-8dbc",
+   "target": "T5",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -22118,6 +25824,150 @@
   {
    "source": "H-SE-aaec",
    "target": "T7",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-6e4a",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-6e4a",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-6e4a",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-6e4a",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-69a6",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-69a6",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-94c3",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-94c3",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-94c3",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f325",
+   "target": "T1",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f325",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f325",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f325",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-f325",
+   "target": "T8",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c1e6",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-c1e6",
+   "target": "T5",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -22153,6 +26003,15 @@
   },
   {
    "source": "L-SE-0893",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-fd26",
    "target": "T5",
    "kind": "teema",
    "weight": 1.0,
@@ -22188,6 +26047,123 @@
    "note": ""
   },
   {
+   "source": "W-SE-7783",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7783",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-bd84",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-fa68",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-fa68",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b734",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b734",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b734",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b734",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-89f1",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-89f1",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-89f1",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-4bd3",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
    "source": "J-SE-a3d4",
    "target": "T2",
    "kind": "teema",
@@ -22198,6 +26174,33 @@
   },
   {
    "source": "J-SE-a3d4",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-e3c9",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-e3c9",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-e3c9",
    "target": "T6",
    "kind": "teema",
    "weight": 1.0,
@@ -22217,6 +26220,96 @@
   {
    "source": "K-SE-8b1e",
    "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b499",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-b499",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7547",
+   "target": "T2",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7547",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7547",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-7547",
+   "target": "T6",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-0101",
+   "target": "T3",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-0101",
+   "target": "T4",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-0101",
+   "target": "T5",
+   "kind": "teema",
+   "weight": 1.0,
+   "evidence": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "source": "W-SE-0101",
+   "target": "T6",
    "kind": "teema",
    "weight": 1.0,
    "evidence": "",
@@ -24114,51 +28207,6 @@
    "note": "edunsaaja"
   },
   {
-   "source": "fachhochschule-kiel",
-   "target": "D-DE-SH-5a27",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "note": "partneri"
-  },
-  {
-   "source": "bearbeitungsgebietsverband-wagrien-fehma",
-   "target": "D-DE-SH-5a27",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "note": "partneri"
-  },
-  {
-   "source": "wasser-und-bodenverband-oldenburg",
-   "target": "D-DE-SH-5a27",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "note": "partneri"
-  },
-  {
-   "source": "kreisbauernverband-ostholstein-lubeck",
-   "target": "D-DE-SH-5a27",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "note": "partneri"
-  },
-  {
-   "source": "naturschutzbegleitung",
-   "target": "D-DE-SH-5a27",
-   "kind": "osallistuu",
-   "weight": 1.0,
-   "evidence": "lähde",
-   "url": "https://www.dvs-gap-netzwerk.de/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/?tx_eipagri_eipagri%5Baction%5D=projektDetail&tx_eipagri_eipagri%5BcomingFrom%5D=suche&tx_eipagri_eipagri%5Bcontroller%5D=EIPAgri&tx_eipagri_eipagri%5Blanguage%5D=de&tx_eipagri_eipagri%5BprojektId%5D=495&cHash=1dafc6257643036d560c6c55f688fdc1",
-   "note": "partneri"
-  },
-  {
    "source": "tallinna-ulikool",
    "target": "S-EE-34b1",
    "kind": "osallistuu",
@@ -24465,6 +28513,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "tartu-ulikool",
+   "target": "S-EE-dccd",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.etis.ee/Portal/Projects/Display/bde5b042-b973-48d2-8452-979771b12774",
+   "note": "edunsaaja"
+  },
+  {
    "source": "eesti-maaulikool",
    "target": "V-EE-d59e",
    "kind": "osallistuu",
@@ -24744,6 +28801,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "tallinna-ulikool",
+   "target": "S-EE-5648",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.etis.ee/Portal/Projects/Display/709de570-f3a1-4404-b745-49df3e143071",
+   "note": "edunsaaja"
+  },
+  {
    "source": "elf",
    "target": "V-EE-bff8",
    "kind": "osallistuu",
@@ -24840,6 +28906,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kik.ee/et/projektid/muraka-soostiku-servaala-veereziimi-ja-sooelupaikade-taastamine",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "tartu-ulikool",
+   "target": "S-EE-750f",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.etis.ee/Portal/Projects/Display/abb14d11-f340-42fc-857a-c026d4fa1ad0",
    "note": "edunsaaja"
   },
   {
@@ -25227,6 +29302,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://www.etis.ee/Portal/Projects/Display/8b4e1139-2d3f-4ce3-aae8-49c6e2e59040",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "tallinna-ulikool",
+   "target": "S-EE-87a7",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.etis.ee/Portal/Projects/Display/31c177d6-c3eb-4c4d-b40e-a4312662d96d",
    "note": "edunsaaja"
   },
   {
@@ -26589,6 +30673,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "lansirannikon-koulutus",
+   "target": "R-FI-cfa8",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11669",
+   "note": "edunsaaja"
+  },
+  {
    "source": "uef",
    "target": "A-FI-d390",
    "kind": "osallistuu",
@@ -26730,6 +30823,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://maaseutuverkosto.fi/hankkeet/hiiliviljelyn-portaat-koulutushanke-2/",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "luke",
+   "target": "M-FI-405d",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://maaseutuverkosto.fi/hankkeet/huomio-soihin-kosteikkometsatalouden-pilotti-2/",
    "note": "edunsaaja"
   },
   {
@@ -27018,6 +31120,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7441313",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "upm-kymmene",
+   "target": "R-FI-8ebb",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11639",
    "note": "edunsaaja"
   },
   {
@@ -28066,6 +32177,15 @@
   },
   {
    "source": "metsakeskus",
+   "target": "M-FI-5e8d",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://maaseutuverkosto.fi/hankkeet/suometsien-hoidon-ilmasto-ja-vesistoviisaat-ratkaisut-pohjois-karjalassa-suopoka-2/",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "metsakeskus",
    "target": "M-FI-0c06",
    "kind": "osallistuu",
    "weight": 1.0,
@@ -28080,6 +32200,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://maaseutu.fi/?s=Suometsiin%20liittyv%C3%A4n%20tiedon%20lis%C3%A4%C3%A4minen%20ja%20osaamisen%20parantaminen",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "kehittamis-ja-hallintokeskus",
+   "target": "R-FI-d2d0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11902",
    "note": "edunsaaja"
   },
   {
@@ -28308,6 +32437,24 @@
    "note": "edunsaaja"
   },
   {
+   "source": "jyvaskylan-ammattikorkeakoulu",
+   "target": "R-FI-35fb",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11362",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "tyotehoseura",
+   "target": "R-FI-35fb",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://eura2021.fi/hanketietopalvelu?koodi=J11362",
+   "note": "partneri"
+  },
+  {
    "source": "uef",
    "target": "K-FI-006d",
    "kind": "osallistuu",
@@ -28395,6 +32542,15 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q3754206",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "metsakeskus",
+   "target": "M-FI-d803",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://maaseutuverkosto.fi/hankkeet/torvmarksskog-for-framtiden-suometsa-tulevaisuutta-varten-2/",
    "note": "edunsaaja"
   },
   {
@@ -28938,6 +33094,87 @@
    "note": "edunsaaja"
   },
   {
+   "source": "university-of-dublin",
+   "target": "P-IE-fd2b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/a-framework-for-the-restoration-of-degraded-peatlands.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "teagasc",
+   "target": "P-IE-e873",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/agri-soc-evaluating-land-use-and-land-management-impacts-on-soil-organic-carbon-in-irish-agricultural-systems.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-college-dublin",
+   "target": "P-IE-3792",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/auger-peatland-properties-influencing-greenhouse-gas-emissions-and-removals.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "atlantic-technological-university",
+   "target": "P-IE-46d7",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/advanced-integrated-measurements-and-modelling-approaches-for-predicting-carbon-emissions-and-removals-from-irish-peatlands.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-college-dublin",
+   "target": "P-IE-9a12",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/all-ireland-ai-enhanced-peatland-monitoring-platform-ai2peat-combining-artificial-and-human-intelligence-to-combat-climate-change-at-national-scale.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-limerick",
+   "target": "P-IE-81ff",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/analysis-of-terrestrial-methane-emissions-and-impacts-of-peatland-restoration-on-irelandas-carbon-cycle.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-55a4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/assessing-peatland-emissions-of-nitrous-oxide.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-limerick",
+   "target": "P-IE-94a8",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/assessment-of-agricultural-activity-on-drained-organic-soils.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "teagasc",
+   "target": "P-IE-24cf",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/beyondpeat.php",
+   "note": "edunsaaja"
+  },
+  {
    "source": "blackstairs-farming-group",
    "target": "E-IE-e6ef",
    "kind": "osallistuu",
@@ -28963,6 +33200,15 @@
    "evidence": "lähde",
    "url": "https://eu-cap-network.ec.europa.eu/projects/blackstairs-farming-futures-bff-sustainable-farming-project-blackstairs-mountains_en",
    "note": "partneri"
+  },
+  {
+   "source": "galway",
+   "target": "P-IE-96f7",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/building-on-tellus-preliminary-investigations-into-geochemical-processes-occurring-in-connemara-blanket-bogs.php",
+   "note": "edunsaaja"
   },
   {
    "source": "manchester-metropolitan-university",
@@ -29037,6 +33283,78 @@
    "note": "edunsaaja"
   },
   {
+   "source": "galway",
+   "target": "P-IE-ae56",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/dataspace-for-empowered-monitoring-of-peatland-stability--and-climate-resilience-in-ireland.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-095a",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/enhanced-understanding-of-carbon-and-groundwater-dynamics-in-european-peatlands-and-their-related-ecosystem-services.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "south-east-technological-university",
+   "target": "P-IE-a8df",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/evaluation-of-a-peatland-restoration-project-using-nematodes-and-their-communities-as-environmental-indicators.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "teagasc",
+   "target": "P-IE-9724",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/facilitating-water-table-management-on-carbon-rich-soils.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-57c8",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/fen-conservation-restoration-and-ecosystem-services.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "fehily-timoney-and-co",
+   "target": "P-IE-d706",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/gsi-npws-scientific-assessment-to-determine-the-main-contributing-factors-of-three-major-peatland-landslides-in-donegal-kerry-and-leitrim.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-limerick",
+   "target": "P-IE-1883",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/greenhouse-gas-balances-in-rewetted-peatland-forests.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-college-dublin",
+   "target": "P-IE-7e33",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/greenhouse-gas-emissions-and-sink-potential-of-irish-peatlands.php",
+   "note": "edunsaaja"
+  },
+  {
    "source": "mayo-county-council",
    "target": "L-IE-ed33",
    "kind": "osallistuu",
@@ -29097,6 +33415,51 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7361334",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "maynooth-university",
+   "target": "P-IE-53bd",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/investigating-the-past-climate-influence-on-the-carbon-accumulation-rates-of-irish-blanket-bogs-pcarb.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-birmingham",
+   "target": "P-IE-c5cd",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/irish-peatland-resilience-to-changing-climate-and-increased-frequency-and-severity-of-drought.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-limerick",
+   "target": "P-IE-428b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/management-of-peatland-forests-for-climate-biodiversity-and-water-quality.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "teagasc",
+   "target": "P-IE-870c",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/modelling-and-measuring-agricultural-management-on-peat-soils-to-enhance-removals-and-sequestration-of-carbon.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "maynooth-university",
+   "target": "P-IE-2f8b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/natural-colonisation-of-forest-on-post-industrial-peatlands-a-implications-for-ecosystem-services.php",
    "note": "edunsaaja"
   },
   {
@@ -29172,12 +33535,30 @@
    "note": "partneri"
   },
   {
+   "source": "university-college-dublin",
+   "target": "P-IE-c3d7",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/peat-hub-ireland.php",
+   "note": "edunsaaja"
+  },
+  {
    "source": "gri",
    "target": "K-IE-7fa4",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q7361332",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "technological-university-dublin",
+   "target": "P-IE-5fff",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/processpolicy---a-mechanistic-simulation-of-carbon-ghg-dynamicsinventories-in-irish-upland-mire-dominated-catchments.php",
    "note": "edunsaaja"
   },
   {
@@ -29262,12 +33643,84 @@
    "note": "partneri"
   },
   {
+   "source": "teagasc",
+   "target": "P-IE-3073",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/proximal-sensing-for-near-real-time-monitoring-of-soil-organic-carbon-pools-for-climate-smart-management.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "queen-s-university-belfast",
+   "target": "P-IE-fedf",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/quantification-of-blanket-bog-ecosystem-services-to-water-qubbes.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "teagasc",
+   "target": "P-IE-2bc0",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/rewet.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "galway",
+   "target": "P-IE-d7ac",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/re-wetting-of-peatlands-for-enhanced-restoration.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-4ba6",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/repeat.php",
+   "note": "edunsaaja"
+  },
+  {
    "source": "department-of-arts",
    "target": "L-IE-f155",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE14%20NAT/IE/000032",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "galway",
+   "target": "P-IE-296d",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-climate-data-table-dev/sensor-application-to-peatland-hydrology-in-remote-environments-saphire.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-a83e",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/smart-observations-of-management-impacts-on-peatland-function.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-66f5",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/soil-organic-carbon-and-land-use-mapping-solum.php",
    "note": "edunsaaja"
   },
   {
@@ -29305,6 +33758,24 @@
    "evidence": "lähde",
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE22-IPN-IE-LIFE-SNS-Ireland/101103707",
    "note": "partneri"
+  },
+  {
+   "source": "university-college-dublin",
+   "target": "P-IE-0e36",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/strategies-to-improve-water-quality-from-managed-peatlands.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "university-of-dublin",
+   "target": "P-IE-0ad4",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/sustainable-bogs-challenges-in-transition.php",
+   "note": "edunsaaja"
   },
   {
    "source": "strawchip",
@@ -29359,6 +33830,24 @@
    "evidence": "lähde",
    "url": "https://webgate.ec.europa.eu/life/publicWebsite/search?reference=LIFE18%20IPE/IE/000002",
    "note": "partneri"
+  },
+  {
+   "source": "university-college-dublin",
+   "target": "P-IE-4593",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/vulnerability-assessment-of-peatlands-exploration-of-impacts-and-adaptation-options-in-relation-to-climate-change.php",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "galway",
+   "target": "P-IE-23f1",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/research-data-table-dev/water-management-for-sustainable-use-and-protection-of-peatlands.php",
+   "note": "edunsaaja"
   },
   {
    "source": "lathort",
@@ -30288,6 +34777,42 @@
    "note": "edunsaaja"
   },
   {
+   "source": "slu",
+   "target": "W-SE-d97a",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2016-00896_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "uppsala-universitet",
+   "target": "W-SE-c452",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2022-02106_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "stockholms-universitet",
+   "target": "W-SE-2889",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-02224_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-adfa",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-00121_NV",
+   "note": "edunsaaja"
+  },
+  {
    "source": "green-landscaping-group",
    "target": "L-SE-53b2",
    "kind": "osallistuu",
@@ -30360,12 +34885,156 @@
    "note": "edunsaaja"
   },
   {
+   "source": "lunds-universitet",
+   "target": "W-SE-b123",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2023-00826_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "goteborgs-universitet",
+   "target": "W-SE-f839",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2015-01287_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "umea-universitet",
+   "target": "W-SE-d905",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2020-04854_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "umea-universitet",
+   "target": "W-SE-a817",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-05713_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "energiforsk",
+   "target": "W-SE-589b",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/P39191-2_Energi",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "linkopings-universitet",
+   "target": "W-SE-754d",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2011-04907_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "lunds-universitet",
+   "target": "W-SE-8e05",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2016-04726_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-a323",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-00770_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "stockholms-universitet",
+   "target": "W-SE-356d",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-00069_NV",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "goteborgs-universitet",
+   "target": "W-SE-b9ed",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2019-01991_Formas",
+   "note": "edunsaaja"
+  },
+  {
    "source": "allogro",
    "target": "J-SE-5a7e",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://www.landsbygdsnatverket.se/gronanaringarakis/innovationsstodeteipagri/databasovergodkandainnovationsprojektochsamarbetsprojekt/eipprojekt/fossilfreegrowingmedia.4.448459fe1958aa6ee5975af.html",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "uppsala-universitet",
+   "target": "W-SE-c2fc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-00992_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-a78a",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/P35273-1_Energi",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "lunds-universitet",
+   "target": "W-SE-811c",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-02104_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "goteborgs-universitet",
+   "target": "W-SE-c329",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2022-00959_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-d03c",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2016-01289_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-8a5e",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2020-01436_Formas",
    "note": "edunsaaja"
   },
   {
@@ -30504,6 +35173,24 @@
    "note": "partneri"
   },
   {
+   "source": "slu",
+   "target": "W-SE-c047",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2019-06269_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-eb79",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2018-04695_VR",
+   "note": "edunsaaja"
+  },
+  {
    "source": "hushallningssallskapet-i-norrbotten-vast",
    "target": "J-SE-b073",
    "kind": "osallistuu",
@@ -30531,12 +35218,129 @@
    "note": "edunsaaja"
   },
   {
+   "source": "lunds-universitet",
+   "target": "W-SE-4d9f",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2019-01151_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-c7cf",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-00013_NV",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "lunds-universitet",
+   "target": "W-SE-b542",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2020-00936_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-4376",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2018-03966_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "lunds-universitet",
+   "target": "W-SE-2736",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2012-04906_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "stockholms-universitet",
+   "target": "W-SE-2cc3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2023-01561_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "lunds-universitet",
+   "target": "W-SE-7cab",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2023-02436_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-8dbc",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-00439_Formas",
+   "note": "edunsaaja"
+  },
+  {
    "source": "stockholms-universitet",
    "target": "H-SE-aaec",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://cordis.europa.eu/project/id/101224813",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-6e4a",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2017-01748_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-69a6",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2024-00491_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "stockholms-universitet",
+   "target": "W-SE-94c3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-00038_NV",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-f325",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/P7494-6_Energi",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-c1e6",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2020-01372_Formas",
    "note": "edunsaaja"
   },
   {
@@ -30639,6 +35443,15 @@
    "note": "edunsaaja"
   },
   {
+   "source": "slu",
+   "target": "W-SE-fd26",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2021-04168_VR",
+   "note": "edunsaaja"
+  },
+  {
    "source": "miljomatematik-malmo",
    "target": "J-SE-50cf",
    "kind": "osallistuu",
@@ -30684,12 +35497,75 @@
    "note": "partneri"
   },
   {
+   "source": "stockholms-universitet",
+   "target": "W-SE-7783",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2014-00562_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "stockholms-universitet",
+   "target": "W-SE-bd84",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2022-04839_VR",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "energiforsk",
+   "target": "W-SE-fa68",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/P39191-1_Energi",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-b734",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2025-00877_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-89f1",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2021-00611_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-4bd3",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2019-04676_VR",
+   "note": "edunsaaja"
+  },
+  {
    "source": "archaea",
    "target": "J-SE-a3d4",
    "kind": "osallistuu",
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://www.landsbygdsnatverket.se/gronanaringarakis/innovationsstodeteipagri/databasovergodkandainnovationsprojektochsamarbetsprojekt/eipprojekt/vagvalodlingssystempatregardarforjordhalsaproduktivitetochkolinlagring.4.448459fe1958aa6ee5929970.html",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "uppsala-universitet",
+   "target": "W-SE-e3c9",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2026-01232_Formas",
    "note": "edunsaaja"
   },
   {
@@ -30708,6 +35584,33 @@
    "weight": 1.0,
    "evidence": "lähde",
    "url": "https://kohesio.ec.europa.eu/en/projects/Q4299111",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-b499",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2018-02840_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-7547",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2018-00792_Formas",
+   "note": "edunsaaja"
+  },
+  {
+   "source": "slu",
+   "target": "W-SE-0101",
+   "kind": "osallistuu",
+   "weight": 1.0,
+   "evidence": "lähde",
+   "url": "https://www.vr.se/swecris?#/project/2022-00110_NV",
    "note": "edunsaaja"
   },
   {

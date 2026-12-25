@@ -10,12 +10,22 @@ Työnkulku tarvitsee luvan avata pull request. Ota se käyttöön kerran: repon 
 
 ## Tarkistus
 
-1. Avaa PR:n CSV-tiedosto. Rivit ovat samassa muodossa kuin [`../tuontipohja.csv`](../tuontipohja.csv).
-2. Poista rivit, jotka eivät kuulu rajaukseen ([SCHEMA.md](../../SCHEMA.md#rajaus-rajaus)).
+Haun jälkeen työnkulku ajaa seulonnan (`scripts/haku/seulo.py --kirjaa`). PR:ssä on siksi vain seulan läpäisseet ehdokkaat, ja yhteenveto niistä on tiedostossa `ehdokkaat.md`.
+
+1. Avaa PR:n `ehdokkaat.md` ja CSV-tiedostot. Rivit ovat samassa muodossa kuin [`../tuontipohja.csv`](../tuontipohja.csv).
+2. Tarkista rajaus ([SCHEMA.md](../../SCHEMA.md#rajaus-rajaus)).
 3. Horizon-hankkeet ovat usein monen maan konsortioita: maa on koordinaattorin maa, jos se on rajauksessa, muuten `EU`. Partnereista luetellaan vain rajauksen maiden osallistujat muodossa `Nimi (maa)`, ja aineistoon niistä tulee organisaatiosolmut.
-4. OpenAIREn Saksan rivit tulevat maalla `DE`, koska rahoittajatiedosta ei näe osavaltiota. Muuta Niedersachsenin hankkeet muotoon `DE-NI`; muut jäävät tuonnissa pois.
-5. Siirrä hyväksytyt rivit tiedostoon `../tulokset/<lähde>-<lähteen nimi>-<pvm>.csv` ja aja `python scripts/build.py && python scripts/analyze.py && python scripts/site.py`.
-6. Yhdistä PR tai sulje se. Hylätyt rivit ehdotetaan uudelleen seuraavalla ajolla, ellei niitä lisätä `src/tuonti.py`:n `EXCLUDE`-listaan.
+4. OpenAIREn ja Förderkatalogin Saksan rivit: vain Niedersachsenin hankkeet (`DE-NI`) tulevat aineistoon.
+5. Siirrä hyväksytyt rivit tiedostoon `../tulokset/<lähde>-<lähteen nimi>-<pvm>.csv` ja poista ne tämän kansion CSV-tiedostoista.
+6. Lisää käsin hylkäämäsi rivit tiedostoon `kasitellyt.csv` (`paatos` = `hylätty käsin`, `peruste` lyhyesti) ja poista päivätyt CSV-tiedostot.
+7. Aja `python scripts/build.py && python scripts/analyze.py && python scripts/site.py && python tests/tarkista_aineisto.py` ja yhdistä PR.
+
+## Käsiteltyjen muisti (`kasitellyt.csv`)
+
+Tiedostossa on jokainen ehdokas, joka on jo käsitelty: seulassa hylätyt (`hylätty seulassa`) ja ylläpitäjän hylkäämät (`hylätty käsin`). Haut jättävät pois rivit, joiden lähde ja nimi tai yksilöivä osoite on tiedostossa, joten sama ehdokas ei palaa joka viikko tarkistettavaksi. Sarakkeet: `lahde, hanke_nimi, paatos, peruste, pvm, url`.
+
+- Jos seulan sääntöjä muutetaan ja vanhat hylkäykset halutaan arvioida uudelleen, poista tiedostosta kyseiset rivit (esimerkiksi kaikki, joiden peruste on "ei ole hankkeen ydin"). Ne palaavat seuraavaan ajoon.
+- Seulan säännöt ovat skriptissä `scripts/haku/seulo.py`: turve- tai suosana hankkeen nimessä, vähintään kaksi eri ydintermiä kuvauksessa tai turvesana yhdessä ennallistamissanan kanssa. Pois jäävät ennen vuotta 2014 päättyneet hankkeet, pelkkä turpeen energiakäyttö ja julkaisut.
 
 ## Lähteet
 
@@ -30,7 +40,12 @@ Työnkulku tarvitsee luvan avata pull request. Ota se käyttöön kerran: repon 
 | 30 Valtioneuvoston julkaisut | DSpace 7 -hakurajapinta | käytössä: julkaisut 2014–; `30-vn-julkaisut-<pvm>.csv`. Kirjataan selvityshankkeina tai julkaisuina |
 | 33 ETIS | avoin rajapinta `www.etis.ee:2346/api/project/getitems` | käytössä: kaikki hankkeet sivuittain, rajaus paikallisesti; `33-etis-<pvm>.csv` |
 | 1 Kohesio | estää GitHubin palvelimet (HTTP 403) | selainagentti omalla koneella |
-| 10 SweCRIS | REST-rajapinta, vaatii avaimen | odottaa avainta (repon salaisuus `SWECRIS_TOKEN`) |
+| 10 SweCRIS | vientipääte `/v1/scp/export` (CSV), Vetenskapsrådetin julkinen avain tai oma `SWECRIS_TOKEN` | käytössä: hakusanat ruotsiksi ja englanniksi, rajaus paikallisesti; `10-swecris-<pvm>.csv`. Henkilöiden nimiä ei kirjata |
+| 18 EPA Research | kaksi hakutaulukkoa, joissa kaikki hankkeet ovat yhdellä sivulla, ja hankesivut | käytössä: otsikon seulonta, tiivistelmä hankesivulta; `18-epa-<pvm>.csv` |
+| 32 maainfo.ee | listasivu ja hankesivut (HTML) | käytössä: kaikki hankesivut, seulonta paikallisesti; `32-maainfo-<pvm>.csv` |
+| 12 RTK | tuettujen hankkeiden Excel-taulukot pilvikansiosta (zip) | käytössä; `12-rtk-<pvm>.csv` |
+| 19 Projektatlas Niedersachsen | kaikki hankkeet yhtenä JSON-tiedostona ja hankesivut | käytössä; `19-projektatlas-<pvm>.csv` |
+| 21 Förderkatalog | pikahaku jokerimerkeillä ja CSV-vienti samassa istunnossa | käytössä; `21-foerderkatalog-<pvm>.csv`. Palvelin ei aina vastaa GitHubista |
 | 4 keep.eu | avoimen datan rajapinta, vaatii avaimen | odottaa avainta (keep.support@interact.eu, salaisuus `KEEP_KEY`) |
 | 3 LIFE | LIFE Public Databasen hakurajapinta ja hankesivut | käytössä omalla ajokoneella ([ajokone.md](ajokone.md)): palvelin katkaisee GitHubin yhteydet; `3-life-<pvm>.csv` |
 | 2 EU CAP Network | toimintaryhmähaku estää palvelimen (403) | selvityksessä |

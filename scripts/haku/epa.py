@@ -6,13 +6,14 @@ suo- ja turvesanoilla, ja osumien hankesivuilta luetaan tiivistelmä. Hakijoiden
 Tulos: hakulahteet/automaattihaku/18-epa-<pvm>.csv tarkistettavaksi.
 """
 import csv, datetime, html, os, re, sys, time, urllib.request
-from yhteinen import SCOPE, EXCLUDE, FIELDS, fold, known, write
+from yhteinen import EXCLUDE, FIELDS, fold, known, write
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
 BASE = "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/"
 TABLES = ["research-data-table-dev/", "research-climate-data-table-dev/"]
 PEAT = re.compile(r"peat|\bbogs?\b|\bfens?\b|\bmires?\b|rewet|re-wet|paludicult|sphagnum|organic soils?|carbon[- ]rich soils?|histosol|"
-                  r"soil carbon|soil organic carbon|carbon farming|wetland", re.I)
+                  r"soil carbon|soil organic carbon|carbon farming", re.I)
+NOT = re.compile(r"constructed wetland|salt marsh", re.I)
 LABELS = ["Project title", "Primary Funding Agency", "Co-Funding Organisation(s)", "Lead Organisation", "Lead Applicant", "Project Abstract",
           "Grant Approved", "Research Hub", "Research Theme", "Start Date", "Initial Projected Completion Date", "Completion Date",
           "Project Start Date", "Project End Date", "Theme", "Call", "Status"]
@@ -65,22 +66,26 @@ def main():
             if not m:
                 continue
             title = text(m.group(2))
-            if not (PEAT.search(title) or SCOPE.search(title)) or EXCLUDE.search(title):
+            if "â€" in title:  # ilmastotietokannan sivu on osin väärin koodattu
+                try:
+                    title = title.encode("cp1252").decode("utf-8")
+                except UnicodeError:
+                    pass
+            title = title.replace("\ufffd", "’")
+            if not PEAT.search(title) or NOT.search(title) or EXCLUDE.search(title):
                 continue
-            cand.setdefault(fold(title), dict(code=text(cells[0]), funder=text(cells[1]), cofund=text(cells[2]), org=text(cells[3]),
+            cand.setdefault(re.sub(r"[^a-z0-9]", "", title.lower()), dict(code=text(cells[0]), funder=text(cells[1]), cofund=text(cells[2]), org=text(cells[3]),
                                               title=title, url=m.group(1), theme=text(cells[-1])))
     print(f"EPA: {len(cand)} otsikko-osumaa", file=sys.stderr)
     rows = []
     for k, c in cand.items():
-        if k in names or c["url"] in urls:
+        if fold(c["title"]) in names or c["url"] in urls:
             continue
         try:
             d, raw = detail(c["url"])
         except Exception as e:  # noqa: BLE001
             print(f"EPA {c['url']}: {e}", file=sys.stderr); d, raw = {}, ""
         time.sleep(1)
-        if os.environ.get("TULOSTA_CSV") and not rows:
-            print("EPA esimerkkisivu:", raw[:200], "...", raw[-900:], file=sys.stderr)
         code_year = re.match(r"(\d{4}|\d{2})-", c["code"])
         cy = code_year.group(1) if code_year else ""
         cy = ("20" + cy) if len(cy) == 2 else cy

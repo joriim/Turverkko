@@ -2,7 +2,7 @@
 
 Pikahaku hakee teema-, tunnus- ja toteuttajakentistä; jokerimerkki % on pakollinen (esim. %Moor%). Tuloslistan
 saa kokonaisena CSV-vientinä (actionMode=print&presentationType=csv) samassa istunnossa. Rivit seulotaan
-suo- ja turvesanoilla, ja mukaan otetaan Ala-Saksin ja Schleswig-Holsteinin osahankkeet. Saman yhteishankkeen
+suo- ja turvesanoilla, ja mukaan otetaan Ala-Saksin osahankkeet. Saman yhteishankkeen
 (Verbundprojekt) osahankkeet yhdistetään yhdeksi riviksi. Tulos: hakulahteet/automaattihaku/21-foerderkatalog-<pvm>.csv.
 """
 import csv, datetime, html, http.cookiejar, io, os, re, sys, time, urllib.parse, urllib.request
@@ -18,7 +18,7 @@ NOT_DE = re.compile(r"^(KSI|NKI: (Klimaschutz|Erstellung|Energie|Sanierung|Radve
                     r"straße|weg\b|radweg|beleuchtung|schule|kita|im moore \d|moorgärten|moorhus|moordorf|moormerland|moorrege|"
                     r"königsmoor|bleckeder moor|sielbecker moor|hemmoor", re.I)
 PRIVATE = re.compile(r"keine anzeige|datenschutz", re.I)
-STATES = {"Niedersachsen": "DE-NI", "Schleswig-Holstein": "DE-SH"}
+STATES = {"Niedersachsen": "DE-NI"}  # aluerajaus: Saksasta vain Niedersachsen
 
 
 def session():
@@ -114,7 +114,7 @@ def main():
                       " | ".join(dict.fromkeys(col(r, "Thema") for r in rs))[:1200],
             "url": F + "SucheAction.do?actionMode=view&fkz=" + urllib.parse.quote(fkz[0]),
         })
-    print(f"Förderkatalog: {len(out)} ehdokasta (NI/SH)", file=sys.stderr)
+    print(f"Förderkatalog: {len(out)} ehdokasta (NI)", file=sys.stderr)
     write(f"21-foerderkatalog-{today}.csv", out)
     if os.environ.get("TULOSTA_CSV"):
         w = csv.DictWriter(sys.stdout, fieldnames=FIELDS); w.writeheader(); w.writerows(out)

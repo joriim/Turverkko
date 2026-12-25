@@ -1,4 +1,10 @@
-# Linkkitarkistus
+# Testit
+
+## Aineiston eheystarkistus
+
+`python tests/tarkista_aineisto.py` tarkistaa aineiston jokaisen rakennuksen jälkeen (myös CI:ssä): tunnisteet ovat yksilöllisiä, pakolliset kentät on täytetty, vuodet ja budjetit ovat uskottavia, maat kuuluvat aluerajaukseen, särmät osoittavat olemassa oleviin solmuihin, tuonnin käsin ylläpidetyt taulut (`MATCH_EXISTING`, `SOURCE_PREFIX`) viittaavat olemassa oleviin hankkeisiin ja tulostiedostot noudattavat tuontipohjaa. Virhe pysäyttää CI:n. Täyttöasteet lähteittäin kirjoitetaan tiedostoon [`analysis/laatu.md`](../analysis/laatu.md).
+
+## Linkkitarkistus
 
 Tarkistaa sivuston kaikki sisäiset linkit renderöidyiltä sivuilta, myös JavaScriptin luomat (hankekortit, taulukot, kaaviot, paneelit).
 

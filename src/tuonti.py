@@ -28,10 +28,11 @@ EXCLUDE = {
 }
 
 # Saksan hankkeet muista osavaltioista kuin Niedersachsen jäävät aluerajauksen ulkopuolelle
-EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen ulkopuolella)"}
+EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen ulkopuolella)",
+                   "DE-SH": "Saksa, Schleswig-Holstein (aluerajauksen ulkopuolella)"}
 
 # Lähteen numero → tunnisteen etuliite (K = Kohesio, E = EU CAP Network / EIP)
-SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S", "12": "G", "19": "N", "21": "B"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro), G = RTK (Viro), N = Projektatlas Niedersachsen, B = Förderkatalog (Bund)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
+SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S", "12": "G", "19": "N", "21": "B", "10": "W", "18": "P"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro), G = RTK (Viro), N = Projektatlas Niedersachsen, B = Förderkatalog (Bund), W = SweCRIS, P = EPA Research (IE)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
 
 # Rivit, jotka ovat jo aineistossa olevia hankkeita (nimi → olemassa oleva tunniste).
 # Rivin tiedot täydentävät olemassa olevaa hanketta eivätkä luo uutta.
@@ -56,6 +57,7 @@ MATCH_EXISTING = {
     "4:BUFFER+ – carbon and water in peatlands: landscape-based solutions for climate adaptation": "K-EU-0882",
     "4:Carbon Connects (CConnects)": "K-EU-48f5",
     "4:Smart Carbon Farming": "K-DE-NI-d14f",
+    "5:Konttisuon kosteikkosuunnitelma": "K-FI-6c73",  # 21.12.2026: sama JTF-hanke Kohesiossa englanniksi
     # 10.12.2026: Projektatlas Niedersachsen (19) – samat EFRE-hankkeet kuin Kohesiossa (englanninkieliset nimet) ja keep.eussa
     "19:Moorbeweidung Dümmerniederung, Steinfelder und Südlohner Moor": "K-DE-NI-9163",
     "19:Renaturierung landeseigener Moore": "K-DE-NI-8755",
@@ -197,6 +199,10 @@ THEME_OVERRIDE = {
 # Maaperähankkeet, jotka eivät koske nimetysti turvemaata (rajaus = "maaperä", muut "turvemaa").
 # Ne kuuluvat rajaukseen maaperän päästöjen, hiilensidonnan ja MRV:n vuoksi. Hakusivulla ne voi suodattaa erikseen.
 MAAPERA = {
+    "Soil Organic carbon and Land Use Mapping (SOLUM)": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
+    "AGRI-SOC: Evaluating Land Use and Land Management Impacts on Soil organic Carbon in Irish Agricultural Systems": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
+    "Proximal sensing for near real-time monitoring of soil organic carbon pools for climate smart management": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
+    "Bättre koll på markkolet – förbättrade provtagnings- och analysmetoder för ökad precision i övervakningen av markkol": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
     "EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal": "maaperän mikrobit, hiili ja kasvihuonekaasut maankäytön muutoksissa",
     "Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas": "maaperä–kasvi–rehu-ketju",
     "Kaavoittajan karttatyökalu - Hiilikartta": "maankäytön muutosten vaikutus maaperän ja kasvillisuuden hiilivarastoon kaavoituksessa",

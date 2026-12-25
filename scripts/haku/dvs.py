@@ -14,7 +14,7 @@ START = BASE + "/agrar-umwelt/eip-agri/eip-projekt-datenbank/projektsuche/"
 DE_SCOPE = re.compile(r"\bmoor|moore\b|moorbod|moorschutz|moorstandort|niedermoor|hochmoor|torf|anmoor|paludikult|wiedervernäss|"
                       r"vernässung|wasserstandsanhebung|organische böden|kohlenstoffreiche böden|grünland auf moor|nasswiese|"
                       r"treibhausgasemission\w* (aus|von) böden|bodenkohlenstoff|humusaufbau|carbon farming", re.I)
-STATE = {"Niedersachsen und Hamburg": "DE-NI", "Schleswig-Holstein": "DE-SH"}
+STATE = {"Niedersachsen und Hamburg": "DE-NI"}  # aluerajaus: Saksasta vain Niedersachsen
 STATES = (r"Baden-Württemberg|Bayern|Brandenburg und Berlin|Hessen|Mecklenburg-Vorpommern|Niedersachsen und Hamburg|"
           r"Nordrhein-Westfalen|Rheinland-Pfalz|Saarland|Sachsen-Anhalt|Sachsen|Schleswig-Holstein|Thüringen")
 
@@ -55,7 +55,7 @@ def main():
             h = BASE + h if h.startswith("/") else h
             before = text(p[max(0, m.start() - 800):m.start()])
             states = re.findall(STATES, before)
-            state_ok = states and states[-1] in ("Niedersachsen und Hamburg", "Schleswig-Holstein")
+            state_ok = states and states[-1] in ("Niedersachsen und Hamburg",)
             if h not in details and (state_ok or DE_SCOPE.search(title) or SCOPE.search(title)):
                 details.append(h)
         nxt = re.search(r'title="Eine Seite weiter[^"]*"\s+href="([^"]+)"', p) or re.search(r'href="([^"]+)"[^>]*title="Eine Seite weiter', p)

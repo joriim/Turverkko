@@ -19,6 +19,8 @@ jobs:
           python scripts/build.py
           python scripts/analyze.py
           python scripts/site.py
+      - name: Aineiston eheystarkistus
+        run: python tests/tarkista_aineisto.py
       - name: Tarkista, että committoidut tiedostot ovat ajan tasalla
         run: |
           git diff --stat -- data analysis hakulahteet/README.md
