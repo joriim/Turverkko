@@ -1,6 +1,7 @@
 name: Automaattihaku
 
 # Hakee avoimista rajapinnoista uusia hankeehdokkaita ja avaa niistä pull requestin tarkistettavaksi.
+# Lähteet haetaan rinnakkain (yksi työ lähdettä kohden); työ kokoa yhdistää tulokset, seuloo ne ja avaa PR:n.
 # Tulokset menevät kansioon hakulahteet/automaattihaku/; aineistoon ne tulevat vasta, kun ylläpitäjä
 # siirtää hyväksytyt rivit kansioon hakulahteet/tulokset/ (ks. hakulahteet/automaattihaku/README.md).
 
@@ -31,128 +32,98 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  haku:
+  kokeilu:
+    if: ${{ inputs.kokeilu }}
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - name: Rajapintakokeilu
-        if: ${{ inputs.kokeilu }}
         env:
           TULOSTA_CSV: "1"
+          SWECRIS_TOKEN: ${{ secrets.SWECRIS_TOKEN }}
         run: python "scripts/haku/$(basename '${{ inputs.skripti }}')"
-      - name: Saavutettavuus
-        if: ${{ !inputs.kokeilu }}
-        env:
-          NAYTTEET: ${{ inputs.naytteet && 'naytteet' || '' }}
-        run: python scripts/haku/probe.py
-      - name: Näytteiden otteet lokiin
-        if: ${{ !inputs.kokeilu && inputs.naytteet }}
-        run: python scripts/haku/nayte.py naytteet
-      - name: OpenAIRE (lähde 22)
-        if: ${{ !inputs.kokeilu }}
-        run: python scripts/haku/openaire.py
-      - name: Julkaisuehdokkaat hankkeille (OpenAIRE)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/julkaisut.py ${{ inputs.naytteet && '--nayte' || '' }}
-      - name: CORDIS – Horizon 2020 ja Horizon Europe (lähde 23)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/cordis.py
-      - name: KIK – Viron ympäristöinvestoinnit, XML-vienti (lähde 11)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/kik.py
-      - name: research.fi – Suomen tutkimusrahoitus (lähde 7)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/researchfi.py
-      - name: Valtioneuvoston julkaisuarkisto (lähde 30)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/vn_julkaisut.py
-      - name: ETIS – Viron tutkimushankkeet (lähde 33)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/etis.py
-      - name: Rajapintojen rakennetesti
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/rajapinnat/rakenne.py
-      - name: EURA 2021 – Power BI -malli (lähde 5)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python scripts/haku/eura2021.py
-      - name: keep.eu – Interreg (lähde 4)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/keep.py
-      - name: Maaseuturahaston hankerekisteri (lähde 6)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/maaseutuverkosto.py
-      - name: DVS – Saksan EIP-hankkeet (lähde 20)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 45
-        run: python scripts/haku/dvs.py
-      - name: RTK – Viron EU-rahastojen tuetut hankkeet, Excel (lähde 12)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python scripts/haku/rtk.py
-      - name: Projektatlas Niedersachsen (lähde 19)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/projektatlas.py
-      - name: Förderkatalog – Saksan liittovaltion hankkeet (lähde 21)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 20
-        run: python scripts/haku/foerderkatalog.py
-      - name: EPA Research – Irlannin tutkimushankkeet (lähde 18)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/epa.py
-      - name: SweCRIS – Ruotsin tutkimusrahoitus (lähde 10)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
+
+  haku:
+    if: ${{ !inputs.kokeilu }}
+    name: ${{ matrix.nimi }}
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ matrix.aikaraja }}
+    continue-on-error: true   # yhden lähteen virhe ei estä muita
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include:
+          - {id: openaire, nimi: "22 OpenAIRE", skripti: "openaire.py", aikaraja: 60, nayte: ""}
+          - {id: julkaisut, nimi: "Julkaisuehdokkaat (OpenAIRE)", skripti: "julkaisut.py", aikaraja: 60, nayte: "--nayte"}
+          - {id: cordis, nimi: "23 CORDIS", skripti: "cordis.py", aikaraja: 30, nayte: ""}
+          - {id: kik, nimi: "11 KIK", skripti: "kik.py", aikaraja: 20, nayte: ""}
+          - {id: researchfi, nimi: "7 research.fi", skripti: "researchfi.py", aikaraja: 30, nayte: ""}
+          - {id: vn, nimi: "30 Valtioneuvoston julkaisut", skripti: "vn_julkaisut.py", aikaraja: 30, nayte: ""}
+          - {id: etis, nimi: "33 ETIS", skripti: "etis.py", aikaraja: 30, nayte: ""}
+          - {id: rakenne, nimi: "Rajapintojen rakennetesti", skripti: "rajapinnat/rakenne.py", aikaraja: 20, nayte: ""}
+          - {id: eura2021, nimi: "5 EURA 2021", skripti: "eura2021.py", aikaraja: 20, nayte: ""}
+          - {id: keep, nimi: "4 keep.eu", skripti: "keep.py", aikaraja: 30, nayte: ""}
+          - {id: maaseutu, nimi: "6 Maaseuturahasto", skripti: "maaseutuverkosto.py", aikaraja: 30, nayte: ""}
+          - {id: dvs, nimi: "20 DVS", skripti: "dvs.py", aikaraja: 45, nayte: ""}
+          - {id: rtk, nimi: "12 RTK", skripti: "rtk.py", aikaraja: 20, nayte: ""}
+          - {id: projektatlas, nimi: "19 Projektatlas Niedersachsen", skripti: "projektatlas.py", aikaraja: 30, nayte: ""}
+          - {id: foerderkatalog, nimi: "21 Förderkatalog", skripti: "foerderkatalog.py", aikaraja: 20, nayte: ""}
+          - {id: epa, nimi: "18 EPA Research", skripti: "epa.py", aikaraja: 30, nayte: ""}
+          - {id: swecris, nimi: "10 SweCRIS", skripti: "swecris.py", aikaraja: 30, nayte: ""}
+          - {id: maainfo, nimi: "32 maainfo.ee", skripti: "maainfo.py", aikaraja: 30, nayte: ""}
+          - {id: esfondi, nimi: "14 ESfondi", skripti: "esfondi.py", aikaraja: 60, nayte: ""}
+          - {id: yhteisjulkaisut, nimi: "ROR ja yhteisjulkaisut", skripti: "yhteisjulkaisut.py", aikaraja: 60, nayte: "--nayte"}
+          - {id: probe, nimi: "Saavutettavuus", skripti: "probe.py", aikaraja: 20, nayte: ""}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Haku
         env:
           SWECRIS_TOKEN: ${{ secrets.SWECRIS_TOKEN }}
-        run: python scripts/haku/swecris.py
-      - name: maainfo.ee – Viron AKIS-hankkeet (lähde 32)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 30
-        run: python scripts/haku/maainfo.py
-      - name: ESfondi – Latvian EU-rahastot (lähde 14)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        timeout-minutes: 60
-        run: python scripts/haku/esfondi.py
-      - name: ROR-tunnisteet ja yhteisjulkaisut (ROR, OpenAIRE)
-        if: ${{ !inputs.kokeilu }}
-        continue-on-error: true
-        run: python scripts/haku/yhteisjulkaisut.py ${{ inputs.naytteet && '--nayte' || '' }}
+          NAYTTEET: ${{ inputs.naytteet && 'naytteet' || '' }}
+        run: python "scripts/haku/${{ matrix.skripti }}" ${{ inputs.naytteet && matrix.nayte || '' }}
+      - name: Näytteiden otteet lokiin
+        if: ${{ inputs.naytteet && matrix.id == 'probe' }}
+        run: python scripts/haku/nayte.py naytteet
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: haku-${{ matrix.id }}
+          path: |
+            hakulahteet/automaattihaku/*-20??-??-??.csv
+            hakulahteet/automaattihaku/saavutettavuus.md
+            hakulahteet/automaattihaku/rajapinnat.md
+          if-no-files-found: ignore
+          retention-days: 14
+
+  kokoa:
+    if: ${{ always() && !inputs.kokeilu }}
+    needs: haku
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: haku-*
+          merge-multiple: true
+          path: hakulahteet/automaattihaku
       - name: Seulonta ja hylättyjen kirjaus muistiin
-        if: ${{ !inputs.kokeilu }}
         run: python scripts/haku/seulo.py --kirjaa
       - name: Hakukattavuus tunnetuilla hankkeilla
-        if: ${{ !inputs.kokeilu }}
+        continue-on-error: true
         run: python scripts/kattavuus.py
       - name: Pull request
-        if: ${{ !inputs.kokeilu }}
         continue-on-error: true  # jos Actions ei saa luoda PR:ää, tulokset jäävät haaraan automaattihaku
         uses: peter-evans/create-pull-request@v7
         with:

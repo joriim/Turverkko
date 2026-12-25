@@ -1,6 +1,6 @@
 # Automaattihaku
 
-GitHub Actions -työnkulku [`automaattihaku.yml`](../../.github/workflows/automaattihaku.yml) hakee maanantaisin avoimista rajapinnoista uusia hankeehdokkaita ja avaa niistä pull requestin. Ajon voi käynnistää myös käsin (Actions → Automaattihaku → Run workflow).
+GitHub Actions -työnkulku [`automaattihaku.yml`](../../.github/workflows/automaattihaku.yml) hakee maanantaisin avoimista rajapinnoista uusia hankeehdokkaita ja avaa niistä pull requestin. Lähteet haetaan rinnakkain: jokaisella lähteellä on oma työnsä (enintään 10 yhtä aikaa), ja työ `kokoa` yhdistää tulokset, seuloo ne ja avaa PR:n. Yhden lähteen virhe tai aikakatkaisu ei estä muita. Ajon voi käynnistää myös käsin (Actions → Automaattihaku → Run workflow).
 
 Tämän kansion tiedostot eivät tule aineistoon automaattisesti. Tuonti (`src/tuonti.py`) lukee vain kansion [`../tulokset/`](../tulokset/).
 
