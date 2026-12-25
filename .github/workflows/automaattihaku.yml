@@ -76,7 +76,7 @@ jobs:
           - {id: epa, nimi: "18 EPA Research", skripti: "epa.py", aikaraja: 30, nayte: ""}
           - {id: swecris, nimi: "10 SweCRIS", skripti: "swecris.py", aikaraja: 30, nayte: ""}
           - {id: maainfo, nimi: "32 maainfo.ee", skripti: "maainfo.py", aikaraja: 30, nayte: ""}
-          - {id: esfondi, nimi: "14 ESfondi", skripti: "esfondi.py", aikaraja: 60, nayte: ""}
+          - {id: esfondi, nimi: "14 ESfondi", skripti: "esfondi.py", aikaraja: 150, nayte: ""}
           - {id: yhteisjulkaisut, nimi: "ROR ja yhteisjulkaisut", skripti: "yhteisjulkaisut.py", aikaraja: 60, nayte: "--nayte"}
           - {id: probe, nimi: "Saavutettavuus", skripti: "probe.py", aikaraja: 20, nayte: ""}
     steps:
