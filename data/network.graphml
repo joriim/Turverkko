@@ -6465,6 +6465,24 @@
       <data key="d16">7-research-fi-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="C-FI-81b9">
+      <data key="d0">hanke</data>
+      <data key="d1">Metsät turvemailla – ratkaisuja päästöjen hillintään ja hiilinielujen kasvattamiseen</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d8">1170400</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d15">True</data>
+      <data key="d16">26-hiilesta-kiinni-2026-12-25.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="A-FI-2fd2">
       <data key="d0">hanke</data>
       <data key="d1">MiDiPeat - peat microbial diversity and carbon dynamics across European peatlands</data>
@@ -6842,6 +6860,24 @@
       <data key="d15">True</data>
       <data key="d16">7-research-fi-2026-11-24.csv</data>
       <data key="d17">turvemaa</data>
+    </node>
+    <node id="C-FI-08ae">
+      <data key="d0">hanke</data>
+      <data key="d1">Peltomaan prosessit hiilensidontatoimien kohdentamisen pohjana</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d8">1126982</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d15">True</data>
+      <data key="d16">26-hiilesta-kiinni-2026-12-25.csv</data>
+      <data key="d17">maaperä</data>
     </node>
     <node id="R-FI-a987">
       <data key="d0">hanke</data>
@@ -8283,6 +8319,24 @@
       <data key="d16">6-maaseutu-2026-12-08-seulottu.csv</data>
       <data key="d17">turvemaa</data>
     </node>
+    <node id="C-FI-e332">
+      <data key="d0">hanke</data>
+      <data key="d1">Turvepeltojen hiilipäästöt kuriin innovatiivisella vesienhallinnalla</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d8">890700</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d15">True</data>
+      <data key="d16">26-hiilesta-kiinni-2026-12-25.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
     <node id="M-FI-3e7b">
       <data key="d0">hanke</data>
       <data key="d1">Turvetoimialaa koskevan tiedon tuottaminen</data>
@@ -8443,6 +8497,24 @@
       <data key="d5">https://eura2021.fi/hanketietopalvelu?koodi=J10266</data>
       <data key="d15">True</data>
       <data key="d16">5-eura2021-2026-11-03.csv</data>
+      <data key="d17">turvemaa</data>
+    </node>
+    <node id="C-FI-1b28">
+      <data key="d0">hanke</data>
+      <data key="d1">Tuuli, metsät ja suot – maankäytöllä kohti hiilineutraalia yhteiskuntaa</data>
+      <data key="d2">FI</data>
+      <data key="d3">Kansallinen</data>
+      <data key="d7" />
+      <data key="d8">1110378</data>
+      <data key="d9" />
+      <data key="d10">1</data>
+      <data key="d11" />
+      <data key="d12" />
+      <data key="d13">2021</data>
+      <data key="d14">2023</data>
+      <data key="d5">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d15">True</data>
+      <data key="d16">26-hiilesta-kiinni-2026-12-25.csv</data>
       <data key="d17">turvemaa</data>
     </node>
     <node id="A-FI-cf51">
@@ -13267,6 +13339,13 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="soilfood">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Soilfood</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
     <node id="petajaveden-kunta">
       <data key="d0">organisaatio</data>
       <data key="d1">Petäjäveden kunta</data>
@@ -13526,6 +13605,20 @@
       <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
+    <node id="maanmittauslaitos">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Maanmittauslaitos</data>
+      <data key="d2">FI</data>
+      <data key="d27">viranomainen</data>
+      <data key="d28" />
+    </node>
+    <node id="salaojayhdistys">
+      <data key="d0">organisaatio</data>
+      <data key="d1">Salaojayhdistys</data>
+      <data key="d2">FI</data>
+      <data key="d27">jarjesto</data>
+      <data key="d28" />
+    </node>
     <node id="kehittamisyhtio-karstulanseutu">
       <data key="d0">organisaatio</data>
       <data key="d1">Kehittämisyhtiö Karstulanseutu</data>
@@ -13580,13 +13673,6 @@
       <data key="d1">Metsänhoitoyhdistys Länsi-Suomi</data>
       <data key="d2">FI</data>
       <data key="d27">jarjesto</data>
-      <data key="d28" />
-    </node>
-    <node id="maanmittauslaitos">
-      <data key="d0">organisaatio</data>
-      <data key="d1">Maanmittauslaitos</data>
-      <data key="d2">FI</data>
-      <data key="d27">viranomainen</data>
       <data key="d28" />
     </node>
     <node id="university-of-dublin">
@@ -19021,6 +19107,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="C-FI-81b9" target="T6" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="A-FI-2fd2" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -19246,6 +19339,20 @@
       <data key="d38" />
     </edge>
     <edge source="A-FI-8915" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="C-FI-08ae" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="C-FI-08ae" target="T6" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -20260,6 +20367,13 @@
       <data key="d37" />
       <data key="d38" />
     </edge>
+    <edge source="C-FI-e332" target="T2" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
     <edge source="M-FI-3e7b" target="T1" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
@@ -20345,6 +20459,13 @@
       <data key="d38" />
     </edge>
     <edge source="R-FI-7f1e" target="T5" id="0">
+      <data key="d34">teema</data>
+      <data key="d35">1.0</data>
+      <data key="d36" />
+      <data key="d37" />
+      <data key="d38" />
+    </edge>
+    <edge source="C-FI-1b28" target="T5" id="0">
       <data key="d34">teema</data>
       <data key="d35">1.0</data>
       <data key="d36" />
@@ -23396,6 +23517,13 @@
       <data key="d37">https://maaseutuverkosto.fi/hankkeet/kuiviketurpeen-korvaajat-broilerituotannossa-2/</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="seamk" target="C-FI-81b9" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="seamk" target="M-FI-658f" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -23536,6 +23664,13 @@
       <data key="d37">https://research.fi/fi/results/funding/83321</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="hy" target="C-FI-81b9" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="hy" target="A-FI-b9fb" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -23577,6 +23712,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://research.fi/fi/results/funding/86659</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="hy" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="hy" target="A-FI-c3c5" id="0">
       <data key="d34">osallistuu</data>
@@ -23842,6 +23984,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J11116</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="il" target="C-FI-81b9" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="il" target="A-FI-5cd8" id="0">
@@ -24152,6 +24301,13 @@
       <data key="d37">https://www.syke.fi/fi/projektit/tiedolla-ja-taidolla-kohti-ilmastoviisasta-ja-kestavaa-maankayttoa-hiilivie</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="uef" target="C-FI-1b28" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="uef" target="A-FI-cf51" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -24355,6 +24511,13 @@
       <data key="d37">https://kohesio.ec.europa.eu/en/projects/Q7735782</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="oy" target="C-FI-81b9" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="oy" target="A-FI-f0c7" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -24402,6 +24565,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=A81861</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="oy" target="C-FI-e332" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="oy" target="Y-FI-4f01" id="0">
@@ -24642,6 +24812,13 @@
       <data key="d37">https://cordis.europa.eu/project/id/101181479</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="luke" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="luke" target="A-FI-c3c5" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -24789,6 +24966,13 @@
       <data key="d37">https://maaseutuverkosto.fi/hankkeet/turvemaiden-viljelyn-haitallisten-ymparistovaikutusten-vahentaminen-2/</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="luke" target="C-FI-e332" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
     <edge source="luke" target="M-FI-e9ae" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -24801,6 +24985,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J10091</data>
+      <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="luke" target="C-FI-1b28" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
       <data key="d38">edunsaaja</data>
     </edge>
     <edge source="luke" target="A-FI-cf51" id="0">
@@ -25991,6 +26182,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://research.fi/fi/results/funding/33507</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="syke" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="syke" target="L-FI-dfbb" id="0">
@@ -28282,6 +28480,13 @@
       <data key="d37">https://research.fi/fi/results/funding/86364</data>
       <data key="d38">partneri</data>
     </edge>
+    <edge source="vtt" target="C-FI-1b28" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="finsilva" target="H-EU-8318" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -28926,6 +29131,13 @@
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J11562</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="hameen-ammattikorkeakoulu" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="biokasvuvoima" target="R-FI-0502" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -28995,6 +29207,13 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=A81861</data>
       <data key="d38">edunsaaja</data>
+    </edge>
+    <edge source="geologian-tutkimuskeskus" target="C-FI-1b28" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
     </edge>
     <edge source="geologian-tutkimuskeskus" target="K-FI-0ac6" id="0">
       <data key="d34">osallistuu</data>
@@ -29262,6 +29481,13 @@
       <data key="d37">https://research.fi/fi/results/funding/81160</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="jyvaskylan-yliopisto" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="jyvaskylan-yliopisto" target="L-FI-ea10" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -29323,6 +29549,13 @@
       <data key="d35">1.0</data>
       <data key="d36">lähde</data>
       <data key="d37">https://cordis.europa.eu/project/id/101181479</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="soilfood" target="C-FI-08ae" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
       <data key="d38">partneri</data>
     </edge>
     <edge source="petajaveden-kunta" target="R-FI-a987" id="0">
@@ -29696,6 +29929,27 @@
       <data key="d37">https://maaseutu.fi/?s=Turvemaiden%20Ilmastoviisas%20K%C3%A4ytt%C3%B6</data>
       <data key="d38">edunsaaja</data>
     </edge>
+    <edge source="maanmittauslaitos" target="C-FI-e332" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="maanmittauslaitos" target="Y-FI-ba1b" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
+      <data key="d38">partneri</data>
+    </edge>
+    <edge source="salaojayhdistys" target="C-FI-e332" id="0">
+      <data key="d34">osallistuu</data>
+      <data key="d35">1.0</data>
+      <data key="d36">lähde</data>
+      <data key="d37">https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa</data>
+      <data key="d38">partneri</data>
+    </edge>
     <edge source="kehittamisyhtio-karstulanseutu" target="M-FI-3e7b" id="0">
       <data key="d34">osallistuu</data>
       <data key="d35">1.0</data>
@@ -29751,13 +30005,6 @@
       <data key="d36">lähde</data>
       <data key="d37">https://eura2021.fi/hanketietopalvelu?koodi=J11634</data>
       <data key="d38">edunsaaja</data>
-    </edge>
-    <edge source="maanmittauslaitos" target="Y-FI-ba1b" id="0">
-      <data key="d34">osallistuu</data>
-      <data key="d35">1.0</data>
-      <data key="d36">lähde</data>
-      <data key="d37">https://www.syke.fi/fi/projektit/mammutti</data>
-      <data key="d38">partneri</data>
     </edge>
     <edge source="university-of-dublin" target="P-IE-fd2b" id="0">
       <data key="d34">osallistuu</data>

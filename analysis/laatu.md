@@ -1,6 +1,6 @@
 # Aineiston laatu
 
-_Tuotettu skriptillä `tests/tarkista_aineisto.py`. Hankkeita 631, virheitä 0, varoituksia 0._
+_Tuotettu skriptillä `tests/tarkista_aineisto.py`. Hankkeita 635, virheitä 0, varoituksia 0._
 
 ## Täyttöaste lähteittäin (%)
 
@@ -27,5 +27,6 @@ _Tuotettu skriptillä `tests/tarkista_aineisto.py`. Hankkeita 631, virheitä 0, 
 | 9-jordbruksverket-eip | 6 | 33 | 100 | 100 | 100 | 100 | 100 |
 | 4-keep | 4 | 75 | 75 | 100 | 100 | 100 | 100 |
 | 8-tillvaxtverket | 4 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 26-hiilesta-kiinni | 4 | 100 | 100 | 100 | 100 | 100 | 100 |
 | 20-dvs | 1 | 100 | 0 | 100 | 100 | 100 | 100 |
-| **Kaikki** | 631 | 98 | 82 | 99 | 96 | 97 | 100 |
+| **Kaikki** | 635 | 98 | 82 | 99 | 96 | 97 | 100 |

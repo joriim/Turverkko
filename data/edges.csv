@@ -551,6 +551,7 @@ A-FI-593f,T6,teema,1.0,,,
 M-FI-f3b2,T4,teema,1.0,,,
 A-FI-7b9e,T5,teema,1.0,,,
 A-FI-ace0,T5,teema,1.0,,,
+C-FI-81b9,T6,teema,1.0,,,
 A-FI-2fd2,T6,teema,1.0,,,
 A-FI-f0c7,T5,teema,1.0,,,
 R-FI-e3a3,T1,teema,1.0,,,
@@ -584,6 +585,8 @@ K-FI-6978,T5,teema,1.0,,,
 A-FI-5277,T5,teema,1.0,,,
 A-FI-3a41,T5,teema,1.0,,,
 A-FI-8915,T2,teema,1.0,,,
+C-FI-08ae,T2,teema,1.0,,,
+C-FI-08ae,T6,teema,1.0,,,
 R-FI-a987,T1,teema,1.0,,,
 R-FI-b490,T1,teema,1.0,,,
 R-FI-b490,T2,teema,1.0,,,
@@ -728,6 +731,7 @@ M-FI-658f,T4,teema,1.0,,,
 M-FI-0039,T5,teema,1.0,,,
 M-FI-ebaa,T4,teema,1.0,,,
 M-FI-c70e,T5,teema,1.0,,,
+C-FI-e332,T2,teema,1.0,,,
 M-FI-3e7b,T1,teema,1.0,,,
 R-FI-f457,T1,teema,1.0,,,
 R-FI-295f,T3,teema,1.0,,,
@@ -741,6 +745,7 @@ R-FI-31ae,T5,teema,1.0,,,
 R-FI-7f1e,T1,teema,1.0,,,
 R-FI-7f1e,T3,teema,1.0,,,
 R-FI-7f1e,T5,teema,1.0,,,
+C-FI-1b28,T5,teema,1.0,,,
 A-FI-cf51,T2,teema,1.0,,,
 A-FI-cf51,T4,teema,1.0,,,
 A-FI-cf51,T6,teema,1.0,,,
@@ -1693,6 +1698,10 @@ jyvaskylan-yliopisto,A-FI-f130,osallistuu,1.0,lähde,edunsaaja,https://research.
 uef,A-FI-c61b,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/77818
 hy,A-FI-593f,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/83321
 metsakeskus,M-FI-f3b2,osallistuu,1.0,lähde,edunsaaja,https://maaseutu.fi/?s=Metsien%20vedet
+hy,C-FI-81b9,osallistuu,1.0,lähde,edunsaaja,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+il,C-FI-81b9,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+oy,C-FI-81b9,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+seamk,C-FI-81b9,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
 luke,A-FI-2fd2,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/79788
 oy,A-FI-f0c7,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/70204
 syke,R-FI-e3a3,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=A80036
@@ -1720,6 +1729,12 @@ metsahallitus,K-FI-6978,osallistuu,1.0,lähde,edunsaaja,https://kohesio.ec.europ
 hy,A-FI-5277,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/81138
 hy,A-FI-3a41,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/86659
 oy,A-FI-8915,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/79858
+luke,C-FI-08ae,osallistuu,1.0,lähde,edunsaaja,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+hameen-ammattikorkeakoulu,C-FI-08ae,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+jyvaskylan-yliopisto,C-FI-08ae,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+hy,C-FI-08ae,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+soilfood,C-FI-08ae,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+syke,C-FI-08ae,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
 petajaveden-kunta,R-FI-a987,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J11335
 lestijarven-kunta,R-FI-b490,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J11689
 uef,A-FI-c3c5,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/69709
@@ -1860,6 +1875,10 @@ seamk,M-FI-658f,osallistuu,1.0,lähde,edunsaaja,https://maaseutu.fi/?s=Turvemaid
 kaakkois-suomen-ammattikorkeakoulu,M-FI-0039,osallistuu,1.0,lähde,edunsaaja,https://maaseutuverkosto.fi/hankkeet/turvemaiden-kesaaikainen-puunkorjuu-ja-maaperan-vahvistaminen-2/
 luke,M-FI-ebaa,osallistuu,1.0,lähde,edunsaaja,https://maaseutu.fi/?s=Turvemaiden%20viljanviljelyss%C3%A4%20syntyv%C3%A4%20ilmasto-%20ja%20vesist%C3%B6kuormitus%20sek%C3%A4%20niiden%20hillint%C3%A4%20%28Viljap%C3%A4%C3%A4st%C3%B6%29
 luke,M-FI-c70e,osallistuu,1.0,lähde,edunsaaja,https://maaseutuverkosto.fi/hankkeet/turvemaiden-viljelyn-haitallisten-ymparistovaikutusten-vahentaminen-2/
+luke,C-FI-e332,osallistuu,1.0,lähde,edunsaaja,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+oy,C-FI-e332,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+maanmittauslaitos,C-FI-e332,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+salaojayhdistys,C-FI-e332,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
 kehittamisyhtio-karstulanseutu,M-FI-3e7b,osallistuu,1.0,lähde,edunsaaja,https://maaseutuverkosto.fi/hankkeet/turvetoimialaa-koskevan-tiedon-tuottaminen-2/
 suomen-humanistinen-ammattikorkeakoulu,R-FI-f457,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J11246
 oy-vaasan-ammattikorkeakoulu-vasa-yrkesh,R-FI-295f,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J11699
@@ -1868,6 +1887,10 @@ iin-micropolis,R-FI-7ce4,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/han
 luke,R-FI-ba80,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J10091
 kuopion-energia,R-FI-31ae,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J11320
 pyhajarvi-instituuttisaatio-sr,R-FI-7f1e,osallistuu,1.0,lähde,edunsaaja,https://eura2021.fi/hanketietopalvelu?koodi=J10266
+luke,C-FI-1b28,osallistuu,1.0,lähde,edunsaaja,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+uef,C-FI-1b28,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+vtt,C-FI-1b28,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
+geologian-tutkimuskeskus,C-FI-1b28,osallistuu,1.0,lähde,partneri,https://valtioneuvosto.fi/-/1410837/hiilesta-kiinni-tutkimus-ja-innovaatio-ohjelman-ensimmaisista-hankkeista-paatokset-10-hankkeelle-yhteensa-10-7-miljoonaa-euroa
 tyrsky-konsultointi,A-FI-cf51,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/33674
 luke,A-FI-cf51,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/33745
 uef,A-FI-cf51,osallistuu,1.0,lähde,edunsaaja,https://research.fi/fi/results/funding/33979

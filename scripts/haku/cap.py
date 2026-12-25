@@ -37,7 +37,7 @@ def main():
     urls, names = known()
     items, page, empty = {}, 0, 0
     limit = int(os.environ.get("CAP_SIVUT", "900"))
-    while page < limit and empty < 3:
+    while page < limit and empty < 4:
         try:
             b = get(f"{BASE}/projects/search_en?page={page}")
         except Exception as e:  # noqa: BLE001
@@ -48,9 +48,16 @@ def main():
             if SKIP.match(href) or len(t) < 6 or href in items:
                 continue
             items[href] = t; new += 1
-        empty = empty + 1 if not new else 0
+        if not new:
+            empty += 1
+            print(f"CAP sivu {page}: ei uusia hankkeita ({len(b)} merkkiä): {text(b)[:160]}", file=sys.stderr)
+            time.sleep(90)   # palvelin rajoittaa tiheitä pyyntöjä: odota ja yritä samaa sivua uudelleen
+            if empty < 3:
+                continue
+        else:
+            empty = 0
         page += 1
-        time.sleep(0.7)
+        time.sleep(3)
     print(f"CAP: {page} sivua, {len(items)} hanketta", file=sys.stderr)
     rows = []
     for href, title in items.items():

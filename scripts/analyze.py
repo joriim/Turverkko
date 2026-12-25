@@ -50,6 +50,12 @@ def collab_graph(nodes, edges, include_unverified=True, copubs=False):
 # Käsin tarkistetut ehdokasparit, jotka EIVÄT ole sama hanke (2026-11-05). Perustelu jää näkyviin.
 # Todelliset kaksoiskappaleet yhdistetään src/tuonti.py:n MATCH_EXISTING-listalla, jolloin parempi lähde jää pääriviksi.
 NOT_DUPLICATE = {
+    frozenset({"A-FI-99f9", "C-FI-81b9"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
+    frozenset({"A-FI-cf51", "C-FI-e332"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
+    frozenset({"C-FI-08ae", "Y-FI-ba1b"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
+    frozenset({"C-FI-1b28", "Y-FI-8287"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
+    frozenset({"C-FI-1b28", "Y-FI-ba1b"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
+    frozenset({"C-FI-e332", "Y-FI-ba1b"}): "Hiilestä kiinni -ohjelman eri hankkeita; yhteiset toteuttajat (Luke, SYKE, HY) ja sama rahoituskausi 2021–2023.",
     frozenset({"I-DE-NI-c078", "K-DE-NI-d14f"}): "Peat free substraines (Interreg, turpeettomat kasvualustat) ja Smart Carbon Farming ovat eri hankkeita; yhteinen partneri 3N.",
     frozenset({"A-FI-99f9", "Y-FI-8287"}): "Turvemaiden maankäyttömuotojen ympäristövaikutukset (Akatemia) ja SysteemiHiili (MMM, valuma-aluesuunnittelu) ovat eri hankkeita.",
     frozenset({"A-FI-cf51", "Y-FI-8287"}): "Viljely- ja hoitomenetelmät (Akatemia) ja SysteemiHiili (MMM) ovat eri hankkeita.",

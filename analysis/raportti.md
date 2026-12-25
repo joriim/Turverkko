@@ -4,15 +4,15 @@ _Generoitu skriptillä `scripts/analyze.py`. Älä muokkaa käsin._
 
 ## Yhteenveto
 
-- Toimijoita yhteistyöverkossa: **1107**, vahvistettuja yhteistyösärmiä **1044** (lisäksi 3 vahvistamatonta, jotka eivät ole mukana saarekkeissa eikä keskeisyydessä).
-- Erillisiä yhteistyösaarekkeita: **195**, joista **45** sisältää vähintään kaksi hanketta tai keskusta (loput ovat yksittäisiä hankkeita toteuttajineen). Suurin kattaa 600 toimijaa.
+- Toimijoita yhteistyöverkossa: **1113**, vahvistettuja yhteistyösärmiä **1062** (lisäksi 3 vahvistamatonta, jotka eivät ole mukana saarekkeissa eikä keskeisyydessä).
+- Erillisiä yhteistyösaarekkeita: **195**, joista **45** sisältää vähintään kaksi hanketta tai keskusta (loput ovat yksittäisiä hankkeita toteuttajineen). Suurin kattaa 606 toimijaa.
 - Usean maan saarekkeita: **6**. Maiden välisiä vahvistettuja yhteistyösärmiä: **75**.
 - Yhteisjulkaisut mukaan lukien (organisaatioiden yhteiset turvemaa- ja maaperäjulkaisut, OpenAIRE): yhteisjulkaisusärmiä **97**, joista maiden välisiä **54**; saarekkeita **191**, joista usean maan **4**. Päällekkäisyysparien yhteys lasketaan tässä verkossa.
-- Sisällöltään samankaltaisia hankepareja (tekstin samankaltaisuus ≥ 0.2, 636 vertailtavaa hanketta): **1814**. Niistä
+- Sisällöltään samankaltaisia hankepareja (tekstin samankaltaisuus ≥ 0.2, 640 vertailtavaa hanketta): **1823**. Niistä
   - rinnakkaisia ilman yhteyttä (sama maa, samaan aikaan, ei yhteistä toimijaa eikä polkua ≤ 3); kohdekohtaisissa toteutushankkeissa tämä on usein tarkoituksellista, menetelmä- ja suunnitteluhankkeissa se viittaa päällekkäiseen työhön: **272**
   - peräkkäisiä samassa maassa ilman yhteyttä: **474**
   - puuttuvia maiden välisiä yhteyksiä: **24**
-  - yhteydessä olevia (yhteinen toimija tai lyhyt polku): **683**
+  - yhteydessä olevia (yhteinen toimija tai lyhyt polku): **692**
   - saman hankekokonaisuuden osia: **7**
   - pareja, joissa toisen hankkeen toimija ei ole tiedossa (esim. henkilökohtainen apuraha), joten yhteyttä ei voi arvioida: **354**
 - Todennäköisiä kaksoiskappaleita eri lähteistä (sama maa ja vuodet, yhteinen toimija tai samankaltainen teksti): **0**. Ne tarkistetaan: todelliset kaksoiskappaleet yhdistetään `src/tuonti.py`:n `MATCH_EXISTING`-listalla, ja erillisiksi todetut parit kirjataan perusteluineen `scripts/analyze.py`:n `NOT_DUPLICATE`-listaan (`analysis/kaksoisehdokkaat.csv`).
@@ -96,16 +96,16 @@ Budjetti jaettuna hankkeen ennallistavalla hehtaaritavoitteella (tai toteumalla,
 
 | Organisaatio | Maa | Hankkeita | Keskuksia | Välityskeskeisyys |
 |---|---|---|---|---|
-| Luonnonvarakeskus (Luke) | FI | 59 | 2 | 0.1175 |
-| Tartu Ülikool | EE | 44 | 0 | 0.0684 |
-| Teagasc | IE | 13 | 0 | 0.0617 |
-| LSFRI Silava | LV | 15 | 1 | 0.0447 |
-| Ilmatieteen laitos | FI | 21 | 2 | 0.0341 |
-| Eesti Maaülikool | EE | 36 | 0 | 0.0328 |
-| Metsähallitus | FI | 7 | 0 | 0.0321 |
-| Itä-Suomen yliopisto | FI | 29 | 1 | 0.0299 |
+| Luonnonvarakeskus (Luke) | FI | 62 | 2 | 0.1203 |
+| Tartu Ülikool | EE | 44 | 0 | 0.0676 |
+| Teagasc | IE | 13 | 0 | 0.0616 |
+| LSFRI Silava | LV | 15 | 1 | 0.0448 |
+| Ilmatieteen laitos | FI | 22 | 2 | 0.0344 |
+| Eesti Maaülikool | EE | 36 | 0 | 0.0327 |
+| Metsähallitus | FI | 7 | 0 | 0.0309 |
+| Itä-Suomen yliopisto | FI | 30 | 1 | 0.0298 |
 | Latvian yliopisto | LV | 10 | 1 | 0.0251 |
-| Latvia University of Life Sciences and Technologies | LV | 4 | 1 | 0.0229 |
+| Helsingin yliopisto | FI | 36 | 2 | 0.0232 |
 
 ## Osaamiskeskusten yhteiset organisaatiot
 
@@ -120,12 +120,12 @@ Lähdeaineiston kuvaukset ovat lyhyitä (keskimäärin noin 200 merkkiä), mikä
 
 | Kynnys | Pareja | saman kokonaisuuden osat | rinnakkainen ilman yhteyttä | peräkkäiset samassa maassa | puuttuva yhteys | yhteydessä | toimija ei tiedossa |
 |---|---|---|---|---|---|---|---|
-| 0.15 | 3364 | 12 | 702 | 907 | 127 | 1062 | 554 |
-| 0.2 | 1814 | 7 | 272 | 474 | 24 | 683 | 354 |
-| 0.25 | 1231 | 5 | 134 | 337 | 3 | 460 | 292 |
-| 0.3 | 802 | 4 | 74 | 186 | 1 | 299 | 238 |
-| 0.35 | 513 | 4 | 46 | 76 | 0 | 188 | 199 |
-| 0.4 | 405 | 4 | 30 | 55 | 0 | 134 | 182 |
+| 0.15 | 3375 | 12 | 704 | 905 | 128 | 1071 | 555 |
+| 0.2 | 1823 | 7 | 272 | 474 | 24 | 692 | 354 |
+| 0.25 | 1237 | 5 | 134 | 336 | 3 | 467 | 292 |
+| 0.3 | 810 | 4 | 74 | 186 | 1 | 307 | 238 |
+| 0.35 | 519 | 4 | 46 | 76 | 0 | 194 | 199 |
+| 0.4 | 411 | 4 | 30 | 55 | 0 | 140 | 182 |
 
 ## Rinnakkainen ilman yhteyttä (15 samankaltaisinta)
 
@@ -134,15 +134,15 @@ _sama maa, samaan aikaan, ei yhteistä toimijaa eikä yhteistyöpolkua. Voi olla
 | A | B | Samankaltaisuus | Yhteiset käsitteet ja sanat | Samaan aikaan |
 |---|---|---|---|---|
 | A-FI-1fc3 ECO-WADE - carbon and groundwater dynamics in Euro | A-FI-2fd2 MiDiPeat - peat microbial diversity and carbon dyn | 0.843 | euroopp, yhteish, akatemi, suomen, dynamic, europea | kyllä |
-| M-FI-9d56 Turvemaiden Ilmastoviisas Käyttö | M-FI-f232 Suunnitteluhanke TURPO – turvekasvualustojen hiile | 0.653 | kaakkoi, msr, rahasto, elinvoi, suomen, suo | kyllä |
+| M-FI-9d56 Turvemaiden Ilmastoviisas Käyttö | M-FI-f232 Suunnitteluhanke TURPO – turvekasvualustojen hiile | 0.654 | kaakkoi, msr, rahasto, elinvoi, suomen, suo | kyllä |
 | M-FI-361d Ilmastokestävää metsänhoitoa Kainuuseen | M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | 0.64 | msr, rahasto, pohjois, elinvoi, suomen, suo | ? |
 | M-FI-361d Ilmastokestävää metsänhoitoa Kainuuseen | M-FI-9d56 Turvemaiden Ilmastoviisas Käyttö | 0.607 | msr, rahasto, elinvoi, suomen, ilmasto, suo | kyllä |
-| B-DE-NI-0c62 Entwicklung von Torfersatzstoffen auf Basis von Na | B-DE-NI-9cb2 Züchtung und Massenvermehrung von Torfmoosen zur i | 0.589 | saksin, ala, fnr, liittov, schlesw, holstei | kyllä |
-| M-FI-361d Ilmastokestävää metsänhoitoa Kainuuseen | M-FI-ebaa Turvemaiden viljanviljelyssä syntyvä ilmasto- ja v | 0.588 | msr, rahasto, pohjois, elinvoi, suomen, ilmasto | kyllä |
+| M-FI-361d Ilmastokestävää metsänhoitoa Kainuuseen | M-FI-ebaa Turvemaiden viljanviljelyssä syntyvä ilmasto- ja v | 0.589 | msr, rahasto, pohjois, elinvoi, suomen, ilmasto | kyllä |
+| B-DE-NI-0c62 Entwicklung von Torfersatzstoffen auf Basis von Na | B-DE-NI-9cb2 Züchtung und Massenvermehrung von Torfmoosen zur i | 0.587 | saksin, ala, fnr, liittov, schlesw, holstei | kyllä |
 | A-FI-c64f Sphagnum mosses as ecosystem engineers in transiti | A-FI-d1fe Suomen soiden karhukaiset bioindikaattorina soiden | 0.567 | koneen, saatio, vaitost, rahoitt, suo | kyllä |
 | M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | M-FI-9d56 Turvemaiden Ilmastoviisas Käyttö | 0.564 | msr, rahasto, elinvoi, suomen, suo, turvema | ? |
-| M-FI-0c06 Suometsien puunkorjuun uudet tuulet | M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | 0.562 | msr, rahasto, pohjois, elinvoi, suomen, suo | ? |
-| M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | M-FI-ebaa Turvemaiden viljanviljelyssä syntyvä ilmasto- ja v | 0.545 | msr, rahasto, pohjois, elinvoi, suomen, suo | ? |
+| M-FI-0c06 Suometsien puunkorjuun uudet tuulet | M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | 0.563 | msr, rahasto, pohjois, elinvoi, suomen, suo | ? |
+| M-FI-82f3 Kaliumilla turvemaat tuottamaan (KaTu) | M-FI-ebaa Turvemaiden viljanviljelyssä syntyvä ilmasto- ja v | 0.546 | msr, rahasto, pohjois, elinvoi, suomen, suo | ? |
 | K-DE-NI-6f11 Rewetting of the slope moor Friedrichshäuser Bruch | K-DE-NI-c57b Rewetting of the hill moor at the forest town of W | 0.523 | hill, trenche, removin, moor, drainag, verschl | kyllä |
 | R-FI-0502 Biomassojen viljely ja kuivike- ja kasvuturvetta k | R-FI-3f2a Biomassojen viljely ja kuivike- ja kasvuturvetta k | 0.506 | kasvutu, biomass, muuteta, hamk, biokasv, tuotant | kyllä |
 | V-EE-5816 Süsinikubilanss kuuse-kase segametsade vanusereas | V-EE-df6e Soode ökoloogilise funktsionaalsuse tagamiseks vaj | 0.504 | kik, rahoitu, viron, lopetat, kansall, nro | kyllä |
@@ -159,11 +159,11 @@ _eri maat, ei yhteistyöpolkua._
 | I-DE-NI-1d0c Blue Transition – How to make my region climate re | I-EU-598e Care-Peat – Carbon loss reduction from peatlands:  | 0.291 | france, univers, netherl, recherc, rennes, geologi | ? |
 | L-LV-6382 Restoring EU priority grasslands and promoting the | L-SE-0893 Restoration of habitats rich in trees and shrubs | 0.25 | habitat, grassla, urgent, rich, fragmen, osatoim | kyllä |
 | I-EU-598e Care-Peat – Carbon loss reduction from peatlands:  | K-EU-48f5 Carbon Connects | 0.247 | united, kingdom, netherl, univers, trust, france | ? |
+| LV-03 Ilmastopolitiikkaan sovitetut ratkaisut nostetuill | N-DE-NI-8050 Monitoring in Moorflächen – MoniMoor | 0.242 | paludik, paludikulttuuri, turve | ei |
 | L-FI-ea10 Restoring the hydrological integrity of wetland ha | L-SE-350f Restoration of EU Redlisted Annex I habitats, depe | 0.241 | most, origina, habitat, last, remains, serious | kyllä |
-| LV-03 Ilmastopolitiikkaan sovitetut ratkaisut nostetuill | N-DE-NI-8050 Monitoring in Moorflächen – MoniMoor | 0.241 | paludik, paludikulttuuri, turve | ei |
 | LV-03 Ilmastopolitiikkaan sovitetut ratkaisut nostetuill | NI-02 Produktketten aus Niedermoorbiomasse (paludikulttu | 0.241 | paludik, paludikulttuuri, turve | kyllä |
 | L-IE-f155 Restoring Active Raised Bog in Ireland's SAC Netwo | L-LV-2005 Conservation and Management of Priority Wetland Ha | 0.239 | raised, bogs, active, now, nat, nature | kyllä |
-| L-EU-d0c3 Reduction of CO2 emissions by restoring degraded p | L-LV-8d1e Sustainable and responsible management and re-use  | 0.223 | stored, accordi, ccm, least, carbon, degrada | kyllä |
+| L-EU-d0c3 Reduction of CO2 emissions by restoring degraded p | L-LV-8d1e Sustainable and responsible management and re-use  | 0.224 | stored, accordi, ccm, least, carbon, degrada | kyllä |
 | L-LV-2005 Conservation and Management of Priority Wetland Ha | L-SE-0893 Restoration of habitats rich in trees and shrubs | 0.222 | life13, now, highly, particu, negativ, nat | kyllä |
 | I-DE-NI-1d0c Blue Transition – How to make my region climate re | K-EU-f426 Creating A New Approach to Peatland Ecosystems | 0.219 | denmark, netherl, sea, watersc, univers, north | ? |
 | L-EU-9ecc Scaling Up PEatland Restoration in EUrope | L-EU-d0c3 Reduction of CO2 emissions by restoring degraded p | 0.219 | saksan, nabu, koordin, km2, estimat, degrade | ei |
@@ -177,7 +177,7 @@ _sama maa, eri aikaan, ei yhteistä toimijaa eikä polkua (toisto tai jatko ilma
 
 | A | B | Samankaltaisuus | Yhteiset käsitteet ja sanat | Samaan aikaan |
 |---|---|---|---|---|
-| A-FI-1fc3 ECO-WADE - carbon and groundwater dynamics in Euro | A-FI-5ced PRENIC - peatland rewetting in nitrogen-contaminat | 0.764 | euroopp, yhteish, akatemi, suomen, rahoitt, suo | ei |
+| A-FI-1fc3 ECO-WADE - carbon and groundwater dynamics in Euro | A-FI-5ced PRENIC - peatland rewetting in nitrogen-contaminat | 0.765 | euroopp, yhteish, akatemi, suomen, rahoitt, suo | ei |
 | V-EE-4e98 Eesti põllumajandusmuldade orgaanilise süsiniku si | V-EE-4eb4 Süsinikubilanss palumännikute vanusereas | 0.704 | kik, rahoitu, viron, lopetat, kansall, nro | ei |
 | V-EE-4e98 Eesti põllumajandusmuldade orgaanilise süsiniku si | V-EE-b287 Hall-lepikud Eesti metsade süsinikubilansis | 0.703 | kik, rahoitu, viron, lopetat, kansall, nro | ei |
 | V-EE-4e98 Eesti põllumajandusmuldade orgaanilise süsiniku si | V-EE-a38b Kuivendamise mõju viljakate soometsade süsinikubil | 0.685 | kik, rahoitu, viron, lopetat, kansall, nro | ei |
@@ -212,8 +212,8 @@ Maaparit, joilla on hankkeita samassa teemassa: **120**, joista ilman yhtään v
 | T2 | EE–IE | 10 + 27 | ei |
 | T2 | EE–SE | 10 + 22 | ei |
 | T1 | DE-NI–EE | 5 + 42 | ei |
+| T2 | EE–FI | 10 + 18 | ei |
 | T2 | DE-NI–EE | 17 + 10 | ei |
-| T2 | EE–FI | 10 + 16 | ei |
 | T4 | EE–SE | 9 + 17 | ei |
 | T7 | DE-NI–FI | 8 + 17 | ei |
 | T7 | DE-NI–IE | 8 + 17 | ei |
@@ -229,7 +229,7 @@ Maaparit, joilla on hankkeita samassa teemassa: **120**, joista ilman yhtään v
 
 | # | Solmuja | Maat | Hankkeet ja keskukset |
 |---|---|---|---|
-| 1 | 600 | DE-NI EE EU FI IE LV SE | A-EU-10ff A-EU-1892 A-EU-18f8 A-EU-1958 A-EU-88ad A-EU-e163 A-EU-fcae A-FI-0222 A-FI-0ebc A-FI-0f15 A-FI-1123 A-FI-1243 A-FI-1aa1 A-FI-1da3 A-FI-1f5c A-FI-1fc3 A-FI-2ee2 A-FI-2f32 A-FI-2fd2 A-FI-3a41 A-FI-50e3 A-FI-5129 A-FI-5277 A-FI-5770 A-FI-57a1 A-FI-593f A-FI-5bc3 A-FI-5cd8 A-FI-5ced A-FI-5cf5 A-FI-6420 A-FI-64c3 A-FI-6568 A-FI-663f A-FI-66ca A-FI-68d7 A-FI-6963 A-FI-71e2 A-FI-72e3 A-FI-8120 A-FI-8915 A-FI-8afc A-FI-92c9 A-FI-9393 A-FI-962e A-FI-99f9 A-FI-9d06 A-FI-9dfc A-FI-b6a0 A-FI-b9fb A-FI-bc80 A-FI-bf69 A-FI-c3c5 A-FI-c61b A-FI-c64f A-FI-cc7b A-FI-cf51 A-FI-d1fe A-FI-d390 A-FI-d4c5 A-FI-e29b A-FI-e34c A-FI-ed8e A-FI-efee A-FI-f0c7 A-FI-f130 A-FI-f1c6 A-FI-f357 B-DE-NI-cd4b E-IE-e6ef E-LV-6430 E-LV-8eeb E-LV-9406 E-LV-b130 E-LV-c39d E-LV-d12c E-LV-e70c F-LV-480a F-LV-594d F-LV-7d15 F-LV-cadf F-LV-dfd5 F-LV-f837 FI-01 FI-06 FI-07 FI-08 FI-09 FI-10 G-EE-439f H-DE-NI-d3f2 H-EE-6538 H-EU-8318 H-EU-9c3b H-EU-a88e H-EU-ff96 H-FI H-FI-10e9 H-FI-AKA H-FI-f9ae H-IE-9561 H-IE-GAL H-IE-LIFE H-LV I-DE-NI-c078 I-EE-14ca I-EU-414b I-EU-598e I-EU-f185 I-EU-f393 I-FI-9408 I-FI-9f42 I-FI-b431 I-IE-b895 IE-01 J-SE-0e6e K-DE-NI-d14f K-EU-2e51 K-EU-48f5 K-FI-006d K-FI-0ac6 K-FI-1d92 K-FI-1fcb K-FI-519c K-FI-561d K-FI-6894 K-FI-6978 K-FI-6c73 K-FI-6f20 K-FI-7c34 K-FI-879d K-FI-9061 K-FI-9511 K-FI-a45d K-FI-ceda K-FI-e8b3 K-IE-7fa4 K-LV-4390 K-LV-74bd K-LV-cbb2 K-SE-dbb8 L-EE-89f5 L-EU-9184 L-EU-d0c3 L-FI-a176 L-FI-ba2f L-FI-dfbb L-FI-e958 L-FI-ea10 L-IE-4ec5 L-IE-b2a4 L-IE-d4a5 L-IE-ed33 L-LV-05ed L-LV-1f9f L-LV-2005 L-LV-2b35 L-LV-42ff L-LV-50b4 L-LV-5d8c L-LV-6382 L-LV-8d1e L-LV-ec74 L-SE-5a2c LV-01 LV-03 M-FI-0c06 M-FI-0ce4 M-FI-17f1 M-FI-1bc7 M-FI-1cf3 M-FI-30d7 M-FI-361d M-FI-405d M-FI-5dac M-FI-5e8d M-FI-658f M-FI-9dbb M-FI-c70e M-FI-c9a7 M-FI-d55d M-FI-d803 M-FI-dc42 M-FI-dcd1 M-FI-e41c M-FI-e9ae M-FI-e9e8 M-FI-ebaa M-FI-f232 M-FI-f3b2 N-DE-NI-7c4b P-IE-0e36 P-IE-23f1 P-IE-24cf P-IE-296d P-IE-2bc0 P-IE-3073 P-IE-3792 P-IE-4593 P-IE-7e33 P-IE-870c P-IE-96f7 P-IE-9724 P-IE-9a12 P-IE-ae56 P-IE-c3d7 P-IE-d7ac P-IE-e873 R-FI-0502 R-FI-1dd0 R-FI-35fb R-FI-4496 R-FI-4e79 R-FI-5c35 R-FI-6df1 R-FI-70e5 R-FI-7dd3 R-FI-8ebb R-FI-ba80 R-FI-d49f R-FI-e3a3 S-EE-03b1 S-EE-0ad1 S-EE-0fd0 S-EE-11c2 S-EE-1ce9 S-EE-1df8 S-EE-23e7 S-EE-2691 S-EE-2863 S-EE-2947 S-EE-2a58 S-EE-2e76 S-EE-2fd4 S-EE-3939 S-EE-45b4 S-EE-4947 S-EE-5077 S-EE-5520 S-EE-5fd4 S-EE-6042 S-EE-66aa S-EE-750f S-EE-8197 S-EE-85a7 S-EE-8822 S-EE-8d34 S-EE-9103 S-EE-9400 S-EE-9a11 S-EE-9b9c S-EE-a6a5 S-EE-a921 S-EE-aca9 S-EE-af7b S-EE-b470 S-EE-c037 S-EE-c453 S-EE-c801 S-EE-d252 S-EE-d450 S-EE-dccd S-EE-e2ae S-EE-e7d8 S-EE-e9d9 S-EE-fdc0 S-EE-fe01 T-SE-bda3 V-EE-0b09 V-EE-1653 V-EE-1e63 V-EE-23f0 V-EE-2d14 V-EE-2d74 V-EE-41f4 V-EE-4eb4 V-EE-5816 V-EE-657c V-EE-68d6 V-EE-7b2b V-EE-7f94 V-EE-869e V-EE-8898 V-EE-95f8 V-EE-a38b V-EE-b287 V-EE-bb80 V-EE-bff8 V-EE-c03a V-EE-cf0a V-EE-d59e V-EE-db4f V-EE-df6e V-EE-ed09 V-EE-f333 V-EE-fd78 V-EE-fdb3 W-SE-0101 W-SE-4376 W-SE-4bd3 W-SE-69a6 W-SE-6e4a W-SE-7547 W-SE-89f1 W-SE-8a5e W-SE-8dbc W-SE-a323 W-SE-a78a W-SE-adfa W-SE-b499 W-SE-b734 W-SE-c047 W-SE-c1e6 W-SE-c2fc W-SE-c452 W-SE-c7cf W-SE-d03c W-SE-d97a W-SE-e3c9 W-SE-eb79 W-SE-f325 W-SE-fd26 X-FI-PEATRESC X-IE-GAL X-IE-LIFE X-IE-NAT Y-FI-4130 Y-FI-4f01 Y-FI-5dfc Y-FI-7db4 Y-FI-8287 Y-FI-ba1b Y-FI-e434 |
+| 1 | 606 | DE-NI EE EU FI IE LV SE | A-EU-10ff A-EU-1892 A-EU-18f8 A-EU-1958 A-EU-88ad A-EU-e163 A-EU-fcae A-FI-0222 A-FI-0ebc A-FI-0f15 A-FI-1123 A-FI-1243 A-FI-1aa1 A-FI-1da3 A-FI-1f5c A-FI-1fc3 A-FI-2ee2 A-FI-2f32 A-FI-2fd2 A-FI-3a41 A-FI-50e3 A-FI-5129 A-FI-5277 A-FI-5770 A-FI-57a1 A-FI-593f A-FI-5bc3 A-FI-5cd8 A-FI-5ced A-FI-5cf5 A-FI-6420 A-FI-64c3 A-FI-6568 A-FI-663f A-FI-66ca A-FI-68d7 A-FI-6963 A-FI-71e2 A-FI-72e3 A-FI-8120 A-FI-8915 A-FI-8afc A-FI-92c9 A-FI-9393 A-FI-962e A-FI-99f9 A-FI-9d06 A-FI-9dfc A-FI-b6a0 A-FI-b9fb A-FI-bc80 A-FI-bf69 A-FI-c3c5 A-FI-c61b A-FI-c64f A-FI-cc7b A-FI-cf51 A-FI-d1fe A-FI-d390 A-FI-d4c5 A-FI-e29b A-FI-e34c A-FI-ed8e A-FI-efee A-FI-f0c7 A-FI-f130 A-FI-f1c6 A-FI-f357 B-DE-NI-cd4b C-FI-08ae C-FI-1b28 C-FI-81b9 C-FI-e332 E-IE-e6ef E-LV-6430 E-LV-8eeb E-LV-9406 E-LV-b130 E-LV-c39d E-LV-d12c E-LV-e70c F-LV-480a F-LV-594d F-LV-7d15 F-LV-cadf F-LV-dfd5 F-LV-f837 FI-01 FI-06 FI-07 FI-08 FI-09 FI-10 G-EE-439f H-DE-NI-d3f2 H-EE-6538 H-EU-8318 H-EU-9c3b H-EU-a88e H-EU-ff96 H-FI H-FI-10e9 H-FI-AKA H-FI-f9ae H-IE-9561 H-IE-GAL H-IE-LIFE H-LV I-DE-NI-c078 I-EE-14ca I-EU-414b I-EU-598e I-EU-f185 I-EU-f393 I-FI-9408 I-FI-9f42 I-FI-b431 I-IE-b895 IE-01 J-SE-0e6e K-DE-NI-d14f K-EU-2e51 K-EU-48f5 K-FI-006d K-FI-0ac6 K-FI-1d92 K-FI-1fcb K-FI-519c K-FI-561d K-FI-6894 K-FI-6978 K-FI-6c73 K-FI-6f20 K-FI-7c34 K-FI-879d K-FI-9061 K-FI-9511 K-FI-a45d K-FI-ceda K-FI-e8b3 K-IE-7fa4 K-LV-4390 K-LV-74bd K-LV-cbb2 K-SE-dbb8 L-EE-89f5 L-EU-9184 L-EU-d0c3 L-FI-a176 L-FI-ba2f L-FI-dfbb L-FI-e958 L-FI-ea10 L-IE-4ec5 L-IE-b2a4 L-IE-d4a5 L-IE-ed33 L-LV-05ed L-LV-1f9f L-LV-2005 L-LV-2b35 L-LV-42ff L-LV-50b4 L-LV-5d8c L-LV-6382 L-LV-8d1e L-LV-ec74 L-SE-5a2c LV-01 LV-03 M-FI-0c06 M-FI-0ce4 M-FI-17f1 M-FI-1bc7 M-FI-1cf3 M-FI-30d7 M-FI-361d M-FI-405d M-FI-5dac M-FI-5e8d M-FI-658f M-FI-9dbb M-FI-c70e M-FI-c9a7 M-FI-d55d M-FI-d803 M-FI-dc42 M-FI-dcd1 M-FI-e41c M-FI-e9ae M-FI-e9e8 M-FI-ebaa M-FI-f232 M-FI-f3b2 N-DE-NI-7c4b P-IE-0e36 P-IE-23f1 P-IE-24cf P-IE-296d P-IE-2bc0 P-IE-3073 P-IE-3792 P-IE-4593 P-IE-7e33 P-IE-870c P-IE-96f7 P-IE-9724 P-IE-9a12 P-IE-ae56 P-IE-c3d7 P-IE-d7ac P-IE-e873 R-FI-0502 R-FI-1dd0 R-FI-35fb R-FI-4496 R-FI-4e79 R-FI-5c35 R-FI-6df1 R-FI-70e5 R-FI-7dd3 R-FI-8ebb R-FI-ba80 R-FI-d49f R-FI-e3a3 S-EE-03b1 S-EE-0ad1 S-EE-0fd0 S-EE-11c2 S-EE-1ce9 S-EE-1df8 S-EE-23e7 S-EE-2691 S-EE-2863 S-EE-2947 S-EE-2a58 S-EE-2e76 S-EE-2fd4 S-EE-3939 S-EE-45b4 S-EE-4947 S-EE-5077 S-EE-5520 S-EE-5fd4 S-EE-6042 S-EE-66aa S-EE-750f S-EE-8197 S-EE-85a7 S-EE-8822 S-EE-8d34 S-EE-9103 S-EE-9400 S-EE-9a11 S-EE-9b9c S-EE-a6a5 S-EE-a921 S-EE-aca9 S-EE-af7b S-EE-b470 S-EE-c037 S-EE-c453 S-EE-c801 S-EE-d252 S-EE-d450 S-EE-dccd S-EE-e2ae S-EE-e7d8 S-EE-e9d9 S-EE-fdc0 S-EE-fe01 T-SE-bda3 V-EE-0b09 V-EE-1653 V-EE-1e63 V-EE-23f0 V-EE-2d14 V-EE-2d74 V-EE-41f4 V-EE-4eb4 V-EE-5816 V-EE-657c V-EE-68d6 V-EE-7b2b V-EE-7f94 V-EE-869e V-EE-8898 V-EE-95f8 V-EE-a38b V-EE-b287 V-EE-bb80 V-EE-bff8 V-EE-c03a V-EE-cf0a V-EE-d59e V-EE-db4f V-EE-df6e V-EE-ed09 V-EE-f333 V-EE-fd78 V-EE-fdb3 W-SE-0101 W-SE-4376 W-SE-4bd3 W-SE-69a6 W-SE-6e4a W-SE-7547 W-SE-89f1 W-SE-8a5e W-SE-8dbc W-SE-a323 W-SE-a78a W-SE-adfa W-SE-b499 W-SE-b734 W-SE-c047 W-SE-c1e6 W-SE-c2fc W-SE-c452 W-SE-c7cf W-SE-d03c W-SE-d97a W-SE-e3c9 W-SE-eb79 W-SE-f325 W-SE-fd26 X-FI-PEATRESC X-IE-GAL X-IE-LIFE X-IE-NAT Y-FI-4130 Y-FI-4f01 Y-FI-5dfc Y-FI-7db4 Y-FI-8287 Y-FI-ba1b Y-FI-e434 |
 | 2 | 28 | DE-NI SE | I-DE-NI-1d0c L-SE-1410 W-SE-2736 W-SE-4d9f W-SE-7cab W-SE-811c W-SE-8e05 W-SE-b123 W-SE-b542 |
 | 3 | 20 | EE | S-EE-1185 S-EE-1d12 S-EE-34b1 S-EE-415d S-EE-4244 S-EE-4504 S-EE-490d S-EE-5648 S-EE-87a7 S-EE-8b8d S-EE-9966 S-EE-bb11 S-EE-d9a4 S-EE-e774 S-EE-eb9e S-EE-ee95 V-EE-5807 V-EE-efdf V-EE-f93f |
 | 4 | 12 | DE-NI | K-DE-NI-36d2 K-DE-NI-9d56 K-DE-NI-a456 K-DE-NI-b8d9 K-DE-NI-e715 K-DE-NI-f68e NI-01 NI-02 NI-03 |

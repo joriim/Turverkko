@@ -32,7 +32,7 @@ EXCLUDE_COUNTRY = {"DE": "Saksa, muu osavaltio kuin Niedersachsen (aluerajauksen
                    "DE-SH": "Saksa, Schleswig-Holstein (aluerajauksen ulkopuolella)"}
 
 # Lähteen numero → tunnisteen etuliite (K = Kohesio, E = EU CAP Network / EIP)
-SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S", "12": "G", "19": "N", "21": "B", "10": "W", "18": "P"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro), G = RTK (Viro), N = Projektatlas Niedersachsen, B = Förderkatalog (Bund), W = SweCRIS, P = EPA Research (IE)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
+SOURCE_PREFIX = {"1": "K", "2": "E", "3": "L", "4": "I", "5": "R", "6": "M", "7": "A", "8": "T", "9": "J", "11": "V", "14": "F", "20": "D", "22": "O", "23": "H", "27": "Y", "33": "S", "12": "G", "19": "N", "21": "B", "10": "W", "18": "P", "26": "C"}  # L = LIFE, I = keep.eu (Interreg), M = maaseutu.fi, A = research.fi, V = KIK (Viro), F = ESfondi (Latvia), D = DVS (Saksa), S = ETIS (Viro), G = RTK (Viro), N = Projektatlas Niedersachsen, B = Förderkatalog (Bund), W = SweCRIS, P = EPA Research (IE), C = Hiilestä kiinni (MMM)  # R = EURA 2021, O = OpenAIRE, H = CORDIS (Horizon), T = Tillväxtverket, J = Jordbruksverket/Landsbygdsnätverket (EIP)
 
 # Rivit, jotka ovat jo aineistossa olevia hankkeita (nimi → olemassa oleva tunniste).
 # Rivin tiedot täydentävät olemassa olevaa hanketta eivätkä luo uutta.
@@ -203,6 +203,7 @@ MAAPERA = {
     "AGRI-SOC: Evaluating Land Use and Land Management Impacts on Soil organic Carbon in Irish Agricultural Systems": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
     "Proximal sensing for near real-time monitoring of soil organic carbon pools for climate smart management": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
     "Bättre koll på markkolet – förbättrade provtagnings- och analysmetoder för ökad precision i övervakningen av markkol": "maaperän hiilen kartoitus ja seuranta, ei turvemaihin rajattu",
+    "Peltomaan prosessit hiilensidontatoimien kohdentamisen pohjana": "kivennäis- ja eloperäisten peltomaiden hiilensidonta, ei turvemaihin rajattu",
     "EMP442 Mullaressursside säästlik kasutamine kliimamuutuste ajal": "maaperän mikrobit, hiili ja kasvihuonekaasut maankäytön muutoksissa",
     "Liblikõielisterikka rohusööda kestliku väärindamise teaduslikud alused muld–taim–silo tootmisahelas": "maaperä–kasvi–rehu-ketju",
     "Kaavoittajan karttatyökalu - Hiilikartta": "maankäytön muutosten vaikutus maaperän ja kasvillisuuden hiilivarastoon kaavoituksessa",
