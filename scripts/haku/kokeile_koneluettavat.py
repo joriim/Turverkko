@@ -1,27 +1,48 @@
-"""Kokeilu: Hankeikkunan rajapintakuvaus ja maainfo.ee:n projektisivujen rakenne."""
-import json, re, urllib.request
-UA = "Mozilla/5.0 Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
-def get(u, accept=None):
-    h = {"User-Agent": UA}
-    if accept: h["Accept"] = accept
+"""Kokeilu: SweCRIS (julkinen avain), EPA Research -tietokanta, research.fi:n rahoittajat, EMRA:n valittujen toimien luettelo, maainfo."""
+import json, re, urllib.error, urllib.request
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Turverkko/1.0 (+https://github.com/joriim/Turverkko)"
+def req(u, data=None, h=None, n=2_000_000):
+    hh = {"User-Agent": UA}; hh.update(h or {})
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=60); return r.status, r.read(3_000_000).decode("utf-8", "replace")
+        r = urllib.request.urlopen(urllib.request.Request(u, data=data, headers=hh), timeout=90)
+        return r.status, r.read(n).decode("utf-8", "replace"), r.geturl()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read(1500).decode("utf-8", "replace"), u
     except Exception as e:
-        return None, str(e)
-for u in ["https://api.hankeikkuna.fi/swagger/api_v2/swagger-initializer.js", "https://api.hankeikkuna.fi/swagger/swagger-initializer.js"]:
-    st, b = get(u); print("HANKEIKKUNA", u, st, b[:1200])
-    for spec in re.findall(r'url\s*:\s*["\']([^"\']+)', b):
-        su = spec if spec.startswith("http") else "https://api.hankeikkuna.fi" + ("" if spec.startswith("/") else "/swagger/api_v2/") + spec
-        st2, s2 = get(su, "application/json")
-        print("SPEC", su, st2, len(s2))
-        try:
-            d = json.loads(s2)
-            for p, ops in d.get("paths", {}).items():
-                for m, o in ops.items():
-                    print("  ", m.upper(), p, "|", o.get("summary", ""), "|", [x.get("name") for x in o.get("parameters", [])])
-        except Exception as e:
-            print("  ei JSON", e, s2[:300])
-st, b = get("https://www.maainfo.ee/projektid")
-print("MAAINFO sivut:", sorted(set(re.findall(r'href="[^"]*[?&]page=(\d+)', b)), key=int)[-3:])
-st, d = get("https://www.maainfo.ee/projektid/vedelsonniku-ja-silomahla-ringmajandusliku-kooskaitlemise-moju-rohumaa-mulla-ja")
-i = d.find("<main"); t = re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", d[i:], flags=re.S)); print("MAAINFO detalji:", t[:3000])
+        return None, f"{type(e).__name__} {e}", u
+def txt(b): return re.sub(r"\s+", " ", re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", b, flags=re.S))
+# 1 SweCRIS
+st, b, _ = req("https://www.vr.se/english/swecris/swecris-api.html")
+tok = re.findall(r"VRSwecrisAPI[\w-]+", b); print("SWECRIS avain sivulta:", st, tok[:3])
+tok = tok[0] if tok else "VRSwecrisAPI2024-1"
+for u in ["https://swecris-api.vr.se/swagger/v1/swagger.json", "https://swecris-api.vr.se/v1/swagger.json"]:
+    st, b, _ = req(u)
+    print("SWECRIS swagger", u, st, len(b))
+    try:
+        d = json.loads(b)
+        for p, ops in d["paths"].items():
+            for m, o in ops.items(): print("   ", m.upper(), p, [x.get("name") for x in o.get("parameters", [])])
+    except Exception as e: print("   ", b[:300])
+for u in ["https://swecris-api.vr.se/v1/projects/search?searchText=torvmark", "https://swecris-api.vr.se/v1/scp/export?search=torvmark&format=json",
+          "https://swecris-api.vr.se/v1/projects?searchText=torvmark&size=3", "https://swecris-api.vr.se/v1/fundingorganisations"]:
+    st, b, _ = req(u, h={"Authorization": "Bearer " + tok, "Accept": "application/json"}); print("SWECRIS", u[-55:], st, len(b), b[:700])
+# 2 EPA
+base = "https://www.epa.ie/our-services/research/epa-funded-research/epa-funded-projects/"
+for u in [base, base + "research-data-table-dev/", base + "research-climate-data-table-dev/"]:
+    st, b, fu = req(u, n=8_000_000)
+    links = sorted(set(re.findall(r'href="([^"]*data-table-dev/[^"]+\.php)"', b)))
+    print("\nEPA", u[-40:], st, fu[-60:], len(b), "hankelinkkejä", len(links), links[:5])
+    print("   json/js:", sorted(set(re.findall(r'["\']([^"\']+\.(?:json|csv)[^"\']*)["\']', b)))[:15], "| taulukkorivejä", b.count("<tr"))
+    i = b.find("<tr"); print("   rivi:", b[i:i+1500].replace("\n", " ") if i > 0 else txt(b)[:600])
+st, b, _ = req(base + "research-data-table-dev/peat-hub-ireland.php"); i = b.find("Project Search Result"); print("EPA detalji:", txt(b[i:])[:2500])
+# 3 research.fi rahoittajat
+body = {"size": 0, "aggs": {"f": {"terms": {"field": "funderNameFi.keyword", "size": 300}}}}
+st, b, _ = req("https://researchfi-api-production.2.rahtiapp.fi/portalapi/funding/_search", data=json.dumps(body).encode(), h={"Content-Type": "application/json"})
+try: print("\nRESEARCHFI rahoittajat:", [(x["key"], x["doc_count"]) for x in json.loads(b)["aggregations"]["f"]["buckets"]])
+except Exception as e: print("RESEARCHFI", st, b[:500])
+# 4 EMRA
+st, b, _ = req("https://www.emra.ie/eu-jtf/beneficiaries/")
+print("\nEMRA tiedostot:", sorted(set(re.findall(r'href="([^"]+\.(?:xlsx?|csv|pdf))"', b)))[:10], re.findall(r'<a[^>]+href="([^"]+)"[^>]*>[^<]*(?:List of Selected|Click to download)[^<]*<', b)[:5])
+print("EMRA hankesivut:", sorted(set(h for h in re.findall(r'href="(https://www\.emra\.ie/[a-z0-9-]+/)"', b) if re.search(r"sphagnum|wetland|peat|bog|rewet|paludi|farm", h)))[:20])
+# 5 maainfo
+st, b, _ = req("https://www.maainfo.ee/projektid?page=1"); print("\nMAAINFO lopussa:", re.findall(r'<li class="pager[^>]*>.*?</li>', b, re.S)[-3:], re.findall(r'data-drupal-views-infinite-scroll[^>]*>|views/ajax[^"\']*|"view_name":"[^"]+"|"view_display_id":"[^"]+"', b)[:6])
